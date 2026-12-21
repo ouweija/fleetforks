@@ -1,8 +1,174 @@
 {
  "navn": "Fleet & Forks",
  "oppdatert": "2026-12-21",
- "hovedsak": "logisnext-platter",
+ "hovedsak": "beutlhauser-linde",
  "saker": [
+  {
+   "id": "beutlhauser-linde",
+   "tema": "ma",
+   "dato": "2026-12-17",
+   "kilde": "Forkliftaction",
+   "url": "https://www.forkliftaction.com/news/bavarian-linde-dealer-acquired-by-beutlhauser-group.aspx?n=35022",
+   "no": {
+    "tittel": "Bayersk forhandler kjøper Linde-forhandler for å bli større",
+    "tekst": "Beutlhauser-gruppen i Nürnberg kjøper Ernst Müller Fördertechnik, som har vært Linde-forhandler i Mittelfranken i over 70 år. Beutlhauser har 27 avdelinger, rundt 1 500 ansatte og en omsetning på 500 millioner euro. Eierfamilien solgte for å løse generasjonsskiftet. Prisen er ikke oppgitt.",
+    "poeng": "Daglig leder Thomas Burgstaller sier at fremtiden bare lykkes med større volum, fordi konkurransen, digitaliseringen og AI stiller nye krav. Konsolideringen blant forhandlere fortsetter, også i Europa.",
+    "laer": "Mange familieeide forhandlere står foran et generasjonsskifte. Kartlegg hvilke kunder, teknikere og avtaler som kan bli berørt når en nabo-forhandler skifter eier, og vær tidlig ute."
+   },
+   "en": {
+    "tittel": "Bavarian dealer buys Linde dealer to gain scale",
+    "tekst": "The Nuremberg-based Beutlhauser Group is acquiring Ernst Müller Fördertechnik, a Linde dealer in Middle Franconia for more than 70 years. Beutlhauser has 27 locations, about 1,500 employees and annual turnover of EUR 500 million. The owning family sold to settle succession. The price was not disclosed.",
+    "poeng": "Managing director Thomas Burgstaller says the future will only succeed with larger volumes, as competition, digitalisation and AI raise the bar. Dealer consolidation continues, in Europe too.",
+    "laer": "Many family-owned dealers face a succession. Map which customers, technicians and contracts could be affected when a neighbouring dealer changes hands, and act early."
+   },
+   "sprak": "en"
+  },
+  {
+   "id": "mheda-q4",
+   "tema": "truck",
+   "dato": "2026-12-16",
+   "kilde": "Forkliftaction",
+   "url": "https://www.forkliftaction.com/news/positive-business-expectations-despite-uncertainty-industry-report.aspx?n=35032",
+   "no": {
+    "tittel": "Amerikanske forhandlere venter flere ordre",
+    "tekst": "Over 80 % av de spurte i forhandlerforeningen MHEDAs kvartalsundersøkelse, laget av Interact Analysis, venter flere nye ordre i fjerde kvartal. Under 5 % venter færre. Utsatte utskiftinger, sesongkjøp og kunder som vil låse dagens priser trekker opp. Bruttomarginen ventes å bli bedre.",
+    "poeng": "Usikker økonomi og kunder som bruker lang tid på å bestemme seg, har tatt over som største bekymring, foran mangel på folk. Kundene kjøper fortsatt forsiktig og velger løsninger med tydelig gevinst.",
+    "laer": "Når kunder har utsatt utskifting lenge, kommer kjøpene ofte samlet. Gå gjennom flåter med høy alder og driftstid nå, og ha et regnestykke for gevinsten klart."
+   },
+   "en": {
+    "tittel": "US dealers expect more orders",
+    "tekst": "More than 80% of respondents to dealer association MHEDA's quarterly survey, produced by Interact Analysis, expect new orders to rise in Q4. Fewer than 5% expect a fall. Deferred replacements, seasonal buying and customers locking in current prices are driving demand. Gross margins are expected to improve.",
+    "poeng": "Economic uncertainty and slow customer decisions have replaced labour shortages as the top concern. Customers still buy cautiously and favour solutions with a clear return.",
+    "laer": "When customers have delayed replacements for a long time, purchases often come in a wave. Review fleets with high age and hours now, and have the return calculation ready."
+   },
+   "sprak": "en"
+  },
+  {
+   "id": "linde-smatic",
+   "tema": "lager",
+   "dato": "2026-12-14",
+   "kilde": "MT Logistikk",
+   "url": "https://www.mtlogistikk.no/autonome-mobile-roboter-kunstig-intelligens-lagerautomatisering/nye-linde-losninger-skal-senke-terskelen-for-automasjon/1379586",
+   "no": {
+    "tittel": "Linde lanserer automatlagre for paller og småvarer",
+    "tekst": "Linde Material Handling har lansert S-MATIC cube, et skyttelsystem for paller opp til 1 500 kg som krever minst 8 meter takhøyde og et vanlig betonggulv. S-MATIC bin henter kasser fra reoler opp til 12 meter, og mobile roboter frakter dem til pakkestasjonene. Ifølge Linde klarer hver stasjon 400–600 ordrelinjer i timen.",
+    "poeng": "Truckprodusentene selger i økende grad hele lagersystemer, ikke bare trucker. Systemene kan bygges ut trinnvis, og det senker terskelen for mellomstore lagre.",
+    "laer": "Kunder med fullt lager og gammelt utstyr er aktuelle for slike løsninger. Lær kundene å spørre om takhøyde, gulv og volum tidlig, så blir det lettere å se når automatisering lønner seg."
+   },
+   "en": {
+    "tittel": "Linde launches automated storage for pallets and small items",
+    "tekst": "Linde Material Handling has launched S-MATIC cube, a shuttle system for pallets up to 1,500 kg that needs at least 8 metres of ceiling height and a standard concrete floor. S-MATIC bin retrieves bins from racks up to 12 metres high, and mobile robots carry them to packing stations. Linde says each station handles 400–600 order lines an hour.",
+    "poeng": "Forklift makers increasingly sell complete storage systems, not just trucks. The systems can grow in stages, which lowers the threshold for mid-sized warehouses.",
+    "laer": "Customers with full warehouses and ageing equipment are candidates for such solutions. Ask early about ceiling height, floor and volumes, so it is easier to see when automation pays."
+   },
+   "sprak": "no"
+  },
+  {
+   "id": "casper-gafler",
+   "tema": "robot",
+   "dato": "2026-12-18",
+   "kilde": "Logistikk Inside",
+   "url": "https://www.logistikkinside.no/casper-robotics-lagerautomatisering-oscar-lindberg/kom-for-a-investere-ble-ceo-i-ny-norsk-automasjonssatsing/1382838",
+   "no": {
+    "tittel": "Norsk oppstart lager selvkjørende gafler uten truck",
+    "tekst": "Casper Robotics fra Jørpeland utvikler selvkjørende gafler som flytter og sorterer paller uten truck. NorEngros har hatt en pilot i over et år, og ASKO Rogaland simulerer bruk i mottaksbufferen. Tidligere AutoStore-direktør Oscar Lindberg er ny daglig leder, og selskapet henter nå kapital.",
+    "poeng": "Tyske Filics har et lignende konsept i drift hos BHS Global Logistics, med opptil 100 palletransporter om dagen. Slike løsninger kan ta over korte, faste palleløp der det i dag brukes truck.",
+    "laer": "Følg med på korte, gjentatte palleløp hos kundene. Der kan en enkel robotløsning bli et alternativ, og det er bedre at forhandleren tar opp temaet enn en ny aktør."
+   },
+   "en": {
+    "tittel": "Norwegian start-up builds driverless forks without a truck",
+    "tekst": "Casper Robotics of Jørpeland, Norway, is developing self-driving forks that move and sort pallets without a truck. Wholesaler NorEngros has run a pilot for more than a year, and ASKO Rogaland is simulating use in its inbound buffer. Former AutoStore director Oscar Lindberg is the new CEO, and the company is raising capital.",
+    "poeng": "Germany's Filics has a similar concept in use at BHS Global Logistics, with up to 100 pallet moves a day. Such systems could take over short, fixed pallet runs now done by forklifts.",
+    "laer": "Watch for short, repetitive pallet runs at customers. A simple robot system may become an alternative there, and it is better that the dealer raises it than a new player."
+   },
+   "sprak": "no",
+   "ekstra": [
+    {
+     "kilde": "Logistik Heute (Filics)",
+     "url": "https://logistik-heute.de/news/materialfluss-bhs-global-automatisiert-palettentransport-mit-filics-298608.html"
+    }
+   ]
+  },
+  {
+   "id": "pixmo-saddle-creek",
+   "tema": "robot",
+   "dato": "2026-12-15",
+   "kilde": "The Robot Report",
+   "url": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/",
+   "no": {
+    "tittel": "Samme robot losser tilhengere og stabler paller",
+    "tekst": "Logistikkselskapet Saddle Creek bruker to Pixmo-roboter fra Anyware Robotics i Modesto i California. De har losset over 8 millioner pund gods på et år, og siden september stabler de også kasser på paller. Ifølge Anyware er ordreinngang og inntekter ti ganger høyere enn i fjor.",
+    "poeng": "Én robot som kan flere jobber gir bedre utnyttelse og enklere vedlikehold og reservedeler. Saddle Creek sier utvidelsen ikke krevde nye investeringer.",
+    "laer": "Spør kunder som vurderer robot, hva den skal gjøre når hovedjobben er ferdig. Fleksibel bruk gjør regnestykket bedre, akkurat som for en truck."
+   },
+   "en": {
+    "tittel": "One robot unloads trailers and builds pallets",
+    "tekst": "Logistics provider Saddle Creek uses two Pixmo robots from Anyware Robotics in Modesto, California. They have unloaded more than 8 million pounds of goods in a year, and since September they also stack cases on pallets. Anyware says bookings and revenue are ten times last year's.",
+    "poeng": "One robot that does several jobs gives better utilisation and simpler maintenance and spare parts. Saddle Creek says the expansion required no new capital spending.",
+    "laer": "Ask customers considering a robot what it will do when the main job is done. Flexible use improves the business case, just as with a forklift."
+   },
+   "sprak": "en"
+  },
+  {
+   "id": "drmax-brightpick",
+   "tema": "lager",
+   "dato": "2026-12-17",
+   "kilde": "DC Velocity",
+   "url": "https://www.dcvelocity.com/material-handling/pharmacy-chain-wins-big-with-amrs",
+   "no": {
+    "tittel": "Apotekkjede utvider med 44 nye plukkroboter",
+    "tekst": "Apotekkjeden Dr. Max startet med 9 Autopicker-roboter fra Brightpick på lageret i Praha og har nå 30. De plukker opptil 20 000 varer om dagen. Ifølge selskapene er manuelt plukkarbeid redusert med 95 % og kapasiteten økt med 40 %. Nå bygges 22 roboter i Ostrava og 22 i Bratislava, til sammen 74.",
+    "poeng": "Kunden startet lite og utvidet når det virket. Slik vokser mange robotprosjekter, fra én pilot til flere lagre.",
+    "laer": "Et vellykket første anlegg er det beste salgsargumentet for neste. Avtal tidlig hvilke tall dere skal måle sammen med kunden, så har dere dokumentasjon når utvidelsen skal selges."
+   },
+   "en": {
+    "tittel": "Pharmacy chain adds 44 picking robots",
+    "tekst": "Pharmacy chain Dr. Max started with 9 Brightpick Autopicker robots at its Prague warehouse and now has 30. They pick up to 20,000 items a day. The companies say manual picking labour fell by 95% and capacity rose by 40%. Another 22 robots are going into Ostrava and 22 into Bratislava, 74 in total.",
+    "poeng": "The customer started small and expanded once it worked. That is how many robot projects grow, from one pilot to several sites.",
+    "laer": "A successful first site is the best sales argument for the next. Agree early with the customer on which figures to measure, so you have the evidence when the expansion is sold."
+   },
+   "sprak": "en"
+  },
+  {
+   "id": "gartner-robot-geopolitikk",
+   "tema": "robot",
+   "dato": "2026-12-15",
+   "kilde": "DC Velocity",
+   "url": "https://www.dcvelocity.com/transportation/regulation-government/gartner-geopolitical-risks-threaten-warehouse-robotics-investments",
+   "no": {
+    "tittel": "Gartner: Hvor roboten er laget, blir viktigere ved kjøp",
+    "tekst": "Gartner spurte 348 supply chain-ledere i Nord-Amerika, Europa og Asia. De planlegger i snitt nær 30 % mer investering i lagerroboter og fysisk AI de neste to årene. Gartner spår at geopolitikk og regelverk vil avgjøre minst 40 % av store robotinvesteringer innen 2030. USA har allerede forbudt salg av enkelte importerte roboter.",
+    "poeng": "Kunder vil i økende grad spørre om roboten kan utvides, oppgraderes og få deler i hele levetiden, ikke bare hva den koster i dag.",
+    "laer": "Vær klar til å svare på hvor robot og komponenter er laget, og hvor lenge deler og programvare er sikret. Det kan bli et salgsargument på linje med pris og ytelse."
+   },
+   "en": {
+    "tittel": "Gartner: where a robot is made will matter more",
+    "tekst": "Gartner surveyed 348 supply chain leaders in North America, Europe and Asia. They plan on average nearly 30% more investment in warehouse robots and physical AI over the next two years. Gartner predicts geopolitical and regulatory exposure will decide at least 40% of major robotics investments by 2030. The US has already banned sales of certain imported robots.",
+    "poeng": "Customers will increasingly ask whether a robot can be expanded, upgraded and supplied with parts throughout its life, not just what it costs today.",
+    "laer": "Be ready to say where the robot and its components are made, and how long parts and software are secured. It may become a sales argument on par with price and performance."
+   },
+   "sprak": "en"
+  },
+  {
+   "id": "tekniker-kapasitet",
+   "tema": "service",
+   "dato": "2026-12-17",
+   "kilde": "Field Service News",
+   "url": "https://www.fieldservicenews.com/the-cost-of-maximum-technician-utilization-why-resilience-belongs-in-field-service-planning/",
+   "no": {
+    "tittel": "Fullbookede teknikere kan koste mer enn de tjener",
+    "tekst": "En fagartikkel i Field Service News, skrevet av programvareselskapet Service Fusion, advarer mot å planlegge teknikere uten slakk. Én jobb som tar 90 minutter i stedet for 60, skyver resten av dagen. Kostnaden viser seg i første-gangs-reparasjon, overtid, oppsigelser og avtalebøter, ikke i utnyttelsesrapporten.",
+    "poeng": "Serviceavtaler belønner pålitelighet, mens utnyttelsesgrad belønner en full dag. Artikkelen anbefaler en liten reserve per region og regler for hvilke jobber som kan flyttes.",
+    "laer": "Mål oppmøte i tide, første-gangs-reparasjon og kundetilfredshet sammen med utnyttelsesgrad. Legg inn litt reserve for hasteoppdrag, og bruk den til planlagt vedlikehold hvis den ikke trengs."
+   },
+   "en": {
+    "tittel": "Fully booked technicians may cost more than they earn",
+    "tekst": "A feature in Field Service News, written by software company Service Fusion, warns against scheduling technicians with no slack. One job that takes 90 minutes instead of 60 pushes back the rest of the day. The cost shows up in first-time fix, overtime, attrition and contract penalties, not in the utilisation report.",
+    "poeng": "Service contracts reward reliability, while utilisation rewards a full day. The article recommends a small reserve per region and clear rules for which jobs can be moved.",
+    "laer": "Measure on-time arrival, first-time fix and customer satisfaction alongside utilisation. Keep a little reserve for urgent calls, and release it to planned maintenance if it is not needed."
+   },
+   "sprak": "en"
+  },
   {
    "id": "coolshop-paller",
    "tema": "lager",
@@ -440,14 +606,14 @@
    ]
   },
   {
-   "sak": "ipco-ettermarked",
+   "sak": "drmax-brightpick",
    "no": [
-    "4 uker",
-    "leveringstid på kritiske deler hos IPCO etter endringene, ned fra 12–16."
+    "95 %",
+    "mindre manuelt plukkarbeid etter at en apotekkjede tok i bruk roboter, ifølge selskapene."
    ],
    "en": [
-    "4 weeks",
-    "lead time for critical parts at IPCO after the changes, down from 12–16."
+    "95%",
+    "less manual picking labour after a pharmacy chain deployed robots, the companies say."
    ]
   }
  ]
