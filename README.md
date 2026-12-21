@@ -9,3 +9,5 @@ Felt per sak: `id`, `tema`, `dato` (ÅÅÅÅ-MM-DD, tom = fast veiledning), `kil
 Temaer: truck, service, robot, flate, kurs, lager, ma, sikkerhet. Nye temaer må inn i `build.py` (TEMA) og `mal.html` (K og T).
 
 Siden viser 10 saker og laster 10 til når man scroller, til alt er vist. `noindex` står i malen og skal ikke fjernes før Allan sier ja.
+
+Daglig utgave: en planlagt kjøring hver morgen følger `REDAKSJON.md`, legger inn opptil 10 nye saker og pusher til `main`.
