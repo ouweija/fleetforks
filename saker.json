@@ -1,0 +1,454 @@
+{
+ "navn": "Fleet & Forks",
+ "oppdatert": "2026-12-21",
+ "hovedsak": "logisnext-platter",
+ "saker": [
+  {
+   "id": "coolshop-paller",
+   "tema": "lager",
+   "dato": "2026-12-19",
+   "kilde": "Robotics & Automation News",
+   "url": "https://roboticsandautomationnews.com/2026/12/19/coolshop-to-introduce-pallet-automation-system-with-geekplus-and-stl/109018/",
+   "no": {
+    "tittel": "Danske Coolshop planlegger robotlager for paller",
+    "tekst": "Nettbutikken har allerede over 40 roboter fra Geekplus som henter hyller i lageret på 30 000 kvadratmeter. Nå planlegger den et pallesystem med 3500 plasser, 14 skytler, fem heiser og rundt 100 mobile roboter, levert av Geekplus og den nordiske integratoren STL. Det er ikke oppgitt når anlegget skal stå klart.",
+    "poeng": "Ifølge selskapene er det første anlegg av denne typen i Europa. Automatiseringen flytter seg fra småvarer til hele paller, også i Norden.",
+    "laer": "Kunder som har startet med roboter for småvarer, er naturlige kandidater for neste steg med paller. Følg opp eksisterende robotkunder aktivt."
+   },
+   "en": {
+    "tittel": "Danish retailer Coolshop plans robotic pallet storage",
+    "tekst": "The online retailer already runs more than 40 Geekplus shelf-carrying robots in its 30,000 m² warehouse. It now plans a pallet system with 3,500 locations, 14 shuttles, five lifts and about 100 mobile robots, supplied by Geekplus and the Nordic integrator STL. No completion date has been given.",
+    "poeng": "The companies say it is the first system of its kind in Europe. Automation is moving from small items to full pallets, in the Nordics too.",
+    "laer": "Customers who started with robots for small items are natural candidates for the next step with pallets. Follow up existing robot customers actively."
+   },
+   "sprak": "en"
+  },
+  {
+   "id": "paxon-sereact",
+   "tema": "robot",
+   "dato": "2026-12-18",
+   "kilde": "Voxlog",
+   "url": "https://www.voxlog.fr/actualite/11414/paxon-se-dote-de-huit-robots-dotes-d-intelligence-artificielle",
+   "sprak": "fr",
+   "no": {
+    "tittel": "Belgisk 3PL går fra to til ti plukkroboter med AI",
+    "tekst": "Paxon, tredjepartslogistikken i belgiske Bnode, testet to plukkroboter fra tyske Sereact i Nederland og Tyskland i 2025. Nå kommer åtte til, fordelt på lagre i Nederland, Tyskland, Belgia og Storbritannia. Tre er allerede i drift i Roosendaal, resten leveres i løpet av 2027. Robotene plukker og pakker netthandelsordrer døgnet rundt.",
+    "poeng": "Selskapet oppgir 99,99 prosent treffsikkerhet, men ingen tall for kostnad eller kapasitet.",
+    "laer": "Mønsteret er typisk: to roboter som test, så en utrulling når tallene holder. Selgere bør spørre kunden hva som skal til for at en pilot blir til ti enheter, og legge det inn i tilbudet fra start."
+   },
+   "en": {
+    "tittel": "Belgian 3PL goes from two to ten AI picking robots",
+    "tekst": "Paxon, the third-party logistics arm of Belgium’s Bnode, trialled two picking robots from Germany’s Sereact in the Netherlands and Germany in 2025. Eight more are now coming, spread across sites in the Netherlands, Germany, Belgium and the UK. Three are already running in Roosendaal, and the rest arrive during 2027. The robots pick and pack e-commerce orders around the clock.",
+    "poeng": "The company cites 99.99 per cent accuracy, but gives no figures for cost or capacity.",
+    "laer": "A typical pattern: two robots as a trial, then a rollout once the numbers hold. Sales teams should ask what it takes for a pilot to become ten units, and build that into the offer from the start."
+   }
+  },
+  {
+   "id": "dunapack-elokon",
+   "tema": "sikkerhet",
+   "dato": "2026-12-17",
+   "kilde": "DC Velocity",
+   "url": "https://www.dcvelocity.com/material-handling/dont-stand-so-close-to-me",
+   "sprak": "en",
+   "no": {
+    "tittel": "Tysk papirlager varsler fotgjengere før trucken er for nær",
+    "tekst": "Emballasjeprodusenten Dunapack har tatt i bruk ELOshield fra Elokon i et lager for papirruller i Tyskland. Fotgjengerne bærer en brikke som piper, lyser og vibrerer når en truck kommer for nær, og trucken kan sette ned farten automatisk. Sonene rundt trucken kan formes ulikt for hvert område.",
+    "poeng": "Risikoen var størst mot slutten av skiftet og om natten. «Det hjelper virkelig, særlig på nattskiftet», sier Enrico Lehmann i Dunapack.",
+    "laer": "Sikkerhetsutstyr kan selges som ettermontering til trucker kunden allerede har. Det er en god anledning til å snakke om ulykker, sonekart og opplæring samtidig."
+   },
+   "en": {
+    "tittel": "German paper warehouse warns pedestrians before a truck gets too close",
+    "tekst": "Packaging maker Dunapack has installed Elokon’s ELOshield in a paper-roll warehouse in Germany. Pedestrians wear a tag that beeps, flashes and vibrates when a truck comes too close, and the truck can slow down automatically. The zones around each truck can be shaped differently for each area.",
+    "poeng": "The risk was highest at the end of shifts and at night. “It really is helpful, especially on the night shift,” says Enrico Lehmann of Dunapack.",
+    "laer": "Safety equipment can be sold as a retrofit to trucks the customer already owns. It is a good opening to discuss accidents, zone maps and training at the same time."
+   }
+  },
+  {
+   "id": "bring-oslo",
+   "tema": "truck",
+   "dato": "2026-12-17",
+   "kilde": "Forkliftaction",
+   "url": "https://www.forkliftaction.com/news/port-of-oslo-to-receive-generation-d-reach-stacker.aspx?n=35034",
+   "no": {
+    "tittel": "Bring kjøper ny containertruck til Oslo havn",
+    "tekst": "Bring har bestilt en Konecranes KCD 4636-5 TD, som ifølge produsenten blir den første i sin generasjon i Norge. Den leveres i andre kvartal 2027 gjennom forhandleren N C Nielsen. Bring har to Konecranes-maskiner fra før.",
+    "poeng": "Ifølge Konecranes avgjorde drivstofforbruk og tilstandsovervåking valget. Bring vil gå gjennom maskinens tilstand hver uke.",
+    "laer": "Et detaljert kundecase fra en norsk havn er et godt salgsargument. Legg merke til at kunden selv nevner ukentlig gjennomgang av tilstanden, som gjør service og data til en del av kjøpet."
+   },
+   "en": {
+    "tittel": "Bring buys a new reach stacker for the Port of Oslo",
+    "tekst": "Bring has ordered a Konecranes KCD 4636-5 TD, which the maker says will be the first of its generation in Norway. Delivery is due in the second quarter of 2027 through the dealer N C Nielsen. Bring already runs two Konecranes machines.",
+    "poeng": "According to Konecranes, fuel use and condition monitoring decided it. Bring plans to review the machine’s condition every week.",
+    "laer": "A detailed customer case from a Norwegian port is a strong sales argument. Note that the customer itself mentions weekly condition reviews, which makes service and data part of the purchase."
+   },
+   "sprak": "en"
+  },
+  {
+   "id": "prologis-hakuo",
+   "tema": "robot",
+   "dato": "2026-12-16",
+   "kilde": "LNEWS",
+   "url": "https://www.lnews.jp/2026/12/s1216102.html",
+   "sprak": "ja",
+   "no": {
+    "tittel": "Lagergiganten Prologis investerer mer i japansk selvkjørende truck",
+    "tekst": "Prologis har skutt mer penger inn i Hakuo Robotics, som utvikler den selvkjørende trucken AutoFork. Beløpet er ikke oppgitt. Prologis investerte første gang i 2024, og Hakuo har utviklet og testet trucken i et av Prologis’ lagre i Japan. I 2025 ble AutoFork koblet til en heis for å flytte paller mellom etasjer.",
+    "poeng": "Prologis begrunner investeringen med mangel på folk i lagrene. Det finnes ingen tall for hvor mye tid trucken sparer.",
+    "laer": "Når de som eier lagerbyggene investerer i automatisering, kan bygget komme med robotene på kjøpet. Det kan endre hvem som tar beslutningen om truck og robot hos leietakeren."
+   },
+   "en": {
+    "tittel": "Warehouse giant Prologis invests further in a Japanese autonomous forklift",
+    "tekst": "Prologis has put more money into Hakuo Robotics, which develops the AutoFork autonomous forklift. The amount is not disclosed. Prologis first invested in 2024, and Hakuo has developed and tested the truck in one of Prologis’ warehouses in Japan. In 2025, AutoFork was linked to a lift to move pallets between floors.",
+    "poeng": "Prologis cites labour shortages in warehouses. There are no figures for how much time the truck saves.",
+    "laer": "When the owners of warehouse buildings invest in automation, the building may come with robots included. That can change who makes the truck and robot decision at the tenant."
+   }
+  },
+  {
+   "id": "forhandler-marginer",
+   "tema": "truck",
+   "dato": "2026-12-14",
+   "kilde": "Material Handling Wholesaler",
+   "url": "https://www.mhwmag.com/features/invest-sell-or-stay-independent-the-decisions-facing-equipment-dealers/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Store forhandlere tjener nesten tre ganger så mye per krone",
+    "tekst": "Amerikanske truck- og lagerforhandlere med under 20 millioner dollar i omsetning hadde 2,3 prosent margin før skatt i 2025. De over 200 millioner hadde 6,5 prosent, ifølge bransjeforeningen MHEDA. Artikkelen peker på mangel på fagfolk, renter og krav om investering i automasjon og AI som årsaker til at mellomstore forhandlere må velge mellom å investere, selge eller slå seg sammen.",
+    "poeng": "Tallene er fra 48 amerikanske forhandlere og kan ikke overføres direkte til Norden. Artikkelen er skrevet av rådgivere som selv bistår ved salg av forhandlere.",
+    "laer": "Gjentakende inntekt fra service og deler gjør en forhandler mer robust. Et godt spørsmål for egen avdeling er hvor stor del av inntekten som kommer igjen neste år uten nytt salg."
+   },
+   "en": {
+    "tittel": "Large dealers earn almost three times as much per dollar",
+    "tekst": "US material handling dealers with under $20 million in sales had a 2.3 per cent pre-tax margin in 2025. Those above $200 million had 6.5 per cent, according to the trade association MHEDA. The article points to skills shortages, interest rates and the need to invest in automation and AI as reasons why mid-sized dealers must choose between investing, selling or merging.",
+    "poeng": "The figures come from 48 US dealers and do not translate directly to the Nordics. The article is written by advisers who themselves help sell dealerships.",
+    "laer": "Recurring service and parts revenue makes a dealer more resilient. A good question for any department is how much of its revenue returns next year without a new sale."
+   }
+  },
+  {
+   "id": "adient-sverige",
+   "tema": "robot",
+   "dato": "2026-12-11",
+   "kilde": "Robotics & Automation News",
+   "url": "https://roboticsandautomationnews.com/2026/12/11/adient-automates-swedish-automotive-seat-factory-with-32-mobile-robots/108549/",
+   "no": {
+    "tittel": "32 mobile roboter har tatt over trucktransporten i svensk setefabrikk",
+    "tekst": "Adient i Torslanda utenfor Göteborg har erstattet truck og trekkvogn med 32 roboter fra SAFELOG. De kom i to runder, først 24 og så 8. Robotene frakter vogner på opptil 500 kilo mellom lager og linje, rundt én tur hvert 50. sekund, i opptil tre skift.",
+    "poeng": "Et nordisk eksempel på en hel flåte i daglig drift. Kilden er leverandørens kundecase, og det krevde endret layout og egne forbikjøringsruter.",
+    "laer": "Prosjektet trengte ny layout og egne forbikjøringsruter. Å planlegge layout og trafikk er en tjeneste i seg selv, ikke bare en del av robotleveransen."
+   },
+   "en": {
+    "tittel": "32 mobile robots have taken over truck transport at a Swedish seat plant",
+    "tekst": "Adient in Torslanda near Gothenburg has replaced forklifts and tuggers with 32 robots from SAFELOG, installed in two stages of 24 and 8. They carry trolleys of up to 500 kg between the warehouse and the line, about one move every 50 seconds, across up to three shifts.",
+    "poeng": "A Nordic example of a full fleet in daily operation. The source is the supplier’s case study, and the project needed layout changes and bypass routes.",
+    "laer": "The project needed a new layout and bypass routes. Planning layout and traffic is a service in itself, not just part of the robot delivery."
+   },
+   "sprak": "en"
+  },
+  {
+   "id": "lading-felles",
+   "tema": "flate",
+   "dato": "2026-12-08",
+   "kilde": "Robotics & Automation News",
+   "url": "https://roboticsandautomationnews.com/2026/12/08/opinion-why-operators-should-take-charge-of-their-charging-infrastructure/108331/",
+   "no": {
+    "tittel": "Velg laderen først og trucken etterpå?",
+    "tekst": "Mange anlegg har tre til fem ulike ladesystemer, fordi hver leverandør tar med sitt eget. Et innlegg fra Wiferion foreslår å velge én felles plattform før man kjøper kjøretøy.",
+    "poeng": "Wiferion selger ladeløsninger. Rådet er likevel verdt å ta med når flåten skal blandes.",
+    "laer": "Spør kunden hvor mange ladesystemer de har i dag før du foreslår et nytt. Et samlet ladeoppsett kan være et salgsargument i seg selv."
+   },
+   "en": {
+    "tittel": "Choose the charger first and the truck second?",
+    "tekst": "Many sites run three to five charging systems because each supplier brings its own. An opinion piece from Wiferion suggests choosing one shared platform before buying vehicles.",
+    "poeng": "Wiferion sells charging systems. The advice is still worth considering for a mixed fleet.",
+    "laer": "Ask the customer how many charging systems they have today before proposing a new one. A unified charging set-up can be a sales argument in its own right."
+   },
+   "sprak": "en"
+  },
+  {
+   "id": "logisnext-platter",
+   "tema": "truck",
+   "dato": "2026-12-07",
+   "kilde": "LNEWS",
+   "url": "https://www.lnews.jp/2026/12/s1207101.html",
+   "sprak": "ja",
+   "no": {
+    "tittel": "Japansk førerløs truck som kan kjøres manuelt ved behov",
+    "tekst": "Logisnext selger nå PLATTER Auto gjennom forhandlere i hele Japan. Trucken kjører selv med laser, men en fører kan gå om bord og kjøre den manuelt hvis noe går galt. Den løfter 1500 kilo til tre meter og kan plukke opp paller som står skjevt på gulvet. Automatisk lading er tilvalg. Prisen er ikke oppgitt.",
+    "poeng": "Den er rettet mot lagre som i dag bruker skyvemasttruck med fører. Saken bygger på selskapets egen kunngjøring 25. november.",
+    "laer": "Muligheten til å kjøre manuelt senker terskelen for kunder som er redde for stans. Det er et godt argument å ha med i salget av førerløse trucker, uansett merke."
+   },
+   "en": {
+    "tittel": "Japanese driverless forklift that can be driven manually when needed",
+    "tekst": "Logisnext is now selling PLATTER Auto through dealers across Japan. The truck navigates by laser, but an operator can board and drive it manually if something goes wrong. It lifts 1,500 kg to three metres and can pick up pallets that sit at an angle on the floor. Automatic charging is optional. The price is not disclosed.",
+    "poeng": "It targets warehouses that currently use manned reach trucks. The story is based on the company’s own announcement of 25 November.",
+    "laer": "Being able to drive manually lowers the barrier for customers worried about downtime. It is a useful argument in any driverless truck sale, whatever the brand."
+   }
+  },
+  {
+   "id": "elementlogic-costo",
+   "tema": "ma",
+   "dato": "2026-12-03",
+   "kilde": "Element Logic",
+   "url": "https://www.elementlogic.net/news/element-logic-acquires-costo-intralogistics/",
+   "no": {
+    "tittel": "Element Logic kjøper nederlandske Costo",
+    "tekst": "Costo Intralogistics har 70 ansatte i Nederland og Portugal og leverer programvare, transportbånd og pallehåndtering. Selskapet skal inn under Element Logic-navnet. Prisen er ikke oppgitt, og avtalen er ikke gjennomført ennå.",
+    "poeng": "Leverandørene vil levere hele anlegget, ikke bare én del av det.",
+    "laer": "Kunder får færre leverandører å forholde seg til. Den som kan tilby truck, robot og service samlet, står sterkere."
+   },
+   "en": {
+    "tittel": "Element Logic buys Costo of the Netherlands",
+    "tekst": "Costo Intralogistics has 70 employees in the Netherlands and Portugal and supplies software, conveyors and pallet handling. It will take the Element Logic name. The price is not disclosed, and the deal has not yet closed.",
+    "poeng": "Suppliers want to deliver the whole site, not just one part of it.",
+    "laer": "Customers will deal with fewer suppliers. Those who can offer trucks, robots and service together are in a stronger position."
+   },
+   "sprak": "en"
+  },
+  {
+   "id": "kulde-truck",
+   "tema": "service",
+   "dato": "2026-12-03",
+   "kilde": "Forkliftaction",
+   "url": "https://www.forkliftaction.com/news/handling-goods-in-the-cold.aspx?n=34993",
+   "no": {
+    "tittel": "Slik holder du trucken i gang i kulda",
+    "tekst": "Batteriprodusenter anbefaler at litiumbatterier er tette etter minst IP67, og at styringen varmer cellene før lading. Enkelte leddtrucker for fryselager er laget for minus 30 til minus 35 grader.",
+    "poeng": "Rådene kommer fra leverandører som selger utstyret. Kontaktløs lading kan være et alternativ, fordi det ikke finnes ladekontakter som kan ruste.",
+    "laer": "Kjøle- og fryselagre har egne krav til batteri, lading og smøring. Det er et område der service og riktig spesifikasjon gir merverdi."
+   },
+   "en": {
+    "tittel": "How to keep a truck running in the cold",
+    "tekst": "Battery makers recommend that lithium batteries are sealed to at least IP67 and that the control system warms the cells before charging. Some articulated cold-store trucks are rated for −30 to −35 °C.",
+    "poeng": "The advice comes from suppliers who sell the equipment. Contactless charging can be an option, because there are no charging contacts to corrode.",
+    "laer": "Chilled and frozen warehouses have special demands on batteries, charging and lubrication. It is an area where service and the right specification add value."
+   },
+   "sprak": "en"
+  },
+  {
+   "id": "ipco-ettermarked",
+   "tema": "service",
+   "dato": "2026-12-01",
+   "kilde": "Field Service News",
+   "url": "https://www.fieldservicenews.com/becoming-easy-to-do-business-with-how-one-oem-turned-customer-feedback-into-structural-change/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Spurte kundene først og kuttet leveringstiden på deler til en tredjedel",
+    "tekst": "Industriprodusenten IPCO spurte kundene hva de verdsatte mest i ettermarkedet. Pris kom på fjerdeplass. Selskapet tok maskinering av kritiske deler tilbake i eget verksted og lot frontlinjen ta beslutninger under en viss ordreverdi i stedet for å vente på godkjenning. Leveringstiden for kritiske deler gikk fra 12–16 uker til 4.",
+    "poeng": "Tallene kommer fra IPCOs egen ettermarkedssjef på en konferanse, gjengitt av arrangøren. Artikkelen er delvis skrevet med AI.",
+    "laer": "Steal with pride: spør kundene hva de faktisk verdsetter før du endrer serviceavtaler eller priser. Og se på hvor mange godkjenninger en vanlig deleordre må gjennom."
+   },
+   "en": {
+    "tittel": "Asked customers first, then cut parts lead times to a third",
+    "tekst": "Industrial manufacturer IPCO asked customers what they valued most in the aftermarket. Price came fourth. The company brought machining of critical parts back in-house and let frontline staff decide below a set order value instead of waiting for approval. Lead times for critical parts fell from 12–16 weeks to 4.",
+    "poeng": "The figures come from IPCO’s own head of aftermarket at a conference, as reported by the organiser. The article was partly written with AI.",
+    "laer": "Steal with pride: ask customers what they actually value before changing service contracts or prices. And look at how many approvals an ordinary parts order has to pass."
+   }
+  },
+  {
+   "id": "norsk-dun",
+   "tema": "lager",
+   "dato": "2026-11-26",
+   "kilde": "MTlogistikk",
+   "url": "https://www.mtlogistikk.no/blue-robot-lagerautomatisering-mysen/norsk-dun-investerer-millioner-i-norsk-robotlager/1369286",
+   "no": {
+    "tittel": "Norsk Dun får robotlager fra Tønsberg",
+    "tekst": "Dyne- og puteprodusenten på Mysen investerer flere millioner kroner i et kubelager fra Blue Robot med plass til flere tusen kasser. Det skal være i full drift i løpet av våren 2027.",
+    "poeng": "Målet er å klare sesongtoppene på dagens areal. Administrerende direktør Kari Setsaas sier at ingen mister jobben.",
+    "laer": "Små norske produsenter automatiserer også, og argumentet er sesongtopper på samme areal, ikke færre ansatte. Det er en vinkel som fungerer i salg."
+   },
+   "en": {
+    "tittel": "Norwegian duvet maker gets a robot warehouse from Tønsberg",
+    "tekst": "Norsk Dun in Mysen is investing several million kroner in a cube storage system from Blue Robot with space for several thousand bins. It should be fully running during spring 2027.",
+    "poeng": "The aim is to handle seasonal peaks in the existing space. CEO Kari Setsaas says no one will lose their job.",
+    "laer": "Small Norwegian manufacturers are automating too, and the argument is seasonal peaks in the same space, not fewer staff. That angle works in sales."
+   },
+   "sprak": "no"
+  },
+  {
+   "id": "rockwell-agilox",
+   "tema": "ma",
+   "dato": "2026-11-18",
+   "kilde": "The Robot Report",
+   "url": "https://www.therobotreport.com/rockwell-automation-acquiring-mobile-robot-maker-agilox/",
+   "no": {
+    "tittel": "Rockwell kjøper robotprodusenten AGILOX",
+    "tekst": "Østerrikske AGILOX har levert over 2500 mobile roboter siden 2017 og har mer enn 250 ansatte. Rockwell eier allerede OTTO Motors. Prisen er ikke oppgitt. Avtalen må godkjennes av myndighetene og ventes fullført innen utgangen av mars 2027, som er Rockwells andre kvartal i regnskapsåret.",
+    "poeng": "Rockwell har ikke sagt hvordan de to robotfamiliene skal samordnes.",
+    "laer": "Store industrikonsern bygger egne robotporteføljer. Kunder kan få tilbud om roboter fra leverandøren av styresystemet sitt, ikke bare fra truckleverandøren."
+   },
+   "en": {
+    "tittel": "Rockwell buys robot maker AGILOX",
+    "tekst": "Austria’s AGILOX has delivered more than 2,500 mobile robots since 2017 and has over 250 employees. Rockwell already owns OTTO Motors. The price is undisclosed, the deal needs regulatory approval and is expected to close in Rockwell’s fiscal second quarter of 2027.",
+    "poeng": "Rockwell has not said how the two robot families will be brought together.",
+    "laer": "Large industrial groups are building their own robot portfolios. Customers may be offered robots by their control-system supplier, not just their forklift supplier."
+   },
+   "sprak": "en"
+  },
+  {
+   "id": "batteripass",
+   "tema": "flate",
+   "dato": "2026-11-12",
+   "kilde": "Forkliftaction",
+   "url": "https://www.forkliftaction.com/news/the-eu-batteries-regulation-explained-what-changes-before-february-2027.aspx?n=34925",
+   "no": {
+    "tittel": "Industribatterier trenger digitalt pass fra februar 2027",
+    "tekst": "EUs batteriforordning krever digitalt batteripass med QR-kode for industribatterier over 2 kWh fra 18. februar 2027. Det gjelder batterier som settes på markedet fra den datoen.",
+    "poeng": "Store truckbatterier vil trolig falle inn under kravet. Spør leverandøren hvordan passet blir levert. Artikkelen er skrevet av ROYPOW, som selger truckbatterier.",
+    "laer": "Kravet berører service og salg av nye batterier fra 2027. Finn ut hvordan passet leveres, og hvem som svarer kunden når de spør."
+   },
+   "en": {
+    "tittel": "Industrial batteries need a digital passport from February 2027",
+    "tekst": "The EU Batteries Regulation requires a digital battery passport with a QR code for industrial batteries above 2 kWh from 18 February 2027. It applies to batteries placed on the market from that date.",
+    "poeng": "Large forklift batteries are likely to be covered. Ask your supplier how the passport will be delivered. The article is written by ROYPOW, which sells forklift batteries.",
+    "laer": "The requirement affects service and sales of new batteries from 2027. Find out how the passport is delivered, and who answers the customer when they ask."
+   },
+   "sprak": "en"
+  },
+  {
+   "id": "hangcha-lingtra",
+   "tema": "truck",
+   "dato": "2026-11-11",
+   "kilde": "PR Newswire via TNGlobal",
+   "url": "https://technode.global/prnasia/hangcha-unveils-lingtra-ai-fork-robots-at-global-dealers-conference-charts-2030-vision/",
+   "sprak": "en, zh",
+   "no": {
+    "tittel": "Hangcha viste fem modeller førerløse trucker for 500 forhandlere",
+    "tekst": "Kinesiske Hangcha lanserte fem modeller førerløse trucker med egen AI-modell på forhandlermøtet sitt, med rundt 500 forhandlere fra over 100 land. I en demonstrasjon lastet en truck 14 paller på en lastebil på rundt 20 minutter. Hangcha solgte 334 000 trucker i 2025, mot 138 000 i 2019, og 43 prosent av omsetningen kom fra utlandet.",
+    "poeng": "Tallene er selskapets egne. Hangchas sjefsforsker sa i juli at førerløse trucker har stått på rundt 2 prosent av markedet i 30 år, og at det ikke er prisen, men den lange og kompliserte installasjonen som bremser.",
+    "laer": "Hvis installasjon, ikke pris, er det som stopper kundene, er rask og enkel innføring et konkurransefortrinn. Det er verdt å vite hvor lang tid et typisk robotprosjekt tar fra kontrakt til drift."
+   },
+   "en": {
+    "tittel": "Hangcha showed five driverless forklift models to 500 dealers",
+    "tekst": "China’s Hangcha launched five driverless forklift models with its own AI model at its dealer conference, attended by about 500 dealers from more than 100 countries. In one demo a truck loaded 14 pallets onto a lorry in about 20 minutes. Hangcha sold 334,000 trucks in 2025, up from 138,000 in 2019, and 43 per cent of revenue came from abroad.",
+    "poeng": "The figures are the company’s own. Hangcha’s chief scientist said in July that driverless forklifts have held about 2 per cent of the market for 30 years, and that it is the long, complex installation rather than price that holds them back.",
+    "laer": "If installation rather than price is what stops customers, fast and simple deployment is a competitive edge. It is worth knowing how long a typical robot project takes from contract to operation."
+   },
+   "ekstra": [
+    {
+     "kilde": "Tonghuashun Finance (10jqka)",
+     "url": "https://stock.10jqka.com.cn/20260723/c678387739.shtml"
+    }
+   ]
+  },
+  {
+   "id": "kion-jungheinrich-q3",
+   "tema": "truck",
+   "dato": "2026-11-10",
+   "kilde": "AJOT",
+   "url": "https://www.ajot.com/news/jungheinrich-reports-higher-nine-month-orders-adjusts-medium-term-targets",
+   "sprak": "en, de",
+   "no": {
+    "tittel": "Dyre trucker selger tregere hos de tyske gigantene",
+    "tekst": "KIONs ordrer falt nesten 1 prosent i tredje kvartal, og selskapet sier at etterspørselen etter de dyrere Linde- og STILL-truckene er svak. Jungheinrich økte ordrene med 6 prosent de første ni månedene, men mest i automasjon (opp 20 prosent). Truck og service vokste 3,5 prosent. Begge har senket eller utsatt sine mål for lønnsomhet.",
+    "poeng": "Jungheinrich peker på svak vekst i Europa og hardere konkurranse. Selskapet kjøpte seg inn i kinesiske EP Equipment i år.",
+    "laer": "Når premiumtrucker selger tregere, må verdien forklares bedre: levetid, service, oppetid og brukerkostnad. Selgere bør kunne regne på totalkostnad, ikke bare innkjøpspris."
+   },
+   "en": {
+    "tittel": "Premium forklifts sell more slowly at the German giants",
+    "tekst": "KION’s orders fell almost 1 per cent in the third quarter, and the company says demand for its higher-priced Linde and STILL trucks is weak. Jungheinrich grew orders by 6 per cent in the first nine months, but mainly in automation (up 20 per cent). Trucks and services grew 3.5 per cent. Both have lowered or postponed their profitability targets.",
+    "poeng": "Jungheinrich points to weak growth in Europe and tougher competition. It bought a stake in China’s EP Equipment this year.",
+    "laer": "When premium trucks sell more slowly, the value has to be explained better: lifetime, service, uptime and cost of ownership. Salespeople should be able to calculate total cost, not just purchase price."
+   },
+   "ekstra": [
+    {
+     "kilde": "Logistik Heute",
+     "url": "https://logistik-heute.de/en/news/industrial-trucks-kion-lags-behind-market-growth-290960.html"
+    }
+   ]
+  },
+  {
+   "id": "autostore-logiqs",
+   "tema": "ma",
+   "dato": "2026-11-05",
+   "kilde": "AutoStore",
+   "url": "https://mfn.se/all/a/autostore/auto-autostore-to-acquire-logiqs-d3f5a03d",
+   "no": {
+    "tittel": "AutoStore går fra kasser til paller",
+    "tekst": "AutoStore skal betale opptil 30 millioner euro for nederlandske Logiqs, som lager roboter for pallelagre. Logiqs har rundt 60 ansatte og anlegg hos omtrent 30 kunder. Kjøpet skulle etter planen fullføres i fjerde kvartal 2026.",
+    "poeng": "Det norske selskapet beveger seg inn i et marked der truck og reol har stått sterkt.",
+    "laer": "Grensen mellom lagerautomasjon og truck blir mindre tydelig. Pallelager med roboter konkurrerer med smalgangstruck og reol."
+   },
+   "en": {
+    "tittel": "AutoStore moves from bins to pallets",
+    "tekst": "AutoStore will pay up to €30 million for Logiqs of the Netherlands, which makes robots for pallet storage. Logiqs has about 60 employees and systems at some 30 customers. The deal was due to close in the fourth quarter of 2026.",
+    "poeng": "The Norwegian company is entering a market where trucks and racking have been strong.",
+    "laer": "The line between warehouse automation and forklifts is blurring. Robotic pallet storage competes with narrow-aisle trucks and racking."
+   },
+   "sprak": "en"
+  },
+  {
+   "id": "regal-rexnord-copilot",
+   "tema": "kurs",
+   "dato": "2026-03-10",
+   "kilde": "Microsoft",
+   "url": "https://microsoft.com/en/customers/story/26197-regal-rexnord-microsoft-copilot-studio/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Industriprodusent har 500 AI-agenter, også for kundeservice",
+    "tekst": "Amerikanske Regal Rexnord har laget AI-agenter i Copilot Studio. En agent på nettsiden svarer kunder om produkter og ordrestatus og sender videre til en person ved behov. En annen hjelper over 500 kundeservicemedarbeidere med å finne produkt- og prosessinformasjon under samtaler. Selskapet anslår 12 prosent høyere produktivitet for dem.",
+    "poeng": "Dette er en kundehistorie fra Microsoft, som selger verktøyet, og den er fra mars. Tallene er anslag.",
+    "laer": "Start der svarene allerede finnes i dokumenter: produktark, servicehåndbøker og prislister. En intern agent for kundeservice er et lavere risikoprosjekt enn en som snakker direkte med kunden."
+   },
+   "en": {
+    "tittel": "Industrial manufacturer runs 500 AI agents, including for customer service",
+    "tekst": "US-based Regal Rexnord has built AI agents in Copilot Studio. An agent on its website answers customer questions about products and order status and hands over to a person when needed. Another helps more than 500 customer service staff find product and process information during calls. The company estimates a 12 per cent productivity gain for them.",
+    "poeng": "This is a customer story from Microsoft, which sells the tool, and it dates from March. The figures are estimates.",
+    "laer": "Start where the answers already exist in documents: product sheets, service manuals and price lists. An internal agent for customer service is a lower-risk project than one that talks directly to customers."
+   }
+  },
+  {
+   "id": "trygg-truck",
+   "tema": "kurs",
+   "dato": "",
+   "kilde": "Arbeidstilsynet",
+   "url": "https://www.arbeidstilsynet.no/risikofylt-arbeid/maskiner/trygg-truckkoyring/",
+   "no": {
+    "tittel": "Truckførerbeviset er bare halve jobben",
+    "tekst": "Arbeidstilsynet krever sertifisert opplæring, men også opplæring på akkurat den trucken du skal kjøre. Trucken skal sjekkes daglig og kontrolleres av sakkyndig virksomhet minst hver tolvte måned.",
+    "poeng": "Dette er en påminnelse om gjeldende krav, ikke en ny regel. Nye i skiftet trenger begge deler.",
+    "laer": "Opplæring på den konkrete trucken er et krav, ikke et tillegg. Det kan tilbys som fast del av hver levering."
+   },
+   "en": {
+    "tittel": "A forklift licence is only half the job",
+    "tekst": "Norway’s Labour Inspection Authority requires certified training, and also training on the exact truck you will drive. Trucks must be checked daily and inspected by a certified body at least every twelve months.",
+    "poeng": "This is a reminder of current rules, not a new one. New people on the shift need both.",
+    "laer": "Training on the specific truck is a requirement, not an extra. It can be offered as a standard part of every delivery."
+   },
+   "sprak": "no"
+  }
+ ],
+ "tall": [
+  {
+   "sak": "hangcha-lingtra",
+   "no": [
+    "2 %",
+    "av trucksalget har vært førerløse trucker i 30 år, ifølge Hangchas sjefsforsker."
+   ],
+   "en": [
+    "2%",
+    "of forklift sales have been driverless for 30 years, says Hangcha’s chief scientist."
+   ]
+  },
+  {
+   "sak": "forhandler-marginer",
+   "no": [
+    "6,5 %",
+    "margin før skatt hos de største amerikanske forhandlerne, mot 2,3 % hos de minste."
+   ],
+   "en": [
+    "6.5%",
+    "pre-tax margin at the largest US dealers, against 2.3% at the smallest."
+   ]
+  },
+  {
+   "sak": "ipco-ettermarked",
+   "no": [
+    "4 uker",
+    "leveringstid på kritiske deler hos IPCO etter endringene, ned fra 12–16."
+   ],
+   "en": [
+    "4 weeks",
+    "lead time for critical parts at IPCO after the changes, down from 12–16."
+   ]
+  }
+ ]
+}

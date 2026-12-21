@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Fleet & Forks</title>
+<meta name="claude:search" content="Bilingual Norwegian and English trade news site for material handling: forklift sales and markets, service, AGV and AMR robots, fleet and charging, training and customer service. Each short story has a source link and a box on what dealers and service teams can learn. Filter by clicking boxes in an illustrated warehouse rack, switch language and scroll through the feed. Orange and navy, like an industry newsletter.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a33);--ink:light-dark(#10254a,#eef3fb);--dim:light-dark(#4b5b78,#b3c0d8);--soft:light-dark(#eef2f8,#15284a);--or:#ff6a26;--blue:#10254a;--link:light-dark(#b23c00,#ff9a68)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+h1,h2,h3,.logo,.num{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--link)}:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.top{background:var(--or);color:var(--blue);padding-top:14px;padding-bottom:0}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;border-bottom:2px solid var(--blue)}
+.logo{font-size:32px}.lang{display:flex;gap:4px}
+.lang button{min-height:44px;padding:0 14px;border:0;background:none;font-weight:600}
+.lang [aria-pressed=true]{background:var(--blue);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:end}
+.lead{padding-block:clamp(24px,4vw,52px);align-self:center}
+.lead h1{font-size:clamp(34px,4.4vw,52px)}.lead h1 a{color:inherit;text-decoration:none}.lead h1 a:hover{text-decoration:underline;text-decoration-thickness:3px}
+.lead p{margin:14px 0 0;font-weight:500}.lead a{color:var(--blue);font-weight:600}
+.lead .lr{border-left:4px solid var(--blue);padding-left:12px}
+.scene{display:grid;grid-template-columns:24% 1fr;align-items:end;padding-top:24px;border-bottom:10px solid var(--blue)}
+.scene svg{display:block;width:100%;overflow:visible}
+#fork{transition:transform .5s ease}
+.rack{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:solid var(--blue);border-width:0 9px;background:linear-gradient(90deg,transparent calc(25% - 4px),var(--blue) 0 calc(25% + 3px),transparent 0 calc(50% - 4px),var(--blue) 0 calc(50% + 3px),transparent 0 calc(75% - 4px),var(--blue) 0 calc(75% + 3px),transparent 0)}
+.rack button{height:clamp(92px,10.5vw,132px);border:0;border-bottom:9px solid var(--blue);background:none;padding:0 8px;display:flex;flex-direction:column;justify-content:flex-end}
+.box{background:linear-gradient(180deg,#e9bf86 0 12px,#d7a566 12px);color:#2c1a04;width:100%;min-height:62px;padding:16px 4px 5px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:600;font-size:15px;line-height:1.1;box-shadow:inset -8px 0 0 #c18d4c;hyphens:auto}
+.pal{height:9px;width:100%;background:repeating-linear-gradient(90deg,#7a5226 0 14px,transparent 14px 40%);border-top:4px solid #8f6331}
+.rack [aria-pressed=true] .box{background:#fff;color:var(--blue);box-shadow:inset -8px 0 0 #d5deea}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;margin-bottom:8px}
+h2{font-size:clamp(32px,3.6vw,42px)}.head p{margin:0;color:var(--dim)}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));column-gap:40px}
+article{border-top:2px solid var(--ink);padding:16px 0 28px;scroll-margin-top:20px;display:flex;flex-direction:column}
+.meta{font-size:15px;color:var(--dim);margin:0 0 6px}.meta b{color:var(--ink);font-weight:600}
+h3{font-size:26px}article p{margin:10px 0 0}article .pt{font-weight:600}
+.lr{background:var(--soft);padding:10px 14px;margin-top:14px}.lr b{display:block;font-size:15px}
+.src{font-size:15px}
+#more{padding:24px 0;color:var(--dim);text-align:center}
+#more button{min-height:48px;padding:0 20px;border:2px solid var(--ink);background:none;font-weight:600}
+.fig{background:var(--or);color:var(--blue)}.fig .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px 40px}
+.num{font-size:clamp(54px,5.6vw,76px);white-space:nowrap}.fig p{margin:4px 0 0;font-weight:500}.fig a{color:inherit}
+footer{font-size:15px;color:var(--dim)}footer p{max-width:68ch;margin:0 0 10px}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);gap:0}.lead{padding-bottom:6px}.rack button{height:98px;padding:0 4px}.box{font-size:13px;padding-inline:2px 8px}.scene{grid-template-columns:20% 1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="in">
+<div class="bar"><span class="logo">Fleet &amp; Forks</span><div class="lang" role="group" aria-label="Språk / Language"><button id="b-no" lang="no">Norsk</button><button id="b-en" lang="en">English</button></div></div>
+<div class="hero"><div class="lead" id="lead"></div>
+<div class="scene"><svg viewBox="0 0 150 210" aria-hidden="true">
+<g id="fork"><path d="M106 150h7v38h37v6h-44z" fill="#10254a"/></g>
+<path d="M92 8h6v186h-6zM102 8h5v186h-5zM92 8h15v6H92zM92 70h15v5H92z" fill="#10254a"/>
+<path d="M22 90h58l12 52" fill="none" stroke="#10254a" stroke-width="6" stroke-linejoin="round"/><path d="M24 90v56" stroke="#10254a" stroke-width="6"/>
+<path d="M10 138q0-8 8-8h24l8 22h42v36H10z" fill="#fff"/><path d="M10 168h82v20H10z" fill="#d5deea"/>
+<path d="M50 120q1-12 9-12t9 12l2 20 14 4v8H52z" fill="#10254a"/><circle cx="60" cy="100" r="8" fill="#e9bf86"/><path d="M50 99a10 10 0 0 1 20 0z" fill="#fff"/><path d="M66 122l16 8" stroke="#10254a" stroke-width="5" stroke-linecap="round"/>
+<circle cx="26" cy="190" r="14" fill="#10254a"/><circle cx="26" cy="190" r="5" fill="#ff6a26"/><circle cx="80" cy="188" r="16" fill="#10254a"/><circle cx="80" cy="188" r="6" fill="#ff6a26"/>
+</svg><div class="rack" id="rack" role="group"></div></div></div></div></header>
+<main>
+<section class="band"><div class="in"><div class="head"><h2 id="lh"></h2><p id="lc" aria-live="polite"></p></div><div id="list"></div><div id="more"></div></div></section>
+<section class="band fig"><div class="in" id="fig"></div></section>
+</main>
+<footer class="band"><div class="in" id="ft"></div></footer>
+<script>{
+const D=/*DATA*/null;
+const T={no:{alle:'Alle saker',truck:'Truck og marked',service:'Service',robot:'AGV og AMR',flate:'Flåte og lading',kurs:'Kurs og kunde\u00adservice',lager:'Reol og lager',ma:'Oppkjøp',sikkerhet:'Sikkerhet',fast:'fast veiledning',les:'Les hos',og:'Også',laer:'Hva kan vi lære?',n:n=>n+(n==1?' sak':' saker'),opp:'Oppdatert',rack:'Velg tema',flere:'Vis flere saker',slutt:'Du har sett alle sakene.',
+sp:{no:'norsk',en:'engelsk',fr:'fransk',de:'tysk',ja:'japansk',zh:'kinesisk',es:'spansk',it:'italiensk',pl:'polsk',sv:'svensk',da:'dansk'},pa:'på',
+ft:['Prøveversjon. Siden er ikke en offisiell kanal for noe selskap.','Sammendragene er skrevet av AI ut fra kildene det lenkes til, også kilder på andre språk, og er ikke kontrollert av en redaktør. Les originalsaken før du bruker opplysningene.']},
+en:{alle:'All stories',truck:'Trucks and market',service:'Service',robot:'AGV and AMR',flate:'Fleet and charging',kurs:'Training and customer service',lager:'Racking and storage',ma:'Acquisitions',sikkerhet:'Safety',fast:'standing guidance',les:'Read at',og:'Also',laer:'What can we learn?',n:n=>n+(n==1?' story':' stories'),opp:'Updated',rack:'Choose a topic',flere:'Show more stories',slutt:'You have seen all the stories.',
+sp:{no:'Norwegian',en:'English',fr:'French',de:'German',ja:'Japanese',zh:'Chinese',es:'Spanish',it:'Italian',pl:'Polish',sv:'Swedish',da:'Danish'},pa:'in',
+ft:['Trial version. This site is not an official channel for any company.','The summaries are written by AI from the linked sources, including sources in other languages, and have not been checked by an editor. Read the original before relying on the information.']}};
+const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const K=['truck','service','robot','flate','kurs','lager','ma','sikkerhet'],STEG=10;
+let L='no',F='alle',vist=STEG,rows=[];
+try{L=localStorage.lh_lang=='en'?'en':'no'}catch{}if(location.hash=='#en')L='en';
+const dt=d=>new Intl.DateTimeFormat(L=='no'?'nb-NO':'en-GB',{day:'numeric',month:'long',year:'numeric'}).format(new Date(d+'T12:00'));
+const spr=s=>(s.sprak||'').split(',').map(x=>x.trim()).filter(x=>x&&x!=L).map(x=>T[L].sp[x]||x);
+const src=s=>{const t=T[L],l=spr(s);let h=`<a href="${e(s.url)}" target="_blank" rel="noopener">${t.les} ${e(s.kilde)}</a>`;
+ if(l.length)h+=` (${t.pa} ${e(l.join(', '))})`;
+ if(s.ekstra)h+='. '+t.og+': '+s.ekstra.map(x=>`<a href="${e(x.url)}" target="_blank" rel="noopener">${e(x.kilde)}</a>`).join(', ');return h};
+const card=s=>{const t=T[L],x=s[L];return `<article id="${e(s.id)}"><p class="meta"><b>${t[s.tema]}</b>, ${s.dato?dt(s.dato):t.fast}</p><h3>${e(x.tittel)}</h3><p>${e(x.tekst)}</p><p class="pt">${e(x.poeng)}</p>${x.laer?`<p class="lr"><b>${t.laer}</b>${e(x.laer)}</p>`:''}<p class="src">${src(s)}</p></article>`};
+function list(reset){const t=T[L],h=D.saker.find(s=>s.id==D.hovedsak);if(reset)vist=STEG;
+ rows=D.saker.filter(s=>F=='alle'?s!=h:s.tema==F).sort((x,y)=>(y.dato||'').localeCompare(x.dato||''));
+ $('lh').textContent=t[F].replace('\u00ad','');$('lc').textContent=t.n(rows.length)+'. '+t.opp+' '+dt(D.oppdatert)+'.';
+ $('list').innerHTML=rows.slice(0,vist).map(card).join('');
+ $('more').innerHTML=vist<rows.length?`<button id="mb">${t.flere}</button>`:(rows.length>STEG?`<p>${t.slutt}</p>`:'');
+ if($('mb'))$('mb').onclick=()=>{vist+=STEG;list()};
+ document.querySelectorAll('#rack button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k==F));
+ const i=K.indexOf(F);$('fork').style.transform=`translateY(${i<0?0:i<4?-96:-8}px)`}
+const io=new IntersectionObserver(es=>{if(es[0].isIntersecting&&vist<rows.length){vist+=STEG;list()}},{rootMargin:'400px'});io.observe($('more'));
+function all(){const t=T[L],h=D.saker.find(s=>s.id==D.hovedsak),x=h[L];document.documentElement.lang=L;
+ for(const l of['no','en'])$('b-'+l).setAttribute('aria-pressed',l==L);
+ $('lead').innerHTML=`<p class="meta"><b>${t[h.tema]}</b>, ${dt(h.dato)}</p><h1><a href="${e(h.url)}" target="_blank" rel="noopener">${e(x.tittel)}</a></h1><p>${e(x.tekst)}</p><p class="lr"><b>${t.laer}</b> ${e(x.laer)}</p><p>${src(h)}</p>`;
+ $('rack').setAttribute('aria-label',t.rack);$('rack').innerHTML=K.map(k=>`<button data-k="${k}"><span class="box">${t[k]}</span><span class="pal"></span></button>`).join('');
+ document.querySelectorAll('#rack button').forEach(b=>b.onclick=()=>{F=F==b.dataset.k?'alle':b.dataset.k;list(true);$('lh').scrollIntoView({block:'nearest'})});
+ $('fig').innerHTML=(D.tall||[]).map(f=>{const s=D.saker.find(z=>z.id==f.sak);return `<div><div class="num">${e(f[L][0])}</div><p>${e(f[L][1])} <a href="#${e(s.id)}" data-id="${e(s.id)}">${L=='no'?'Les saken':'Read the story'}</a></p></div>`}).join('');
+ document.querySelectorAll('#fig a').forEach(a=>a.onclick=ev=>{ev.preventDefault();F='alle';const i=rows.length&&D.saker.filter(s=>s.id!=D.hovedsak).sort((x,y)=>(y.dato||'').localeCompare(x.dato||'')).findIndex(s=>s.id==a.dataset.id);vist=Math.max(vist,Math.ceil((i+1)/STEG)*STEG);list();$(a.dataset.id)?.scrollIntoView()});
+ $('ft').innerHTML=t.ft.map(p=>`<p>${p}</p>`).join('');list(true)}
+for(const l of['no','en'])$('b-'+l).onclick=()=>{L=l;try{localStorage.lh_lang=l}catch{}all()};
+addEventListener('claude:export',ev=>ev.detail.setRows('#list',D.saker.map(s=>({[L=='no'?'Dato':'Date']:s.dato,[L=='no'?'Tema':'Topic']:T[L][s.tema].replace('\u00ad',''),[L=='no'?'Tittel':'Title']:s[L].tittel,[L=='no'?'Tekst':'Text']:s[L].tekst,[L=='no'?'Merknad':'Note']:s[L].poeng,[T[L].laer]:s[L].laer||'',[L=='no'?'Kilde':'Source']:s.kilde+' '+s.url}))));
+all()}</script>
+</body>
+</html>
