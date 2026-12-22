@@ -1,8 +1,236 @@
 {
  "navn": "Fleet & Forks",
- "oppdatert": "2026-12-21",
- "hovedsak": "beutlhauser-linde",
+ "oppdatert": "2026-12-22",
+ "hovedsak": "maskinforordning-2027",
  "saker": [
+  {
+   "id": "maskinforordning-2027",
+   "tema": "sikkerhet",
+   "dato": "2026-12-18",
+   "kilde": "Arbeidstilsynet",
+   "url": "https://www.arbeidstilsynet.no/nyheter/ny-maskinforordning-i-eu-fra-20.-januar-2027",
+   "sprak": "no, it",
+   "ekstra": [
+    {
+     "kilde": "TCE Magazine",
+     "url": "https://www.tcemagazine.it/80668/regolamento-macchine-2023-1230-dal-20-gennaio-2027-cosa-cambia-per-i-carrelli-elevatori/"
+    }
+   ],
+   "no": {
+    "tittel": "Nye maskinregler i EU fra 20. januar, i Norge trolig til våren",
+    "tekst": "EUs nye maskinforordning tar over for maskindirektivet fra 2006 den 20. januar 2027. Arbeidstilsynet venter at reglene blir norsk rett våren 2027. Nytt er blant annet krav til autonome maskiner, maskinlæring og cybersikkerhet, og bruksanvisningen kan på visse vilkår være digital. Reglene har ikke tilbakevirkende kraft.",
+    "poeng": "Forordningen gjør det tydeligere når en ombygging krever ny vurdering og CE-merking. Fagbladet TCE Magazine peker på automatisering, ettermontering og programvareendringer på vanlige trucker: Den som gjør en vesentlig endring, kan få produsentens ansvar.",
+    "laer": "Lag en enkel sjekk for ombygging og ettermontering før jobben tas inn: Er dette en vesentlig endring, og hvem står ansvarlig? Avklar også med leverandørene hvordan samsvarserklæring og digital bruksanvisning blir levert."
+   },
+   "en": {
+    "tittel": "New EU machinery rules from 20 January, in Norway probably by spring",
+    "tekst": "The EU's new Machinery Regulation replaces the 2006 Machinery Directive on 20 January 2027. The Norwegian Labour Inspection Authority expects it to become Norwegian law in spring 2027. New elements include requirements for autonomous machines, machine learning and cybersecurity, and instructions may be digital under certain conditions. The rules are not retroactive.",
+    "poeng": "The regulation clarifies when a modification requires a new assessment and CE marking. Trade magazine TCE Magazine points to automation kits, retrofits and software changes on ordinary trucks: whoever makes a substantial modification can take on the manufacturer's responsibility.",
+    "laer": "Create a simple check for modifications and retrofits before accepting the job: is this a substantial modification, and who is responsible? Also ask suppliers how the declaration of conformity and digital instructions will be delivered."
+   }
+  },
+  {
+   "id": "japan-produksjon-november",
+   "tema": "truck",
+   "dato": "2026-12-21",
+   "kilde": "LNEWS",
+   "url": "https://www.lnews.jp/2026/12/s1221701.html",
+   "sprak": "ja",
+   "ekstra": [
+    {
+     "kilde": "LNEWS, oktober 2026",
+     "url": "https://www.lnews.jp/2026/11/s1127603.html"
+    },
+    {
+     "kilde": "LNEWS, november 2025",
+     "url": "https://www.lnews.jp/2025/12/r1224602.html"
+    }
+   ],
+   "no": {
+    "tittel": "Japansk truckproduksjon opp 6,8 % i november",
+    "tekst": "Japan produserte 8 769 gaffeltrucker i november, 6,8 % flere enn året før. Det viser foreløpige tall fra bransjeforeningen for industrikjøretøy. Elektriske trucker økte 3,8 % til 5 252, mens trucker med forbrenningsmotor økte 11,7 % til 3 517.",
+    "poeng": "I oktober falt produksjonen 0,3 %. Sammenligningen er også lett, for november i fjor var ned 10,3 %. Én god måned er derfor ikke nok til å si at markedet har snudd.",
+    "laer": "Se på flere måneder og på fjorårets nivå før du trekker konklusjoner fra markedstall. Produksjonstall viser heller ikke hvor truckene selges, så spør leverandøren om leveringstid på de modellene du trenger."
+   },
+   "en": {
+    "tittel": "Japanese forklift production up 6.8% in November",
+    "tekst": "Japan produced 8,769 forklifts in November, 6.8% more than a year earlier, according to preliminary figures from the country's industrial vehicle association. Electric trucks rose 3.8% to 5,252, while engine-powered trucks rose 11.7% to 3,517.",
+    "poeng": "Production fell 0.3% in October. The comparison is also easy, as November last year was down 10.3%. One good month is therefore not enough to say the market has turned.",
+    "laer": "Look at several months and at last year's level before drawing conclusions from market figures. Production figures do not show where the trucks are sold either, so ask your supplier about lead times on the models you need."
+   }
+  },
+  {
+   "id": "assodimi-utleie",
+   "tema": "truck",
+   "dato": "2026-12-21",
+   "kilde": "TCE Magazine",
+   "url": "https://www.tcemagazine.it/80865/dallassamblea-assodimi-i-numeri-dellosservatorio-noleggio-2026-e-le-prossime-novita/",
+   "sprak": "it",
+   "no": {
+    "tittel": "Italienske utleiere tjener penger, men frykter prispress",
+    "tekst": "Italia har 8 222 utleieselskaper for maskiner og utstyr, 3,5 % flere enn i 2025. Rundt 90 % går med overskudd, med marginer nær 10 % av omsetningen. Tallene ble lagt fram på årsmøtet til bransjeforeningen Assodimi 15. desember. Omsetningen i utleie er anslått til 3,8 milliarder euro i 2027.",
+    "poeng": "Medlemmene er mest bekymret for sene betalinger og press på leieprisene, foran marked og konkurranse, og tyveri og svindel. Tallene gjelder utleie samlet, ikke bare truck.",
+    "laer": "Utleie kan gi god lønnsomhet, men bare med kontroll på pris og betaling. Følg leiepris per maskin og antall dager til betaling like tett som utleiegraden."
+   },
+   "en": {
+    "tittel": "Italian rental firms are profitable but fear price pressure",
+    "tekst": "Italy has 8,222 machinery and equipment rental firms, 3.5% more than in 2025. About 90% are profitable, with margins close to 10% of turnover. The figures were presented at trade association Assodimi's assembly on 15 December. Rental turnover is estimated at EUR 3.8 billion in 2027.",
+    "poeng": "Members worry most about late payments and pressure on rental rates, ahead of market conditions and competition, and theft and fraud. The figures cover rental as a whole, not just forklifts.",
+    "laer": "Rental can be profitable, but only with control over price and payment. Track rental rate per machine and days to payment as closely as utilisation."
+   }
+  },
+  {
+   "id": "bobcat-gioia-tauro",
+   "tema": "truck",
+   "dato": "2026-12-17",
+   "kilde": "Forkliftaction",
+   "url": "https://www.forkliftaction.com/news/bobcat-deploys-11-forklifts-at-italian-port.aspx?n=35026",
+   "sprak": "en",
+   "no": {
+    "tittel": "Anleggsforhandler vant truckanbud i italiensk havn",
+    "tekst": "Forhandleren La Nordica Macchine har levert elleve Bobcat-trucker til havnen i Gioia Tauro i Sør-Italia. Seks er dieseltrucker på 3 til 5 tonn, blant annet til verksteder og avfallshåndtering. Fem er elektriske og brukes til lasting, lossing og lagring.",
+    "poeng": "Forhandleren jobber mest med bygg- og anleggsmaskiner, men vant anbudet i konkurranse med store merker. Kunden fikk en blanding av diesel og elektrisk, valgt etter oppgave.",
+    "laer": "Konkurrenten i neste anbud kan komme fra en annen bransje. Vis at du kjenner kundens ulike oppgaver, og foreslå drivlinje og størrelse for hver av dem i stedet for én løsning til alt."
+   },
+   "en": {
+    "tittel": "Construction dealer wins forklift tender at Italian port",
+    "tekst": "Dealer La Nordica Macchine has delivered eleven Bobcat forklifts to the port of Gioia Tauro in southern Italy. Six are 3 to 5 tonne diesel trucks, used in areas such as workshops and waste handling. Five are electric and used for loading, unloading and storage.",
+    "poeng": "The dealer mainly handles construction and earthmoving equipment, but won the tender against major brands. The customer got a mix of diesel and electric, chosen by task.",
+    "laer": "The competitor in your next tender may come from another industry. Show that you know the customer's different tasks, and propose a powertrain and size for each instead of one solution for everything."
+   }
+  },
+  {
+   "id": "trucker-uten-service",
+   "tema": "service",
+   "dato": "2026-12-15",
+   "kilde": "Material Handling Wholesaler",
+   "url": "https://www.mhwmag.com/features/how-much-of-your-territory-are-you-really-servicing/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Hvor mange trucker i ditt område har du ikke service på?",
+    "tekst": "Forhandlere bør telle truckene de ikke har service på, skriver Chris Aiello i delekjeden TVH i en fagartikkel. Det gjelder eldre maskiner, andre merker og trucker som bare dukker opp når de er ødelagt. Han råder også til å ta kontakt med tidligere servicekunder.",
+    "poeng": "Salgsrapporten viser ikke hvor stor del av servicemarkedet du har. Aiello mener også at en kontroll er lite verdt hvis funnene ikke blir til et tydelig tilbud som noen følger opp. TVH selger deler til flere merker og har egen interesse i saken.",
+    "laer": "Ta ti kunder og sammenlign antall trucker de har med antallet du har service på. Velg to måltall, for eksempel andel trucker på avtale og andel kontrollfunn som blir til tilbud, og gi én person ansvaret."
+   },
+   "en": {
+    "tittel": "How many trucks in your territory are you not servicing?",
+    "tekst": "Dealers should count the trucks they do not service, writes Chris Aiello of parts supplier TVH in a trade article. That means older machines, competitor brands and trucks that only appear when something breaks. He also advises contacting former service customers.",
+    "poeng": "Sales reports do not show your share of the service market. Aiello also argues that an inspection is worth little if the findings do not become a clear quote that someone follows up. TVH sells parts for many brands and has an interest in the matter.",
+    "laer": "Take ten customers and compare how many trucks they have with how many you service. Pick two measures, such as the share of trucks on contract and the share of inspection findings that become quotes, and make one person responsible."
+   }
+  },
+  {
+   "id": "gxo-reebok-locus",
+   "tema": "robot",
+   "dato": "2026-12-19",
+   "kilde": "Robotics & Automation News",
+   "url": "https://roboticsandautomationnews.com/2026/12/19/gxo-installs-38-locus-robotics-robots-to-support-reeboks-european-operations/109083/",
+   "sprak": "en, pl",
+   "ekstra": [
+    {
+     "kilde": "Wiadomości Handlowe",
+     "url": "https://www.wiadomoscihandlowe.pl/logistyka-dla-handlu/gxo-wdraza-rozwiazanie-locus-robotics-wspierajac-wydajnosc-operacji-i-rozwoj-gb-brands-w-holandii-2540290/"
+    }
+   ],
+   "no": {
+    "tittel": "38 roboter plukker Reebok-varer i Nederland",
+    "tekst": "Logistikkselskapet GXO har tatt i bruk 38 mobile roboter fra Locus Robotics på lageret i Roermond. De jobber for GB Brands, som driver Reebok i Europa. 30 roboter brukes til plukk av enkeltvarer og åtte til innlagring og påfylling. Plukkområdet er på 4 800 kvadratmeter.",
+    "poeng": "Robotene jobber sammen med de ansatte og skal kutte gangtid. Ingen av selskapene har oppgitt målt gevinst eller tilbakebetalingstid. GXO planlegger mer automatisering i Europa.",
+    "laer": "Robotene brukes også til påfylling, ikke bare plukk. Se på hele vareflyten når du kartlegger et lager, og avtal med kunden hva som skal måles før oppstart, så gevinsten kan dokumenteres."
+   },
+   "en": {
+    "tittel": "38 robots pick Reebok goods in the Netherlands",
+    "tekst": "Logistics company GXO has deployed 38 mobile robots from Locus Robotics at its Roermond warehouse. They work for GB Brands, Reebok's core European operating partner. Thirty robots handle item picking and eight handle put-away and replenishment. The picking area covers 4,800 square metres.",
+    "poeng": "The robots work alongside employees and are meant to cut walking time. Neither company has disclosed measured gains or payback time. GXO plans more automation in Europe.",
+    "laer": "The robots are used for replenishment too, not only picking. Look at the whole goods flow when you assess a warehouse, and agree with the customer what to measure before start-up so the gains can be documented."
+   }
+  },
+  {
+   "id": "nichirei-telexistence",
+   "tema": "robot",
+   "dato": "2026-12-15",
+   "kilde": "LNEWS",
+   "url": "https://www.lnews.jp/2026/12/s1215101.html",
+   "sprak": "ja",
+   "no": {
+    "tittel": "Japansk kjølelagerkjede satser på førerløse trucker",
+    "tekst": "Nichirei Logi, som driver kjøle- og fryselagre i Japan, har inngått partnerskap med robotselskapet Telexistence. Planen er å sette inn førerløse gaffeltrucker på flere terminaler, først og fremst til å flytte paller inn og ut. De starter i kjølesonen. Bruk på fryselager skal vurderes senere.",
+    "poeng": "Truckene skal kunne settes inn i lagre som allerede er i drift. Partene vil endre arbeidsmåten samtidig, i stedet for bare å bytte ut føreren.",
+    "laer": "Kalde lagre er tunge å bemanne og kan være et godt sted å snakke om automatisering. Begynn med én enkel palleflyt i kjølesonen, og bli enig om hvordan folk og trucker skal jobbe sammen."
+   },
+   "en": {
+    "tittel": "Japanese cold storage operator bets on driverless forklifts",
+    "tekst": "Nichirei Logi, which runs cold storage logistics in Japan, has signed a partnership with robotics company Telexistence. The plan is to deploy driverless forklifts at several sites, mainly to move pallets in and out. They will start in the chilled zone. Use in freezer areas will be considered later.",
+    "poeng": "The trucks are meant to fit into warehouses already in operation. The partners will redesign the way of working at the same time, instead of just replacing the driver.",
+    "laer": "Cold warehouses are hard to staff and can be a good place to discuss automation. Start with one simple pallet flow in the chilled zone, and agree how people and trucks will work together."
+   }
+  },
+  {
+   "id": "atlas-hyundai",
+   "tema": "robot",
+   "dato": "2026-12-18",
+   "kilde": "The Robot Report",
+   "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Menneskelignende robot klarte jobben, men i halv fart",
+    "tekst": "Roboten Atlas fra Boston Dynamics sorterte bildeler i en uke på Hyundais fabrikk i Georgia i USA. Den fullførte 98 % av oppgaven, men klarte bare rundt 30 deler i timen. Fabrikken trenger minst 60. Et menneske måtte hjelpe til omtrent hvert 20. minutt.",
+    "poeng": "Fast bruk på fabrikken er planlagt fra 2028. Tallene kommer fra selskapet selv, men gir et sjelden åpent bilde av hvor langt slike roboter er kommet.",
+    "laer": "Når kunder spør om menneskelignende roboter, bruk tre spørsmål: Hvor fort går det, hvor ofte må noen hjelpe, og når er den i vanlig drift? De samme spørsmålene passer for alle roboter du selger."
+   },
+   "en": {
+    "tittel": "Humanoid robot did the job, but at half speed",
+    "tekst": "Boston Dynamics' Atlas robot sequenced car parts for a week at Hyundai's plant in Georgia, USA. It completed 98% of the task but managed only about 30 parts per hour. The plant needs at least 60. A human had to step in with prompts roughly every 20 minutes.",
+    "poeng": "Deployment at the plant is planned from 2028. The figures come from the company itself, but give an unusually open picture of how far such robots have come.",
+    "laer": "When customers ask about humanoid robots, use three questions: how fast is it, how often does someone have to help, and when will it be in normal operation? The same questions suit every robot you sell."
+   }
+  },
+  {
+   "id": "nyc-ai-kundeservice",
+   "tema": "kurs",
+   "dato": "2026-12-18",
+   "kilde": "CX Dive",
+   "url": "https://www.customerexperiencedive.com/news/new-york-city-hearing-proposed-ai-customer-service-rules/886357/",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "CX Dive, 16.12.2026",
+     "url": "https://www.customerexperiencedive.com/news/why-new-york-city-ai-chatbot-regulation-influence-customer-service-nationwide/886075/"
+    }
+   ],
+   "no": {
+    "tittel": "New York vil gi kundene rett til å nå et menneske",
+    "tekst": "New York by foreslår at bedrifter må si fra når kunden snakker med AI. Kunden skal også kunne nå et menneske med ett enkelt valg. Bøtene starter på 525 dollar og øker til 3 500 ved gjentatte brudd. Forslaget var på høring 18. desember og er ikke vedtatt.",
+    "poeng": "Små bedrifter frykter kostnadene, mens fagforeningen CWA støtter forslaget. California har alt vedtatt lignende krav for visse store selskaper, med virkning fra 1. januar 2027.",
+    "laer": "Følg prinsippet uansett hvor du holder til: Si tydelig fra når kunden møter en AI-assistent, og ha alltid én knapp til et menneske. Legg det inn fra start når du bygger en assistent, for eksempel i Copilot Studio."
+   },
+   "en": {
+    "tittel": "New York wants customers to have the right to reach a human",
+    "tekst": "New York City proposes that businesses must disclose when a customer is talking to AI. Customers must also be able to reach a human in a single step. Fines start at $525 and rise to $3,500 for repeat violations. The proposal had its public hearing on 18 December and has not been adopted.",
+    "poeng": "Small businesses fear the cost, while the CWA union supports the proposal. California has already passed similar requirements for certain large companies, effective 1 January 2027.",
+    "laer": "Follow the principle wherever you are: say clearly when customers meet an AI assistant, and always offer one button to a human. Build it in from the start when you create an assistant, for example in Copilot Studio."
+   }
+  },
+  {
+   "id": "frontlinje-kundeservice",
+   "tema": "kurs",
+   "dato": "2026-12-18",
+   "kilde": "CX Dive",
+   "url": "https://www.customerexperiencedive.com/news/front-line-workers-say-theyre-not-empowered-to-help-customers/886227/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Bare 19 % i førstelinjen føler seg rustet til å hjelpe kunden",
+    "tekst": "Bare 19 % av ansatte i førstelinjen føler seg fullt rustet og har fullmakt til å løse kundens problem. Det viser en analyse av 5 000 ansatte fra The Josh Bersin Company, laget sammen med Workday. Der de ansatte lykkes med dette, har selskapet 82 % sjanse for å nå målene sine.",
+    "poeng": "I en annen undersøkelse sier 77 % av lederne i førstelinjen at systemene ikke gir dem hjelpen de trenger. Josh Bersin sier at svaret ikke er teknologi, selv om den kan hjelpe.",
+    "laer": "Spør teknikere og kundeservice hvilke saker de må sende videre, og hvorfor. Gi dem klare fullmakter for de vanligste, for eksempel en fast beløpsgrense for å rette opp feil med en gang."
+   },
+   "en": {
+    "tittel": "Only 19% of front-line workers feel equipped to help customers",
+    "tekst": "Only 19% of front-line workers feel fully equipped and empowered to solve customers' problems, according to an analysis of 5,000 workers by The Josh Bersin Company in collaboration with Workday. Where workers do this well, companies have an 82% chance of meeting their business goals.",
+    "poeng": "In a separate study, 77% of front-line managers say organisational systems do not give them the help they need. Josh Bersin says the answer is not technology, although it can help.",
+    "laer": "Ask technicians and customer service which cases they have to pass on, and why. Give them clear authority for the most common ones, such as a fixed amount for putting mistakes right on the spot."
+   }
+  },
   {
    "id": "beutlhauser-linde",
    "tema": "ma",
@@ -606,14 +834,14 @@
    ]
   },
   {
-   "sak": "drmax-brightpick",
+   "sak": "frontlinje-kundeservice",
    "no": [
-    "95 %",
-    "mindre manuelt plukkarbeid etter at en apotekkjede tok i bruk roboter, ifølge selskapene."
+    "19 %",
+    "av ansatte i førstelinjen føler seg fullt rustet til å løse kundens problem."
    ],
    "en": [
-    "95%",
-    "less manual picking labour after a pharmacy chain deployed robots, the companies say."
+    "19%",
+    "of front-line workers feel fully equipped to solve the customer’s problem."
    ]
   }
  ]
