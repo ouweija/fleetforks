@@ -1,8 +1,220 @@
 {
  "navn": "Fleet & Forks",
- "oppdatert": "2026-12-22",
+ "oppdatert": "2026-12-23",
  "hovedsak": "maskinforordning-2027",
  "saker": [
+  {
+   "id": "dhl-robotleie-julen",
+   "tema": "robot",
+   "dato": "2026-12-22",
+   "kilde": "Supply Chain Dive",
+   "url": "https://www.supplychaindive.com/news/dhl-supply-chain-ramps-up-robot-use-during-peak-season/886470/",
+   "sprak": "en",
+   "no": {
+    "tittel": "DHL økte robotflåten med 43 % i julerushet",
+    "tekst": "DHL Supply Chain har midlertidig utvidet robotflåten i Nord-Amerika med 43 % for å klare høysesongen. Noen roboter kjøpes og flyttes mellom lagrene, andre leies bare for sesongen. Selskapet har også ansatt litt over 7 000 sesongarbeidere, omtrent som de siste årene.",
+    "poeng": "Roboter brukes her som korttidsleide trucker: flere når det trengs, færre etterpå. DHL sier også at lederne må følge med på hvor produktive robotene er, ikke bare de ansatte.",
+    "laer": "Spør kundene om sesongtoppene når dere snakker om mobile roboter. Korttidsleie kan være en enklere start enn kjøp, men avklar først oppsett, opplæring og service i leieperioden."
+   },
+   "en": {
+    "tittel": "DHL expanded its robot fleet by 43% for peak season",
+    "tekst": "DHL Supply Chain has temporarily expanded its robot fleet in North America by 43% to handle peak season. Some robots are bought and used across sites, while others are rented just for the season. The company also hired a little over 7,000 seasonal workers, in line with recent years.",
+    "poeng": "Robots are being used here like short-term rental trucks: more when needed, fewer afterwards. DHL also says managers must track how productive the robots are, not only the employees.",
+    "laer": "Ask customers about their seasonal peaks when you discuss mobile robots. Short-term rental can be an easier start than buying, but first agree on set-up, training and service during the rental period."
+   }
+  },
+  {
+   "id": "exotec-lagerarbeidere",
+   "tema": "lager",
+   "dato": "2026-12-22",
+   "kilde": "LNEWS",
+   "url": "https://www.lnews.jp/2026/12/s1222702.html",
+   "sprak": "ja",
+   "no": {
+    "tittel": "Ni av ti japanske lagerarbeidere merker ingen forbedring",
+    "tekst": "Exotec Nihon har spurt 1 031 lageransatte i Japan om de tyngste oppgavene på jobben. Bare 11,4 % sier at det gjøres noe med oppgaven de synes er verst. Blant dem som synes tunge løft er verst, er andelen 7,1 %. Av de 639 som vil la roboter ta tunge løft, nevner 89,8 % også minst én annen belastning.",
+    "poeng": "Exotec selger lagerroboter og har egeninteresse i svarene. Poenget er likevel nyttig: Tunge løft henger ofte sammen med kulde, tidspress og lange gåturer. Én maskin løser sjelden alt.",
+    "laer": "Snakk med dem som gjør jobben, ikke bare innkjøperen. Spør hva som er tyngst i løpet av et skift, og bruk svarene når dere foreslår utstyr."
+   },
+   "en": {
+    "tittel": "Nine in ten Japanese warehouse workers see no improvement",
+    "tekst": "Exotec Nihon asked 1,031 warehouse workers in Japan about the hardest tasks in their job. Only 11.4% say something is being done about the task they find hardest. Among those who find heavy lifting hardest, the share is 7.1%. Of the 639 who want robots to take over heavy lifting, 89.8% also name at least one other burden.",
+    "poeng": "Exotec sells warehouse robots and has an interest in the answers. The point is still useful: heavy lifting often comes with cold, time pressure and long walks. One machine rarely solves everything.",
+    "laer": "Talk to the people doing the work, not only the buyer. Ask what is hardest during a shift, and use the answers when you propose equipment."
+   }
+  },
+  {
+   "id": "mujin-finansiering",
+   "tema": "robot",
+   "dato": "2026-12-22",
+   "kilde": "LNEWS",
+   "url": "https://www.lnews.jp/2026/12/s1222501.html",
+   "sprak": "ja",
+   "no": {
+    "tittel": "Mujin henter 26,8 milliarder yen og vurderer månedspris på roboter",
+    "tekst": "Det japanske robotselskapet Mujin har hentet 26,8 milliarder yen i en utvidelse av sin siste finansieringsrunde. Totalt har selskapet nå hentet 86,4 milliarder yen. Pengene skal gå til AI for roboter, automatisering av hele fabrikker og lagre og vekst utenfor Japan. Mujin vurderer også leasing av store anlegg og månedsbetaling for roboter.",
+    "poeng": "Leasing og månedspris er godt kjent fra truckmarkedet. Kommer det på roboter også, blir det lettere for kundene å sammenligne de to. Foreløpig er dette bare noe Mujin vurderer.",
+    "laer": "Vis kundene månedskostnaden for truck og automatisering side om side, med service inkludert. Da kan de sammenligne løsninger uten å starte med en stor investering."
+   },
+   "en": {
+    "tittel": "Mujin raises 26.8 billion yen and considers monthly robot pricing",
+    "tekst": "Japanese robotics company Mujin has raised 26.8 billion yen in an extension of its latest funding round. It has now raised 86.4 billion yen in total. The money will go to AI for robots, automation of entire factories and warehouses, and growth outside Japan. Mujin is also considering leasing for large systems and monthly payment for robots.",
+    "poeng": "Leasing and monthly pricing are well known in the forklift market. If they reach robots too, customers can compare the two more easily. For now, this is only something Mujin is considering.",
+    "laer": "Show customers the monthly cost of trucks and automation side by side, with service included. They can then compare solutions without starting from a large investment."
+   }
+  },
+  {
+   "id": "okbas-batterilading",
+   "tema": "flate",
+   "dato": "2026-12-21",
+   "kilde": "Logistikk Inside",
+   "url": "https://www.logistikkinside.no/batterianlegg-elektriske-lastebiler-hurtiglading/transportselskap-omgar-treg-nettutbygging-med-lokalt-batterianlegg/1384410",
+   "sprak": "no",
+   "ekstra": [
+    {
+     "kilde": "Anlegg & Transport",
+     "url": "https://www.at.no/transport/lader-tunge-lastebiler-uten-ny-trafo/1384470"
+    }
+   ],
+   "no": {
+    "tittel": "Trøndersk transportør lader fra batteri i stedet for å vente på nettet",
+    "tekst": "OKBAS i Melhus tok 16. desember i bruk en ladestasjon med eget batteri på 1 305 kWh. Batteriet lades jevnt fra strømtilkoblingen de allerede har, og gir full effekt når en lastebil kobles til. Anlegget kommer fra Kverneland Energi i Rogaland. Enova har støttet prosjektet med 3 millioner kroner.",
+    "poeng": "Bedriften slipper ny transformator, og effekttoppene som gir høyere nettleie, blir lavere. Saken gjelder lastebiler, men svak strømtilkobling kan også stoppe elektriske trucker på et lager.",
+    "laer": "Spør om strømkapasitet tidlig når en kunde vil bytte fra diesel til elektrisk. Kartlegg når truckene lades, og om ladingen kan spres, før dere foreslår antall ladere."
+   },
+   "en": {
+    "tittel": "Norwegian haulier charges from a battery instead of waiting for the grid",
+    "tekst": "On 16 December, OKBAS in Melhus, Norway, started using a charging station with its own 1,305 kWh battery. The battery charges steadily from the existing grid connection and delivers full power when a lorry plugs in. The system comes from Norwegian supplier Kverneland Energi. State agency Enova supported the project with NOK 3 million.",
+    "poeng": "The company avoids a new transformer, and the power peaks that raise grid fees become lower. The story is about lorries, but a weak grid connection can also hold back electric forklifts in a warehouse.",
+    "laer": "Ask about power capacity early when a customer wants to move from diesel to electric. Map when the trucks charge, and whether charging can be spread out, before you propose a number of chargers."
+   }
+  },
+  {
+   "id": "dachser-frigoscandia",
+   "tema": "ma",
+   "dato": "2026-12-21",
+   "kilde": "Logistikk Inside",
+   "url": "https://www.logistikkinside.no/dachser-norway-frigoscandia-norway-lagerlogistikk/overtok-41500-kalde-palleplasser/1384170",
+   "sprak": "no",
+   "no": {
+    "tittel": "Dachser samler 41 500 kalde palleplasser i Norge",
+    "tekst": "Frigoscandia Norway ble 15. desember formelt en del av Dachser Norway, nesten to år etter oppkjøpet. Dachser driver nå tre kjøle- og fryselagre på Rud, i Larvik og på Rudshøgda, med 41 000 palleplasser for frysevarer og 500 for kjølevarer. Tidlig i 2027 starter arbeidet med å bytte teknisk infrastruktur. Dachsers eget lagerstyringssystem skal inn på alle tre stedene i første kvartal.",
+    "poeng": "Når et lager får ny eier og nytt system, blir ofte leverandører og avtaler vurdert på nytt. Saken sier ikke noe om trucker eller serviceavtaler.",
+    "laer": "Følg med på oppkjøp og systembytter hos kundene. Ta kontakt tidlig og spør hvem som bestemmer nå, og hvilke avtaler som skal samles."
+   },
+   "en": {
+    "tittel": "Dachser brings together 41,500 cold pallet spaces in Norway",
+    "tekst": "Frigoscandia Norway formally became part of Dachser Norway on 15 December, almost two years after the acquisition. Dachser now runs three cold stores in Rud, Larvik and Rudshøgda, with 41,000 pallet spaces for frozen goods and 500 for chilled goods. Work to replace the technical infrastructure starts early in 2027. Dachser’s own warehouse management system is due at all three sites in the first quarter.",
+    "poeng": "When a warehouse gets a new owner and a new system, suppliers and contracts are often reviewed. The story says nothing about trucks or service contracts.",
+    "laer": "Watch for acquisitions and system changes among your customers. Get in touch early and ask who makes the decisions now, and which contracts will be combined."
+   }
+  },
+  {
+   "id": "haisafer-k7",
+   "tema": "sikkerhet",
+   "dato": "2026-12-21",
+   "kilde": "LNEWS",
+   "url": "https://www.lnews.jp/2026/12/s1221107.html",
+   "sprak": "ja",
+   "no": {
+    "tittel": "Japansk AI-varsler kan ettermonteres på mange trucker",
+    "tekst": "Japan Twenty-One lanserte 21. desember HAISafer K7, et varslingssystem som ettermonteres på gaffeltrucker. Inntil fire kameraer ser rundt hele trucken og varsler når personer eller kjøretøy kommer for nær. Avstanden kan stilles fra rundt 1,5 til 7 meter. Veiledende pris i Japan er 215 000 yen med fire kameraer, pluss 60 000 yen for montering, uten avgift.",
+    "poeng": "Forgjengeren oppdaget bare personer. Prisen er offentlig, og monteringen er en egen tjeneste. Det gjør dette til et mulig tilbud også for trucker som allerede er i drift. Kilden viser ingen tall på færre ulykker.",
+    "laer": "Se på ettermontert sikkerhetsutstyr som en del av serviceavtalen. Tilby en fast pakke med utstyr, montering og en kort gjennomgang med førerne, og test varselavstanden hos kunden."
+   },
+   "en": {
+    "tittel": "Japanese AI warning system can be retrofitted to many forklifts",
+    "tekst": "On 21 December, Japan Twenty-One launched HAISafer K7, a warning system retrofitted to forklifts. Up to four cameras cover the area around the truck and warn when people or vehicles get too close. The distance can be set from about 1.5 to 7 metres. The suggested price in Japan is 215,000 yen with four cameras, plus 60,000 yen for installation, excluding tax.",
+    "poeng": "The previous model only detected people. The price is public, and installation is a separate service. That makes this a possible offer for trucks already in use as well. The source gives no figures on fewer accidents.",
+    "laer": "Consider retrofitted safety equipment as part of the service contract. Offer a fixed package with equipment, installation and a short session with the operators, and test the warning distance at the customer’s site."
+   }
+  },
+  {
+   "id": "unfi-joliet",
+   "tema": "lager",
+   "dato": "2026-12-21",
+   "kilde": "Supply Chain Dive",
+   "url": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Matgrossist automatiserte over 60 % av dagligvarene, men er ikke i mål",
+    "tekst": "Den amerikanske matgrossisten UNFI har tatt i bruk automatisk håndtering av hele kartonger på lageret i Joliet i Illinois. Systemet tar over 60 % av volumet av dagligvarer der. Ledelsen sier at det trengs mer arbeid før lageret leverer jevnt det kundene trenger. UNFI har også innført nytt lagerstyringssystem på 11 steder. Utrullingen har pause i høytiden og fortsetter i 2027.",
+    "poeng": "Et anlegg som er satt i drift, er ikke det samme som et anlegg som leverer jevnt. Det er også verdt å merke seg at UNFI stopper utrullingen i den travleste tiden.",
+    "laer": "Avtal en innkjøringsperiode med klare mål når dere leverer automatisering. Legg oppstarten utenom høysesongen, og avtal hvem som følger opp de første ukene."
+   },
+   "en": {
+    "tittel": "Food wholesaler automated over 60% of grocery volume but is not done yet",
+    "tekst": "US food wholesaler UNFI has brought full-case automation into use at its warehouse in Joliet, Illinois. The system handles more than 60% of the grocery volume there. Management says more work is needed before the site consistently meets customer needs. UNFI has also introduced a new warehouse management system at 11 sites. The rollout is paused for the holidays and resumes in 2027.",
+    "poeng": "A system that is in operation is not the same as a system that delivers consistently. It is also worth noting that UNFI pauses the rollout during its busiest period.",
+    "laer": "Agree on a run-in period with clear targets when you deliver automation. Schedule start-up outside peak season, and agree who follows up during the first weeks."
+   }
+  },
+  {
+   "id": "kundeservice-2027",
+   "tema": "kurs",
+   "dato": "2026-12-21",
+   "kilde": "CX Dive",
+   "url": "https://www.customerexperiencedive.com/news/4-customer-service-predictions-2027/886335/",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "Gartner",
+     "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-survey-finds-21-percent-of-service-and-support-leaders-have-reduced-human-agent-headcount-because-of-ai"
+    }
+   ],
+   "no": {
+    "tittel": "Kundenes egne AI-agenter kan bli neste utfordring for kundeservice",
+    "tekst": "Gartner venter at en av fire kunder i 2028 bruker en personlig AI-agent til å ta opp servicesaker de ellers hadde latt ligge. Forrester tror at en av ti merkevarer velger bort AI mot kunden for å skille seg ut. I en undersøkelse Gartner gjorde blant 275 serviceledere, hadde 21 % kuttet bemanning på grunn av AI. 7 % hadde ansatt folk igjen, og 11 % planla det.",
+    "poeng": "Flere små saker kan bli meldt inn når en maskin gjør jobben for kunden. Tallene for 2027 og 2028 er spådommer, ikke fakta. Undersøkelsen viser at de fleste ikke har kuttet folk.",
+    "laer": "La AI ta enkle spørsmål, som status på en serviceordre, og gjør det lett å nå et menneske når trucken står. Avklar også hva en AI-agent får bestille på vegne av kunden."
+   },
+   "en": {
+    "tittel": "Customers’ own AI agents may be the next challenge for customer service",
+    "tekst": "Gartner expects one in four customers to use a personal AI agent by 2028 to raise service issues they would otherwise have dropped. Forrester believes one in ten brands will avoid customer-facing AI to stand out. In a Gartner survey of 275 service leaders, 21% had cut staff because of AI. 7% had rehired people, and 11% planned to.",
+    "poeng": "More small issues may be reported when a machine does the work for the customer. The figures for 2027 and 2028 are predictions, not facts. The survey shows that most have not cut staff.",
+    "laer": "Let AI handle simple questions, such as the status of a service order, and make it easy to reach a person when a truck is down. Also decide what an AI agent may order on a customer’s behalf."
+   }
+  },
+  {
+   "id": "sla-ikke-nok",
+   "tema": "service",
+   "dato": "2026-12-18",
+   "kilde": "Field Service News",
+   "url": "https://www.fieldservicenews.com/what-comes-after-meeting-the-service-level/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Alle servicefrister holdt, men samme feil kom tre ganger",
+    "tekst": "Field Service News beskriver et tenkt tilfelle: En leverandør holder alle avtalte frister, men samme feil kommer tilbake tre ganger. Forslaget er å avtale et felles mål for driften, for eksempel tilgjengelighet, i tillegg til responstid. Saken bygger på et foredrag av Derrek Clarke i programvareselskapet Planon.",
+    "poeng": "Kunden kjøper oppetid, ikke raske utrykninger. Planon selger programvare for service, og saken har ingen tall som viser effekten. Tanken er likevel lett å prøve i en vanlig serviceavtale.",
+    "laer": "Velg én kunde og ett mål, for eksempel færre gjentatte feil på samme truck innen 30 dager. Gå gjennom tallet sammen på neste statusmøte, ved siden av responstiden."
+   },
+   "en": {
+    "tittel": "Every service deadline met, but the same fault came back three times",
+    "tekst": "Field Service News describes a hypothetical case: a provider meets every agreed deadline, but the same fault returns three times. It suggests agreeing on a shared operational goal, such as availability, in addition to response time. The article builds on a talk by Derrek Clarke of software company Planon.",
+    "poeng": "The customer buys uptime, not fast call-outs. Planon sells service software, and the article has no figures showing the effect. The idea is still easy to try in an ordinary service contract.",
+    "laer": "Pick one customer and one goal, such as fewer repeat faults on the same truck within 30 days. Review the figure together at the next status meeting, alongside response time."
+   }
+  },
+  {
+   "id": "allstate-driftsstans",
+   "tema": "service",
+   "dato": "2026-12-17",
+   "kilde": "CX Dive",
+   "url": "https://www.customerexperiencedive.com/news/lessons-from-allstate-communicated-customer-service-downtime/886216/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Slik sa Allstate fra da kundeservice gikk ned etter dataangrep",
+    "tekst": "Det amerikanske forsikringsselskapet Allstate måtte stenge flere systemer etter dataangrep som startet 18. november. Det rammet også kundeservice. 25. november la selskapet ut en melding om hva kundene fortsatt kunne få hjelp til, og 1. desember meldte det at alt var oppe igjen. Gartner råder bedrifter til å si fra raskt og ha en ferdig plan med faste roller.",
+    "poeng": "Kunder tåler ofte en stans, men ikke stillhet. En serviceavdeling er også avhengig av telefon, ordresystem og delelager på nett.",
+    "laer": "Lag en enkel plan for den dagen systemene er nede: hvem som varsler kundene, hvilket nummer som gjelder, og hvordan teknikerne får oppdrag på papir. Øv på den én gang i året."
+   },
+   "en": {
+    "tittel": "How Allstate told customers when service went down after cyberattacks",
+    "tekst": "US insurer Allstate had to shut down several systems after cyberattacks that began on 18 November. Customer service was also affected. On 25 November it posted a message on what customers could still get help with, and on 1 December it said everything was back up. Gartner advises companies to communicate quickly and have a ready plan with defined roles.",
+    "poeng": "Customers often accept an outage, but not silence. A service department also depends on phones, order systems and online parts stock.",
+    "laer": "Make a simple plan for the day the systems are down: who alerts customers, which number to use, and how technicians get jobs on paper. Practise it once a year."
+   }
+  },
   {
    "id": "maskinforordning-2027",
    "tema": "sikkerhet",
@@ -812,14 +1024,14 @@
  ],
  "tall": [
   {
-   "sak": "hangcha-lingtra",
+   "sak": "dhl-robotleie-julen",
    "no": [
-    "2 %",
-    "av trucksalget har vært førerløse trucker i 30 år, ifølge Hangchas sjefsforsker."
+    "43 %",
+    "flere roboter hos DHL Supply Chain i Nord-Amerika i julerushet, noen av dem leid for sesongen."
    ],
    "en": [
-    "2%",
-    "of forklift sales have been driverless for 30 years, says Hangcha’s chief scientist."
+    "43%",
+    "more robots at DHL Supply Chain in North America for peak season, some rented just for the period."
    ]
   },
   {
