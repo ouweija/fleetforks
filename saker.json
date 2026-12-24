@@ -1,6 +1,6 @@
 {
  "navn": "Fleet & Forks",
- "oppdatert": "2026-12-23",
+ "oppdatert": "2026-12-24",
  "hovedsak": "maskinforordning-2027",
  "saker": [
   {
@@ -1020,6 +1020,220 @@
     "laer": "Training on the specific truck is a requirement, not an extra. It can be offered as a standard part of every delivery."
    },
    "sprak": "no"
+  },
+  {
+   "id": "personlige-ai-agenter",
+   "tema": "kurs",
+   "dato": "2026-12-22",
+   "kilde": "CX Dive",
+   "url": "https://www.customerexperiencedive.com/news/think-twice-before-blocking-customers-personal-ai/886610/",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "Zoom",
+     "url": "https://www.zoom.com/en/blog/metrigy-personal-ai-agents-customer-service/"
+    }
+   ],
+   "no": {
+    "tittel": "Over halvparten av bedriftene har fått henvendelser fra kundenes AI-agenter",
+    "tekst": "56 % av bedriftene i en ny undersøkelse fra Metrigy har bekreftet at kunders personlige AI-agenter har tatt kontakt. I april var tallet 12 %. Agentene henter oftest informasjon, avtaler tid og sjekker ordrer. Metrigy råder bedrifter til å kjenne igjen agentene og bekrefte hvem de handler for, ikke å blokkere dem.",
+    "poeng": "Undersøkelsen er laget sammen med Zoom, som selger kundeserviceløsninger. Noe av økningen skyldes at de to målingene er gjort på ulike måter. Retningen er likevel tydelig: noen henvendelser kommer nå fra en maskin på vegne av kunden.",
+    "laer": "Bestem hva en AI-agent får gjøre hos dere. Åpne svar om åpningstider og ordrestatus er lite risikabelt. Bestilling av service, deler eller leie bør kunden bekrefte selv."
+   },
+   "en": {
+    "tittel": "More than half of companies have been contacted by customers’ AI agents",
+    "tekst": "56% of companies in a new Metrigy study have confirmed contact from customers’ personal AI agents. In April the figure was 12%. The agents mostly gather information, make appointments and check orders. Metrigy advises companies to identify the agents and verify who they act for, not to block them.",
+    "poeng": "The study was made with Zoom, which sells customer service software. Part of the increase comes from differences in how the two surveys were done. The direction is still clear: some enquiries now come from a machine acting for the customer.",
+    "laer": "Decide what an AI agent may do with you. Open answers about opening hours and order status carry little risk. Customers should confirm orders for service, parts or rental themselves."
+   }
+  },
+  {
+   "id": "selini-sticar",
+   "tema": "ma",
+   "dato": "2026-12-17",
+   "kilde": "TCE Magazine",
+   "url": "https://www.tcemagazine.it/80845/cami2-gruppo-selini-rileva-da-kiloutou-lattivita-di-carrelli-elevatori-industriali-di-sticar/",
+   "sprak": "it",
+   "no": {
+    "tittel": "Italiensk truckforhandler overtar 350 leietrucker og 250 serviceavtaler",
+    "tekst": "Cami2 i Padova, en del av Selini-gruppen, overtar truckvirksomheten til Sticar fra utleieselskapet Kiloutou. Med følger rundt 350 trucker på langtidsleie og rundt 250 aktive vedlikeholdsavtaler. Flåten Cami2 forvalter, vokser til rundt 3 500 trucker, og selskapet får over 40 teknikere i området. Kiloutou vil heller satse på korttidsleie.",
+    "poeng": "Det er leieavtalene, serviceavtalene og folkene som blir kjøpt. Kiloutou kjøpte Sticar i 2019 og selger nå truckdelen videre. Sjefen i Kiloutou Italia sier at det første kravet var trygghet for kunder og ansatte.",
+    "laer": "Store utleiere kan velge å gå ut av truck når det ikke passer strategien. Følg med på hvem i ditt område som har trucker på siden av hovedvirksomheten. Avtalene deres kan bli til salgs."
+   },
+   "en": {
+    "tittel": "Italian forklift dealer takes over 350 rental trucks and 250 service contracts",
+    "tekst": "Cami2 in Padua, part of the Selini Group, is taking over the Sticar forklift business from rental company Kiloutou. It includes about 350 trucks on long-term rental and about 250 active maintenance contracts. The fleet Cami2 manages grows to about 3,500 trucks, and it will have more than 40 technicians in the area. Kiloutou wants to focus on short-term rental.",
+    "poeng": "What is being bought is the rental contracts, the service contracts and the people. Kiloutou bought Sticar in 2019 and is now selling on the forklift part. The head of Kiloutou Italia says the first condition was continuity for customers and staff.",
+    "laer": "Large rental companies may leave forklifts when they no longer fit the strategy. Watch who in your area runs forklifts beside their main business. Their contracts may come up for sale."
+   }
+  },
+  {
+   "id": "hyster-yale-nedgradert",
+   "tema": "truck",
+   "dato": "2026-12-21",
+   "kilde": "MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-hyster-yale-nyse-hy-cut-to-market-perform-at-northland-securities-2026-12-21/",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "Hyster-Yale",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261105cl90514/hyster-yale-announces-third-quarter-2026-results"
+    }
+   ],
+   "no": {
+    "tittel": "Hyster-Yale får flere ordre, men tror ikke lønnsomheten følger like raskt",
+    "tekst": "Northland Securities har senket anbefalingen på Hyster-Yale-aksjen til nøytral, med kursmål 20 dollar. I tredje kvartal falt truckomsetningen 17 %, til 775,5 millioner dollar, og truckdelen tapte 10,7 millioner dollar på driften. Ordreinngangen var samtidig 45 % høyere enn året før. Selskapet har startet et program som skal spare minst 100 millioner dollar i året når det er ferdig, etter planen i 2029.",
+    "poeng": "Selskapet venter at lønnsomheten henter seg inn saktere enn etterspørselen i 2027. Det skal slå sammen fabrikker og slutte med hydrogenceller. Truckomsetningen i Europa, Midtøsten og Afrika falt 18 %.",
+    "laer": "Når en produsent legger om, spør kundene om leveringstid, deler og modeller som forsvinner. Ha svarene klare for egne merker, og kjenn til situasjonen hos konkurrentene uten å skremme kunden."
+   },
+   "en": {
+    "tittel": "Hyster-Yale wins more orders but expects profits to recover more slowly",
+    "tekst": "Northland Securities has cut its rating on Hyster-Yale shares to neutral, with a price target of $20. In the third quarter, lift truck revenue fell 17% to $775.5 million, and the lift truck business made an operating loss of $10.7 million. At the same time, bookings were 45% higher than a year earlier. The company has started a programme meant to save at least $100 million a year when complete, planned for 2029.",
+    "poeng": "The company expects profits to recover more slowly than demand in 2027. It will consolidate plants and leave the hydrogen fuel cell business. Lift truck revenue in Europe, the Middle East and Africa fell 18%.",
+    "laer": "When a manufacturer restructures, customers ask about lead times, parts and discontinued models. Have answers ready for your own brands, and know the situation at competitors without scaring the customer."
+   }
+  },
+  {
+   "id": "daimler-mtv",
+   "tema": "service",
+   "dato": "2026-12-21",
+   "kilde": "EuropaWire",
+   "url": "https://news.europawire.eu/daimler-truck-builds-a-uk-service-footprint-as-second-dealership-acquisition-takes-network-to-16-sites/2026/12/21/16/58/04/196198",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "Van Reviewer",
+     "url": "https://vanreviewer.co.uk/news/midlands-truck-and-van-bought-by-daimler-truck/"
+    }
+   ],
+   "no": {
+    "tittel": "Daimler Truck kjøper forhandleren for å eie servicen selv",
+    "tekst": "Daimler Truck har kjøpt den britiske lastebilforhandleren Midlands Truck & Van, med 10 avdelinger og rundt 550 ansatte. Det er det andre britiske forhandlerkjøpet i år, og selskapet eier nå 16 avdelinger i landet. Målet er rundt 60 % flere egne salgs- og servicesteder i Europa i 2030 enn i 2024. Prisen er ikke oppgitt.",
+    "poeng": "Lastebilprodusenten sier at egne avdelinger styrker servicevirksomheten og gjør selskapet mer robust. Kjøpet gir også teknikere med opplæring på elektriske kjøretøy. Vi har ikke funnet tegn til at dette gjelder truckbransjen direkte, men tankegangen er kjent også der.",
+    "laer": "Produsenter vil nærmere kunden og serviceinntektene. En forhandler står sterkest med dokumentert kvalitet: fornøyde kunder, kort responstid og teknikere med riktig opplæring. Mål dette, og vis tallene til både kunde og leverandør."
+   },
+   "en": {
+    "tittel": "Daimler Truck buys the dealer to own the service itself",
+    "tekst": "Daimler Truck has bought the British truck dealer Midlands Truck & Van, with 10 locations and about 550 employees. It is the second UK dealer purchase this year, and the company now owns 16 sites in the country. The goal is about 60% more directly owned sales and service sites in Europe by 2030 than in 2024. The price was not disclosed.",
+    "poeng": "The truck maker says owning its retail sites strengthens the service business and makes the company more resilient. The deal also brings technicians trained on electric vehicles. We have found no sign that this affects forklifts directly, but the thinking is familiar there too.",
+    "laer": "Manufacturers want to be closer to the customer and the service revenue. A dealer is strongest with documented quality: satisfied customers, short response times and properly trained technicians. Measure it, and show the figures to both customers and suppliers."
+   }
+  },
+  {
+   "id": "slapstack-kamera",
+   "tema": "flate",
+   "dato": "2026-12-18",
+   "kilde": "VC Magazin",
+   "url": "https://www.vc-magazin.de/blog/2026/12/18/vom-autonomen-lager-zum-kamerasystem/",
+   "sprak": "de",
+   "no": {
+    "tittel": "Tysk oppstart droppet førerløse trucker og setter kamera på de gamle",
+    "tekst": "SLAPStack i Dortmund ville først automatisere lagre med førerløse trucker. Nå selger selskapet TrackRack, et kamerasystem som ifølge selskapet monteres på eksisterende trucker på minutter. Det finner posisjonen til truck og varer, leser strekkoder og dokumenterer flyttinger med bilde og video. Systemet kom på markedet i midten av 2026 og har så langt én kunde i drift.",
+    "poeng": "Førerløse trucker er fortsatt målet, men ligger langt fram. Data fra vanlige trucker skal bane vei. Med én kunde i drift er løsningen lite prøvd.",
+    "laer": "Mange kunder er ikke klare for førerløse trucker, men vil vite hvor varene er. Ettermontert utstyr kan være et første steg. Spør kunden hvor mye tid som går til skanning og leting før dere foreslår automatisering."
+   },
+   "en": {
+    "tittel": "German start-up dropped driverless trucks and puts cameras on existing ones",
+    "tekst": "SLAPStack in Dortmund first wanted to automate warehouses with driverless trucks. It now sells TrackRack, a camera system it says can be mounted on existing forklifts in minutes. It locates trucks and goods, reads barcodes and documents movements with photo and video. The system reached the market in mid-2026 and so far has one customer live.",
+    "poeng": "Driverless trucks remain the goal, but a distant one. Data from ordinary trucks is meant to pave the way. With one customer live, the solution has little track record.",
+    "laer": "Many customers are not ready for driverless trucks but want to know where their goods are. Retrofitted equipment can be a first step. Ask how much time goes to scanning and searching before you propose automation."
+   }
+  },
+  {
+   "id": "atlas-levo",
+   "tema": "robot",
+   "dato": "2026-12-21",
+   "kilde": "Robotics & Automation News",
+   "url": "https://roboticsandautomationnews.com/2026/12/21/atlas-robotics-to-showcase-autonomous-pallet-jack-at-ces-2027/109239/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Selvkjørende palletruck leies ut med prøvetid og avtalte mål",
+    "tekst": "Atlas Robotics viser den selvkjørende palletrucken LeVO på CES i Las Vegas 6.–9. januar. Den løfter 2 500 kg og skal ifølge selskapet tømme eller laste en tilhenger med 26 paller på under 30 minutter. Kunden betaler månedlig, uten kjøp først. Avtalen har prøvetid og mål for ytelsen, og kunden kan avslutte hvis målene ikke nås.",
+    "poeng": "Atlas oppgir over 135 000 flyttede paller siden august 2024 og 99 % oppetid. Tallene er ikke bekreftet av andre. Det mest interessante er avtalen, der leverandøren tar mer av risikoen.",
+    "laer": "Prøvetid og avtalte mål gjør det lettere for kunden å si ja. Vurder det samme for automatisering: bli enige om to eller tre mål før start, og avtal hva som skjer hvis de ikke nås."
+   },
+   "en": {
+    "tittel": "Autonomous pallet jack is rented with a trial period and agreed targets",
+    "tekst": "Atlas Robotics will show its autonomous pallet jack LeVO at CES in Las Vegas on 6–9 January. It lifts 2,500 kg and, according to the company, can load or unload a trailer with 26 pallets in under 30 minutes. Customers pay monthly with no upfront purchase. The deal has a trial period and performance targets, and customers can leave if the targets are not met.",
+    "poeng": "Atlas reports more than 135,000 pallets moved since August 2024 and 99% uptime. The figures have not been independently verified. The most interesting part is the contract, where the supplier takes more of the risk.",
+    "laer": "A trial period and agreed targets make it easier for the customer to say yes. Consider the same for automation: agree on two or three targets before the start, and on what happens if they are not met."
+   }
+  },
+  {
+   "id": "kuehne-nagel-freja",
+   "tema": "ma",
+   "dato": "2026-12-18",
+   "kilde": "Dagens Logistik",
+   "url": "https://dagenslogistik.se/kuehnenagel-koper-freja-logistics/",
+   "sprak": "sv",
+   "ekstra": [
+    {
+     "kilde": "VerkehrsRundschau",
+     "url": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/kuehne-nagel-will-freja-uebernehmen-und-landverkehr-ausbauen-3964397"
+    },
+    {
+     "kilde": "VerkehrsRundschau, rammeavtale",
+     "url": "https://www.verkehrsrundschau.de/nachrichten/lager-umschlag/jungheinrich-liefert-5000-flurfoerderzeuge-an-kuehne-nagel-3910107"
+    }
+   ],
+   "no": {
+    "tittel": "Kuehne+Nagel vil kjøpe Freja og blir større i Norden",
+    "tekst": "Kuehne+Nagel har avtalt å kjøpe hele det danske transportselskapet Freja. Freja har rundt 1 200 ansatte i sju land, blant annet i Norden, og omsatte for rundt 8,7 milliarder svenske kroner fra mai 2025 til april 2026. Selskapet driver med veitransport, lager og tredjepartslogistikk. Kjøpet må godkjennes av konkurransemyndighetene.",
+    "poeng": "Store logistikkonsern kjøper truck sentralt. I september ble det kjent at Jungheinrich skal levere rundt 5 000 trucker til Kuehne+Nagel i en rammeavtale. Det er ikke kjent om Frejas lagre blir en del av den.",
+    "laer": "Når en kunde får ny eier, kan truckavtalen bli flyttet til en sentral innkjøper. Sjekk når avtalene med slike kunder går ut, og finn ut hvem som bestemmer etter kjøpet."
+   },
+   "en": {
+    "tittel": "Kuehne+Nagel plans to buy Freja and grow in the Nordics",
+    "tekst": "Kuehne+Nagel has agreed to buy the whole of Danish transport company Freja. Freja has about 1,200 employees in seven countries, including the Nordics, and had revenue of about SEK 8.7 billion from May 2025 to April 2026. It offers road transport, warehousing and contract logistics. The deal needs approval from competition authorities.",
+    "poeng": "Large logistics groups buy forklifts centrally. In September it became known that Jungheinrich will supply about 5,000 trucks to Kuehne+Nagel under a framework agreement. It is not known whether Freja’s warehouses will be part of it.",
+    "laer": "When a customer gets a new owner, the forklift contract may move to a central buyer. Check when contracts with such customers expire, and find out who decides after the deal."
+   }
+  },
+  {
+   "id": "gaussy-dhc",
+   "tema": "lager",
+   "dato": "2026-12-23",
+   "kilde": "LNEWS",
+   "url": "https://www.lnews.jp/2026/12/s1223601.html",
+   "sprak": "ja",
+   "no": {
+    "tittel": "Sorteringsrobot ga japansk lager 2,5 ganger høyere tempo",
+    "tekst": "Kosmetikk- og helsekostselskapet DHC har fått 2,5 ganger høyere produktivitet i sorteringen på lageret i Kawasaki, ifølge robotleverandøren Gaussy. Tallet gjelder to måneder etter at roboten Omnisorter ble tatt i bruk. Den sorterer varer som selger sakte, til 200 rom. Før ble ordrene sortert for hånd etter papirlister.",
+    "poeng": "Lageret håndterer rundt 9 700 ulike varer, og arbeidet var avhengig av folk som kjente dem. Nå kan også nye ansatte holde planlagt tempo. Sammenligningen er med papirlister, så gevinsten blir trolig mindre der arbeidet alt er digitalt.",
+    "laer": "Kort opplæringstid er et godt argument for automatisering, særlig for kunder med mange vikarer. Spør hvor lang tid en ny ansatt bruker på å komme opp i fart, og regn på hva det koster."
+   },
+   "en": {
+    "tittel": "Sorting robot gave Japanese warehouse 2.5 times higher productivity",
+    "tekst": "Cosmetics and health food company DHC has reached 2.5 times higher sorting productivity at its Kawasaki warehouse, according to robot supplier Gaussy. The figure applies two months after the Omnisorter robot went live. It sorts slow-moving goods into 200 compartments. Orders were previously sorted by hand from paper lists.",
+    "poeng": "The warehouse handles about 9,700 different items, and the work depended on people who knew them. Now new staff can also keep the planned pace. The comparison is with paper lists, so the gain is probably smaller where work is already digital.",
+    "laer": "Short training time is a good argument for automation, especially for customers with many temporary workers. Ask how long a new employee takes to get up to speed, and work out what it costs."
+   }
+  },
+  {
+   "id": "batteriavfall-forbud",
+   "tema": "flate",
+   "dato": "2026-12-22",
+   "kilde": "TCE Magazine",
+   "url": "https://www.tcemagazine.it/80885/batterie-al-litio-esauste-la-proposta-cinese-e-la-strada-europea/",
+   "sprak": "it",
+   "ekstra": [
+    {
+     "kilde": "The Brussels Times",
+     "url": "https://www.brusselstimes.com/2442746/eu-bans-black-mass-waste-exports-beyond-oecd-over-health-environment-fears"
+    }
+   ],
+   "no": {
+    "tittel": "EU stopper eksport av batterimasse til land utenfor OECD",
+    "tekst": "Siden 9. desember er det forbudt å eksportere «svart masse» fra EU til land utenfor OECD. Det er det metallrike pulveret som blir igjen når litiumbatterier kvernes, også batterier fra trucker. Minst to tredeler av massen har de siste årene gått ut av EU. Batteriprodusenten CATL foreslo i november at Europa sender brukte batterier til Kina og kjøper metallene tilbake.",
+    "poeng": "Europa kan kverne batteriene, men har for liten kapasitet til å skille ut metallene. En ekspert advarer om at forbudet kan gi høyere kostnader for industrien. Hva det betyr for prisen på innlevering av truckbatterier, er ikke kjent.",
+    "laer": "Flere kunder får litiumbatterier som en dag skal byttes. Avklar med leverandøren hvem som henter dem, hvem som betaler, og hvilke papirer kunden får. Ta det med i tilbudet."
+   },
+   "en": {
+    "tittel": "EU stops exports of battery black mass to non-OECD countries",
+    "tekst": "Since 9 December, exporting black mass from the EU to countries outside the OECD has been banned. It is the metal-rich powder left when lithium batteries are shredded, including forklift batteries. In recent years at least two thirds of it has left the EU. In November, battery maker CATL proposed that Europe send used batteries to China and buy the metals back.",
+    "poeng": "Europe can shred the batteries but has too little capacity to refine the metals. One expert warns that the ban could raise costs for industry. What it means for the price of returning forklift batteries is not known.",
+    "laer": "More customers are getting lithium batteries that will one day need replacing. Clarify with your supplier who collects them, who pays and what paperwork the customer gets. Include it in the quote."
+   }
   }
  ],
  "tall": [
@@ -1046,14 +1260,14 @@
    ]
   },
   {
-   "sak": "frontlinje-kundeservice",
+   "sak": "personlige-ai-agenter",
    "no": [
-    "19 %",
-    "av ansatte i førstelinjen føler seg fullt rustet til å løse kundens problem."
+    "56 %",
+    "av bedriftene i en undersøkelse har fått henvendelser fra kundenes egne AI-agenter."
    ],
    "en": [
-    "19%",
-    "of front-line workers feel fully equipped to solve the customer’s problem."
+    "56%",
+    "of companies in a survey have been contacted by customers’ own AI agents."
    ]
   }
  ]
