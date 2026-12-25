@@ -1,8 +1,206 @@
 {
  "navn": "Fleet & Forks",
- "oppdatert": "2026-12-24",
- "hovedsak": "maskinforordning-2027",
+ "oppdatert": "2026-12-25",
+ "hovedsak": "logisnext-jungheinrich-slutt",
  "saker": [
+  {
+   "id": "logisnext-jungheinrich-slutt",
+   "tema": "truck",
+   "dato": "2026-12-24",
+   "kilde": "Forkliftaction",
+   "url": "https://www.forkliftaction.com/news/logisnext-americas-and-jungheinrich-end-north-american-partnership.aspx?n=35064",
+   "sprak": "en",
+   "no": {
+    "tittel": "Jungheinrich og Logisnext går hver sin vei i Nord-Amerika",
+    "tekst": "Logisnext Americas og Jungheinrich avvikler avtalen om produksjon og distribusjon i Nord-Amerika etter 20 år. Logisnext har vært Jungheinrichs eneste produsent og distributør i USA, Canada og Mexico. Avviklingen skal ta flere år, og så skal hvert merke selge egne produkter gjennom egne forhandlere. Selskapene sier at garantier, serviceavtaler og kontrakter gjelder som før.",
+    "poeng": "To store truckmerker som har delt salgsapparat, blir konkurrenter i samme marked. Selskapene begrunner det med at produktene og prioriteringene har utviklet seg ulikt. Hvilke forhandlere som skal selge Jungheinrich etterpå, er ikke oppgitt.",
+    "laer": "Når et merke bytter distributør, spør kundene først om deler, garanti og service. Ha et kort og skriftlig svar klart. Gjelder det en konkurrent, kan det være et godt tidspunkt å ta kontakt med kundene deres."
+   },
+   "en": {
+    "tittel": "Jungheinrich and Logisnext part ways in North America",
+    "tekst": "Logisnext Americas and Jungheinrich are winding down their North American manufacturing and distribution agreement after 20 years. Logisnext has been Jungheinrich’s exclusive manufacturer and distributor in the US, Canada and Mexico. The transition will take several years, after which each brand will sell its own products through its own dealers. The companies say warranties, service commitments and contracts will be honoured.",
+    "poeng": "Two major truck brands that have shared a sales network will become competitors in the same market. The companies cite evolving product ranges and differing priorities. Which dealers will sell Jungheinrich afterwards has not been stated.",
+    "laer": "When a brand changes distributor, customers first ask about parts, warranty and service. Have a short written answer ready. If it concerns a competitor, it may be a good time to contact their customers."
+   }
+  },
+  {
+   "id": "utstyrsfinansiering-usa",
+   "tema": "truck",
+   "dato": "2026-12-24",
+   "kilde": "Forkliftaction",
+   "url": "https://www.forkliftaction.com/news/us-confidence-index-drops-in-december.aspx?n=35047",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "Material Handling Wholesaler",
+     "url": "https://www.mhwmag.com/nuts-bolts/capex-finance-index-november-2026/"
+    }
+   ],
+   "no": {
+    "tittel": "Lettere å få lån til utstyr i USA, men troen på 2027 svekkes",
+    "tekst": "Tillitsindeksen for amerikansk utstyrsfinansiering falt fra 60 til 53,2 i desember, det laveste siden mai 2025. Bare 9,5 % av de spurte tror økonomien blir bedre det neste halvåret, mot 23,8 % i november. Samtidig ble 80,4 % av lånesøknadene godkjent i november, det høyeste som er målt. Nye avtaler falt likevel 9 % fra oktober, til 11,3 milliarder dollar.",
+    "poeng": "Pengene er tilgjengelige, men færre avtaler ble inngått. Tallene gjelder alt slags utstyr, ikke bare truck. Mer enn halvparten av svarene i desember kom etter at den amerikanske sentralbanken hevet renten med 0,25 prosentpoeng.",
+    "laer": "Når kunder nøler, hjelper det å vise flere veier til samme truck: kjøp, leie, leasing eller forlenget avtale på den gamle. Vis månedskostnaden for hvert valg i samme tilbud."
+   },
+   "en": {
+    "tittel": "Equipment loans are easier to get in the US, but confidence is falling",
+    "tekst": "The US equipment finance confidence index fell from 60 to 53.2 in December, its lowest since May 2025. Only 9.5% of respondents expect the economy to improve over the next six months, down from 23.8% in November. Meanwhile, 80.4% of credit applications were approved in November, the highest on record. New business still fell 9% from October to $11.3 billion.",
+    "poeng": "Money is available, but fewer deals were signed. The figures cover all kinds of equipment, not only forklifts. More than half of the December responses came after the US central bank raised its rate by 0.25 percentage points.",
+    "laer": "When customers hesitate, it helps to show several routes to the same truck: purchase, rental, leasing or an extended agreement on the old one. Show the monthly cost of each option in the same quote."
+   }
+  },
+  {
+   "id": "teknikermangel-landbruk",
+   "tema": "service",
+   "dato": "2026-12-23",
+   "kilde": "Farm Equipment",
+   "url": "https://www.farm-equipment.com/articles/25958-rising-equipment-costs-continue-to-impact-dealers-outlook",
+   "sprak": "en",
+   "no": {
+    "tittel": "Over halvparten av teknikerjobbene sto tomme i mer enn 90 dager",
+    "tekst": "Tilgangen på teknikere er den tredje største bekymringen hos amerikanske landbruksforhandlere foran 2027, opp én plass. En rapport fra AED Foundation viser at 56 % av de ledige teknikerstillingene hos landbruksforhandlere sto tomme i mer enn 90 dager. 77 % av forhandlerne innen landbruk og anlegg sier at mangelen bremser veksten. Prisen på nytt utstyr er den største bekymringen for tredje år på rad.",
+    "poeng": "Landbruks- og anleggsforhandlere leter ofte etter de samme mekanikerne som truckbransjen. 65,3 % av landbruksforhandlerne venter også at hovedleverandøren øker prisene med 1–3 % neste år.",
+    "laer": "Regn ut hva en tom teknikerstilling koster i tapte servicetimer per måned. Da blir det lettere å begrunne lærlinger, bedre rekruttering og tiltak som får erfarne teknikere til å bli."
+   },
+   "en": {
+    "tittel": "Over half of technician jobs stayed open for more than 90 days",
+    "tekst": "Technician availability is the third-biggest concern for US farm equipment dealers ahead of 2027, up one place. An AED Foundation report shows that 56% of technician openings at farm equipment dealers stayed unfilled for more than 90 days. Among agriculture and construction dealers, 77% say the shortage is holding back growth. The cost of new equipment is the top concern for the third year running.",
+    "poeng": "Farm and construction equipment dealers often look for the same mechanics as the forklift industry. In addition, 65.3% of farm equipment dealers expect their main supplier to raise prices by 1–3% next year.",
+    "laer": "Work out what one vacant technician position costs in lost service hours each month. That makes it easier to justify apprentices, better recruitment and measures that keep experienced technicians."
+   }
+  },
+  {
+   "id": "vitamin-shoppe-carter",
+   "tema": "robot",
+   "dato": "2026-12-23",
+   "kilde": "Robotics & Automation News",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/the-vitamin-shoppe-selects-robust-ai-robots-for-warehouse-automation/109317/",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "Robust.AI, GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/22/3425982/0/en/robust-ai-announces-the-vitamin-shoppe-has-selected-its-carter-robots-to-scale-the-retailer-s-ecommerce-business.html"
+    }
+   ],
+   "no": {
+    "tittel": "Butikkjede bruker samme roboter til nettordrer og butikkpåfyll",
+    "tekst": "Amerikanske The Vitamin Shoppe har valgt mobile roboter fra Robust.AI til lageret i Arizona. Robotvognen Carter følger plukkerne og kontrollerer med kamera at riktig vare er plukket. Samme flåte skal håndtere både nettordrer og påfyll til kjedens over 635 butikker. Antall roboter, pris og oppstart er ikke oppgitt.",
+    "poeng": "Kjeden vil ifølge selskapene klare etterspørselstopper uten flere midlertidig ansatte. Medarbeiderne kan ta over styringen med et håndtak og så la roboten kjøre selv igjen. Resultater fra lageret finnes ikke ennå.",
+    "laer": "Spør kunden om alle ordretypene på lageret, ikke bare den travleste. En robotflåte som brukes til flere oppgaver, står mindre stille og er lettere å regne hjem."
+   },
+   "en": {
+    "tittel": "Retail chain uses the same robots for online orders and store replenishment",
+    "tekst": "US retailer The Vitamin Shoppe has chosen mobile robots from Robust.AI for its Arizona warehouse. The Carter robotic cart assists pickers and uses cameras to check that the right item has been picked. One fleet will handle both online orders and replenishment for the chain’s more than 635 stores. The number of robots, price and start date have not been disclosed.",
+    "poeng": "According to the companies, the chain wants to handle demand peaks without more temporary staff. Workers can take control with a handlebar and then let the robot drive itself again. There are no results from the warehouse yet.",
+    "laer": "Ask customers about every order type in the warehouse, not only the busiest one. A robot fleet used for several tasks stands idle less and is easier to justify financially."
+   }
+  },
+  {
+   "id": "kunder-ai-grenser",
+   "tema": "kurs",
+   "dato": "2026-12-23",
+   "kilde": "CX Dive",
+   "url": "https://www.customerexperiencedive.com/news/customers-expect-ai-make-experiences-better-comfort-has-limits/886636/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Kundene vil ha hjelp av AI, men ikke bare av AI",
+    "tekst": "To av fem amerikanske forbrukere foretrekker kundeservice med AI når et menneske er tilgjengelig ved behov. Færre enn én av ti vil ha AI som eneste mulighet. Sju av ti er komfortable med at AI hjelper til med et kjøp, men bare én av ti vil la den handle helt alene. Amperity har spurt 1 000 personer som handler hos butikk- og reiseselskaper.",
+    "poeng": "Den største bekymringen er feil eller villedende svar. Nesten tre av fire som bruker AI mye, må iblant gjenta seg selv når de bytter kanal. Undersøkelsen gjelder forbrukere, så bedriftskunder kan svare annerledes.",
+    "laer": "La AI ta enkle spørsmål, men vis tydelig hvordan kunden når et menneske. Sørg for at medarbeideren ser hva kunden alt har skrevet, så ingen må forklare feilen på trucken to ganger."
+   },
+   "en": {
+    "tittel": "Customers want help from AI, but not only from AI",
+    "tekst": "Two in five US consumers prefer customer service with AI when a human is available if needed. Fewer than one in ten want AI as the only option. Seven in ten are comfortable with AI helping with a purchase, but only one in ten would let it buy entirely on its own. Amperity surveyed 1,000 people who shop with retail and travel brands.",
+    "poeng": "The biggest concern is incorrect or misleading answers. Nearly three in four heavy AI users at least sometimes have to repeat themselves when switching channels. The survey covers consumers, so business customers may answer differently.",
+    "laer": "Let AI handle simple questions, but clearly show customers how to reach a person. Make sure the employee can see what the customer has already written, so nobody has to explain a truck fault twice."
+   }
+  },
+  {
+   "id": "eu-800-maskinstandarder",
+   "tema": "sikkerhet",
+   "dato": "2026-12-23",
+   "kilde": "Robotics & Automation News",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/eu-adopts-around-800-harmonized-machinery-standards-ahead-of-new-regulations/109371/",
+   "sprak": "en",
+   "no": {
+    "tittel": "EU klar med rundt 800 standarder til de nye maskinreglene",
+    "tekst": "EU-kommisjonen vedtok 16. desember en liste med rundt 800 standarder til den nye maskinforordningen. Listen skal etter planen kunngjøres 31. desember, og reglene gjelder i EU fra 20. januar 2027. En ny standard, EN 50742:2026, handler om å hindre at noen forstyrrer sikkerhetsfunksjoner gjennom programvare, data eller tilkoblinger.",
+    "poeng": "Det er frivillig å bruke standardene, men de gjør det enklere å vise at en maskin følger kravene de dekker. Fjernservice og programvareoppdateringer blir en del av sikkerhetsarbeidet, fordi de kan påvirke maskinens sikkerhetsinnstillinger.",
+    "laer": "Lag en fast rutine for programvareoppdateringer på trucker og roboter: hvem gjorde det, hvilken versjon ble lagt inn, og ble sikkerhetsfunksjonene testet etterpå? Spør leverandøren hvilke standarder nye modeller følger."
+   },
+   "en": {
+    "tittel": "EU readies about 800 standards for the new machinery rules",
+    "tekst": "On 16 December, the European Commission adopted a list of about 800 standards for the new Machinery Regulation. The list is scheduled for publication on 31 December, and the rules apply in the EU from 20 January 2027. A new standard, EN 50742:2026, covers protection against interference with safety functions through software, data or connections.",
+    "poeng": "Using the standards is voluntary, but they make it easier to show that a machine meets the requirements they cover. Remote service and software updates become part of safety work, because they can affect a machine’s safety settings.",
+    "laer": "Set up a fixed routine for software updates on trucks and robots: who did it, which version was installed, and were the safety functions tested afterwards? Ask suppliers which standards new models follow."
+   }
+  },
+  {
+   "id": "ai-uten-kontroll",
+   "tema": "service",
+   "dato": "2026-12-23",
+   "kilde": "Dagens Logistik",
+   "url": "https://dagenslogistik.se/industriell-ai-pa-frammarsch/",
+   "sprak": "sv",
+   "ekstra": [
+    {
+     "kilde": "IFS",
+     "url": "https://www.ifs.com/en/insights/news/ifs-industrial-index-2026-reveals-the-factory-floor-is-surging-ahead-in-ai-usage"
+    }
+   ],
+   "no": {
+    "tittel": "Ni av ti ser nytte av AI, men få kontrollerer svarene",
+    "tekst": "Over 90 % av de spurte i en undersøkelse fra programvareselskapet IFS sier at AI har gitt forbedringer. Bare 11 % har kontrollert AI-resultatene i kritiske prosesser, og 4 % krever at et menneske godkjenner beslutninger som AI har hjulpet med. I Sverige har 36 % tatt i bruk AI-agenter, mot 43 % globalt. IFS spurte 2 275 ledere og ansatte, og la først fram undersøkelsen i oktober.",
+    "poeng": "Bruken vokser raskere enn kontrollen. Over 70 % stoler likevel på egne regler for sikkerhet og data. IFS selger selv AI til industrien, så les tallene med det i bakhodet.",
+    "laer": "Bestem hvilke AI-svar et menneske alltid skal godkjenne før de brukes. Gode steder å starte er feilsøking på bremser og løft, tilbud med pris og svar om garanti."
+   },
+   "en": {
+    "tittel": "Nine in ten see benefits from AI, but few check the answers",
+    "tekst": "More than 90% of respondents in a survey by software company IFS say AI has brought improvements. Only 11% have validated AI results in critical processes, and 4% require a human to approve AI-supported decisions. In Sweden, 36% have introduced AI agents, compared with 43% globally. IFS surveyed 2,275 leaders and employees, and first presented the study in October.",
+    "poeng": "Use is growing faster than control. Over 70% still trust their own safety and data policies. IFS itself sells AI to industry, so read the figures with that in mind.",
+    "laer": "Decide which AI answers a person must always approve before they are used. Good places to start are fault-finding on brakes and lifting systems, priced quotes and warranty answers."
+   }
+  },
+  {
+   "id": "dekkskanner-vegvesenet",
+   "tema": "flate",
+   "dato": "2026-12-22",
+   "kilde": "Logistikk Inside",
+   "url": "https://www.logistikkinside.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385209",
+   "sprak": "no",
+   "no": {
+    "tittel": "AI finner slitte dekk mens vogntoget kjører",
+    "tekst": "Statens vegvesen setter opp flere dekkskannere langs viktige veier. Lasere i veibanen måler mønsterdybden, og kameraer med AI kjenner igjen dekktype og slitasje. På Svinesund hadde rundt 10 % av de registrerte vogntogene slitte dekk eller andre feil på dekkutstyret. Av kjøretøyene som ble stanset for dekkfeil, hadde 40 % også feil på bremser, lys eller understell.",
+    "poeng": "Ett vogntog som står fast, kan koste samfunnet 2,8–7,5 millioner kroner, ifølge en beregning fra Vianova i 2024. Dataene kan senere brukes til å varsle transportørene om slitasje, slik at de kan planlegge dekkskift.",
+    "laer": "Ett synlig slitasjetegn kan avsløre flere feil. Legg inn en fast kontroll av bremser, lys og understell når teknikeren finner slitte hjul på en truck, og send kunden bilder sammen med forslaget til reparasjon."
+   },
+   "en": {
+    "tittel": "AI spots worn tyres while the truck is moving",
+    "tekst": "The Norwegian Public Roads Administration is installing more tyre scanners along important roads. Lasers in the road measure tread depth, while cameras with AI recognise tyre type and wear. At Svinesund, about 10% of the registered truck combinations had worn tyres or other tyre equipment faults. Of the vehicles stopped for tyre faults, 40% also had faults in brakes, lights or chassis.",
+    "poeng": "One stuck truck combination can cost society NOK 2.8–7.5 million, according to a 2024 calculation by Vianova. The data could later be used to alert hauliers to wear so they can plan tyre changes.",
+    "laer": "One visible sign of wear can reveal more faults. Add a fixed check of brakes, lights and chassis when a technician finds worn wheels on a forklift, and send the customer photos with the repair proposal."
+   }
+  },
+  {
+   "id": "ahlens-stl",
+   "tema": "lager",
+   "dato": "2026-12-21",
+   "kilde": "Dagens Logistik",
+   "url": "https://dagenslogistik.se/ahlens-valjer-stl-for-sitt-nasta-automationsprojekt/",
+   "sprak": "sv",
+   "no": {
+    "tittel": "Dansk robotforhandler får Åhléns som første kunde i Sverige",
+    "tekst": "Varehuskjeden Åhléns har valgt danske STL til sitt neste automatiseringsprosjekt. STL er forhandler av lagerroboter fra kinesiske Geek+ og startet svensk selskap i 2024. Åhléns åpnet sentrallageret i Rosersberg nord for Stockholm i 2022 og bygger det nå ut fordi kapasiteten er for liten. Prosjektet skal gjennomføres i 2027. Løsningen og omfanget er ikke offentliggjort.",
+    "poeng": "Kinesiske lagerroboter kommer inn i Norden gjennom lokale forhandlere. STL brukte rundt to år fra oppstarten i Sverige til den første kunden, og det viser hvor lange slike salg kan være.",
+    "laer": "Et lager som er få år gammelt, kan alt være for lite. Ta kontakt med kunder to til fire år etter at de flyttet inn, og spør hva som har endret seg i volum og varer."
+   },
+   "en": {
+    "tittel": "Danish robot dealer wins Åhléns as its first customer in Sweden",
+    "tekst": "Department store chain Åhléns has chosen Danish company STL for its next automation project. STL is a dealer for warehouse robots from China’s Geek+ and set up a Swedish company in 2024. Åhléns opened its central warehouse in Rosersberg, north of Stockholm, in 2022 and is now extending it because capacity is too small. The project will be carried out in 2027. The solution and its scope have not been made public.",
+    "poeng": "Chinese warehouse robots are entering the Nordics through local dealers. STL took around two years from its Swedish start to its first customer, which shows how long such sales can take.",
+    "laer": "A warehouse only a few years old may already be too small. Contact customers two to four years after they moved in and ask what has changed in volumes and goods."
+   }
+  },
   {
    "id": "dhl-robotleie-julen",
    "tema": "robot",
@@ -1260,14 +1458,14 @@
    ]
   },
   {
-   "sak": "personlige-ai-agenter",
+   "sak": "teknikermangel-landbruk",
    "no": [
     "56 %",
-    "av bedriftene i en undersøkelse har fått henvendelser fra kundenes egne AI-agenter."
+    "av de ledige teknikerjobbene hos amerikanske landbruksforhandlere sto tomme i mer enn 90 dager."
    ],
    "en": [
     "56%",
-    "of companies in a survey have been contacted by customers’ own AI agents."
+    "of technician openings at US farm equipment dealers stayed unfilled for more than 90 days."
    ]
   }
  ]
