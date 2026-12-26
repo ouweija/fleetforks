@@ -1,8 +1,154 @@
 {
  "navn": "Fleet & Forks",
- "oppdatert": "2026-12-25",
+ "oppdatert": "2026-12-26",
  "hovedsak": "logisnext-jungheinrich-slutt",
  "saker": [
+  {
+   "id": "japan-agv-2025",
+   "tema": "robot",
+   "dato": "2026-12-25",
+   "kilde": "LNEWS",
+   "url": "https://www.lnews.jp/2026/12/s1225704.html",
+   "sprak": "ja",
+   "no": {
+    "tittel": "Japan leverte flere førerløse transportsystemer i 2025",
+    "tekst": "Japanske produsenter leverte 833 systemer med førerløse kjøretøy (AGV) i 2025, 9,3 % flere enn året før. Det er den første økningen på tre år. Antall kjøretøy økte med 7,9 % til 3 136. Førerløse gaffeltrucker sto for 7,8 % av systemene, ned fra 8,7 %. Tallene kommer fra den japanske bransjeforeningen for industrikjøretøy og bygger på svar fra 29 produsenter.",
+    "poeng": "Bilindustrien er klart største kunde med 42,1 % av systemene. Transport og lager falt fra 7,3 til 4,0 %. Magnetisk styring er fortsatt vanligst med 65,1 %, men SLAM, der kjøretøyet finner veien uten merking, økte fra 10,6 til 14,6 %.",
+    "laer": "De fleste systemene er små: i Japan har de 3,6 kjøretøy i snitt. Se etter kunder med noen få faste ruter mellom produksjon og lager. Der kan et lite anlegg være en god start."
+   },
+   "en": {
+    "tittel": "Japan delivered more automated guided vehicle systems in 2025",
+    "tekst": "Japanese manufacturers delivered 833 automated guided vehicle (AGV) systems in 2025, 9.3% more than the year before. It is the first increase in three years. The number of vehicles rose 7.9% to 3,136. Automated forklifts made up 7.8% of the systems, down from 8.7%. The figures come from the Japan Industrial Vehicles Association and are based on 29 manufacturers.",
+    "poeng": "The car industry is by far the largest customer, with 42.1% of the systems. Transport and warehousing fell from 7.3% to 4.0%. Magnetic guidance is still the most common at 65.1%, but SLAM, where the vehicle finds its way without markings, rose from 10.6% to 14.6%.",
+    "laer": "Most systems are small: in Japan they average 3.6 vehicles. Look for customers with a few fixed routes between production and storage. A small installation can be a good start there."
+   }
+  },
+  {
+   "id": "tekniker-trivsel",
+   "tema": "service",
+   "dato": "2026-12-23",
+   "kilde": "Farm Equipment",
+   "url": "https://www.farm-equipment.com/articles/25966-pay-doesnt-set-dealers-apart-listening-does-new-satisfyd-technician-benchmark-finds",
+   "sprak": "en",
+   "no": {
+    "tittel": "Halvparten av teknikerne har opplevd at dårlig utstyr ga fare",
+    "tekst": "50 % av teknikerne hos utstyrsforhandlere sier at gammelt eller mangelfullt utstyr har skapt en sikkerhetsrisiko. 45 % vil neppe anbefale arbeidsplassen sin til andre. Bare 38 % er fornøyd med den samlede lønnen. Analyseselskapet SATISFYD spurte 557 teknikere i oktober og november.",
+    "poeng": "Ledere som lytter, ser ut til å skille de beste fra de svakeste. Hos de fire forhandlerne med mest fornøyde teknikere sier 73 % at lederen lytter og følger opp, mot 40 % hos de fire svakeste. SATISFYD selger slike undersøkelser og sier selv at tallene bare gjelder forhandlerne som deltok.",
+    "laer": "Spør teknikerne hva de mangler av spesialverktøy og løfteutstyr. Rett opp det viktigste først, og fortell hva som skjer med resten. Det er billigere enn å erstatte en erfaren tekniker."
+   },
+   "en": {
+    "tittel": "Half of technicians say poor equipment has put safety at risk",
+    "tekst": "50% of technicians at equipment dealers say outdated or insufficient equipment has created a safety risk. 45% are unlikely to recommend their workplace to others. Only 38% are satisfied with their total compensation. Research firm SATISFYD surveyed 557 technicians in October and November.",
+    "poeng": "Managers who listen appear to separate the best from the weakest. At the four dealers with the most satisfied technicians, 73% say their manager listens and acts, against 40% at the four weakest. SATISFYD sells such surveys and says itself that the figures only cover the dealers that took part.",
+    "laer": "Ask technicians which special tools and lifting equipment they lack. Fix the most important items first, and tell them what happens to the rest. It is cheaper than replacing an experienced technician."
+   }
+  },
+  {
+   "id": "venpa-topcar",
+   "tema": "ma",
+   "dato": "2026-12-21",
+   "kilde": "International Rental News",
+   "url": "https://www.internationalrentalnews.com/news/acquisition-gives-venpa-a-boost-in-lombardy/8139942.article",
+   "sprak": "en",
+   "no": {
+    "tittel": "Italiensk utleier kjøper familiebedrift med truck, lift og kurs",
+    "tekst": "Utleieselskapet Venpa har kjøpt TopCar i Lombardia i Nord-Italia. TopCar leier ut og selger gaffeltrucker, lifter og anleggsmaskiner, og holder kurs. Selskapet har fem avdelinger, 55 ansatte og omsatte for 18 millioner euro i 2025. Venpa får 12 avdelinger i regionen og en samlet omsetning på rundt 150 millioner euro, ifølge selskapet.",
+    "poeng": "Utleie i Italia samles på færre og større aktører. Venpa har hatt investeringsselskapet Sagard i ryggen siden 2024. Familien bak TopCar selger alle aksjene, men investerer på nytt i Venpa og blir med videre.",
+    "laer": "Utleie, salg og kurs under samme tak gir flere grunner til å snakke med kunden. Tilby førerkurs når en truck leies ut, og spør kursdeltakerne hva slags utstyr de bruker."
+   },
+   "en": {
+    "tittel": "Italian rental company buys family firm in forklifts, platforms and training",
+    "tekst": "Rental company Venpa has bought TopCar in Lombardy, northern Italy. TopCar rents out and sells forklifts, aerial platforms and construction machinery, and runs training. It has five locations, 55 employees and revenue of €18 million in 2025. Venpa gets 12 locations in the region and total revenue of about €150 million, according to the company.",
+    "poeng": "Rental in Italy is gathering in fewer, larger companies. Venpa has been backed by investment firm Sagard since 2024. The family behind TopCar is selling all its shares, but will reinvest in Venpa and stay on.",
+    "laer": "Rental, sales and training under one roof give more reasons to talk to the customer. Offer operator training when a truck is rented out, and ask course participants what equipment they use."
+   }
+  },
+  {
+   "id": "eternity-thale",
+   "tema": "flate",
+   "dato": "2026-12-24",
+   "kilde": "Forkliftaction",
+   "url": "https://www.forkliftaction.com/news/eternity-technologies-opens-expanded-german-production-site.aspx?n=35048",
+   "sprak": "en",
+   "no": {
+    "tittel": "Batteriprodusent dobler kapasiteten i Tyskland",
+    "tekst": "Eternity Technologies har åpnet en ny fabrikk for industribatterier i Thale i Tyskland. Den kan klargjøre 400 000 battericeller i året, mot 200 000 før. Det gjelder 2-voltsceller med flytende elektrolytt. Investeringen er på 1,5 millioner euro, og all drift flyttes dit fra Wernigerode.",
+    "poeng": "Slike celler brukes i tradisjonelle blybatterier. Mens mye av oppmerksomheten går til litium, bygger denne leverandøren ut den gamle teknologien fordi den venter økt etterspørsel. Selskapet leverer batterier både til kjøretøy og til reservestrøm.",
+    "laer": "Mange kunder kommer til å bruke blybatterier i flere år til. Tilby kontroll av vannivå, ladevaner og kapasitet som egen tjeneste. Da ser du også hvem som er klare for å bytte til litium."
+   },
+   "en": {
+    "tittel": "Battery maker doubles capacity in Germany",
+    "tekst": "Eternity Technologies has opened a new industrial battery plant in Thale, Germany. It can form 400,000 battery cells a year, up from 200,000. This applies to 2-volt flooded cells. The investment is €1.5 million, and all operations are moving there from Wernigerode.",
+    "poeng": "Cells like these are used in traditional lead-acid batteries. While much of the attention goes to lithium, this supplier is expanding the older technology because it expects growing demand. The company supplies batteries for both vehicles and backup power.",
+    "laer": "Many customers will use lead-acid batteries for years to come. Offer checks of water level, charging habits and capacity as a separate service. It also shows you who is ready to switch to lithium."
+   }
+  },
+  {
+   "id": "toyota-columbus-elektro",
+   "tema": "truck",
+   "dato": "2026-12-21",
+   "kilde": "Electrek",
+   "url": "https://electrek.co/2026/12/21/made-in-america-toyotas-new-100-million-electric-forklift-factory/",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "DC Velocity",
+     "url": "https://www.dcvelocity.com/material-handling/internal-movement/lift-trucks-personnel-burden-carriers/toyota-opens-100-million-forklift-plant-in-indiana"
+    }
+   ],
+   "no": {
+    "tittel": "Toyotas nye fabrikk for elektriske trucker i USA leverer til kunder",
+    "tekst": "De første elektriske truckene fra Toyotas nye fabrikk i Columbus i Indiana når nå kundene, skriver Electrek. Fabrikken kostet 100 millioner dollar og åpnet i august. Den bygger elektriske motvektstrucker med ståplass for merkene Toyota og Raymond. Ved åpningen var målet å gå fra 8 til 24 trucker om dagen innen september.",
+    "poeng": "Toyota-sjefen i Nord-Amerika, Brett Wood, sier at rundt 70 % av truckene som selges der, er elektriske, mot 66 % i 2023. Han tror andelen kan nå 80 % før 2035. Raymonds fabrikk i Greene får samtidig plass til flere skyvemasttrucker, plukktrucker og automatiserte løsninger.",
+    "laer": "75 % av truckene fra fabrikken bygges etter kundens ønsker. Gå gjennom valgene med kunden tidlig: sete eller ståplass, batteri, sikkerhetsutstyr og gangbredde. Da unngår dere dyre endringer etter bestilling."
+   },
+   "en": {
+    "tittel": "Toyota's new US electric forklift plant is delivering to customers",
+    "tekst": "The first electric forklifts from Toyota's new plant in Columbus, Indiana, are now reaching customers, Electrek reports. The plant cost $100 million and opened in August. It builds electric stand-up counterbalanced forklifts for the Toyota and Raymond brands. At the opening, the goal was to go from 8 to 24 trucks a day by September.",
+    "poeng": "Toyota's North American head, Brett Wood, says about 70% of forklifts sold there are electric, up from 66% in 2023. He believes the share could reach 80% before 2035. Raymond's plant in Greene gets room for more reach trucks, order pickers and automated solutions.",
+    "laer": "75% of the forklifts from the plant are built to customer specifications. Go through the choices with the customer early: seated or stand-up, battery, safety equipment and aisle width. That avoids costly changes after the order."
+   }
+  },
+  {
+   "id": "consumer-cellular-menneske",
+   "tema": "kurs",
+   "dato": "2026-12-21",
+   "kilde": "CX Dive",
+   "url": "https://www.customerexperiencedive.com/news/how-4-companies-stood-out-with-customers-2026/886466/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Mobilselskap lover et menneske på telefonen og får toppkarakter",
+    "tekst": "Amerikanske Consumer Cellular får 84 av 100 poeng i kundeundersøkelsen ACSI. Snittet for alle bransjer er 75,5. Mobilselskapet retter seg mot eldre kunder og konkurrerer på pris. Det lover også at alle som ringer kundeservice, får snakke med et menneske.",
+    "poeng": "Forrest Morgeson ved Michigan State University tror at særlig eldre kunder liker løftet. Det kan skille selskapet ut når andre tar i bruk AI i kundeservice. Undersøkelsen viser ikke hvor mye løftet alene betyr, for lav pris trekker også opp.",
+    "laer": "Gi kunden ett enkelt serviceløfte som dere klarer å holde hver dag. Det kan være at en person med truckkunnskap svarer når en truck står. Skriv det i serviceavtalen og på nettsiden."
+   },
+   "en": {
+    "tittel": "Mobile carrier promises a human on the phone and earns a top score",
+    "tekst": "US carrier Consumer Cellular scores 84 out of 100 in the ACSI customer survey. The average across all industries is 75.5. The company targets older customers and competes on price. It also promises that everyone who calls customer service can speak to a person.",
+    "poeng": "Forrest Morgeson of Michigan State University believes older customers in particular like the promise. It may set the company apart as others adopt AI in customer service. The survey does not show how much the promise matters on its own, since low prices also help.",
+    "laer": "Give customers one simple service promise that you can keep every day. It could be that someone who knows forklifts answers when a truck is down. Put it in the service contract and on the website."
+   }
+  },
+  {
+   "id": "numove-drikkevarer",
+   "tema": "lager",
+   "dato": "2026-12-20",
+   "kilde": "Robotics 24/7",
+   "url": "https://www.robotics247.com/article/nuumove-automated-storage-systems-manage-90-of-volume-stored-and-100-of-orders-at-a-beverage-distribution-center",
+   "sprak": "en",
+   "no": {
+    "tittel": "Drikkevarelager automatiserte 90 % og lot resten gå en annen vei",
+    "tekst": "En drikkevaredistributør i Midtvesten i USA sender ut over 375 000 kasser brus i uka. Et automatisk kasselager fra kanadiske NūMove håndterer nå 90 % av volumet. Tre robotceller bygger alle pallene som sendes ut. De siste 10 % er varer som selger sakte eller har uvanlig emballasje, og de går gjennom et system fra en annen leverandør.",
+    "poeng": "Pallene ble før bygget for hånd. Det var dyrt, vanskelig å bemanne i travle perioder og ga plukkfeil. NūMove, som selv står bak kundehistorien, sier at kapasiteten har økt og behovet for arbeidskraft har gått ned, men oppgir ingen tall for det.",
+    "laer": "Del kundens varer i to før du foreslår automatisering: de som går fort og er lette å håndtere, og resten. Automatiser den første gruppen, og ha en tydelig plan for den andre. Der er det ofte fortsatt bruk for truck."
+   },
+   "en": {
+    "tittel": "Drinks warehouse automated 90% and sent the rest another way",
+    "tekst": "A beverage distributor in the US Midwest ships more than 375,000 cases of soft drinks a week. An automated case storage system from Canada's NūMove now handles 90% of the volume. Three robotic cells build all outgoing pallets. The last 10% are slow sellers or items with unusual packaging, and they go through a system from another supplier.",
+    "poeng": "Pallets used to be built by hand. That was expensive, hard to staff at busy times and led to picking errors. NūMove, which published the case study itself, says capacity is up and labour needs are down, but gives no figures for this.",
+    "laer": "Split the customer's goods in two before proposing automation: those that move fast and are easy to handle, and the rest. Automate the first group, and have a clear plan for the second. Forklifts are often still needed there."
+   }
+  },
   {
    "id": "logisnext-jungheinrich-slutt",
    "tema": "truck",
@@ -1458,14 +1604,14 @@
    ]
   },
   {
-   "sak": "teknikermangel-landbruk",
+   "sak": "tekniker-trivsel",
    "no": [
-    "56 %",
-    "av de ledige teknikerjobbene hos amerikanske landbruksforhandlere sto tomme i mer enn 90 dager."
+    "50 %",
+    "av teknikerne hos utstyrsforhandlere har opplevd at dårlig utstyr ga fare."
    ],
    "en": [
-    "56%",
-    "of technician openings at US farm equipment dealers stayed unfilled for more than 90 days."
+    "50%",
+    "of technicians at equipment dealers say poor equipment has created a safety risk."
    ]
   }
  ]
