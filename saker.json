@@ -12,8 +12,8 @@
    "sprak": "zh",
    "no": {
     "tittel": "Nesten 100 roboter fra EP flytter deler i kinesisk bilfabrikk",
-    "tekst": "En stor kinesisk produsent av bildeler bruker nesten 100 mobile roboter fra truckprodusenten EP Equipment i et sveiseverksted. En modell tar inntil 1 tonn og flytter små deler, en annen tar 2 tonn og flytter ferdige enheter. Ifølge EP er kostnaden til intern transport beregnet å ha falt med 65,2 %. Anlegget har vært i drift i omtrent ett år, og kunden planlegger å ta løsningen i bruk i resten av konsernet.",
-    "poeng": "En truckprodusent leverer her både roboter og styringssystem, ikke bare trucker. Tallet på 65,2 % er leverandørens eget. Kunden er ikke navngitt, og det er ikke oppgitt hva besparelsen er målt mot.",
+    "tekst": "En stor kinesisk produsent av bildeler bruker nesten 100 mobile roboter fra truckprodusenten EP Equipment i et sveiseverksted. En modell tar inntil 1 tonn og flytter små deler, en annen tar 2 tonn og flytter ferdige enheter. Ifølge EP er kostnaden til intern transport beregnet å ha falt med 65,2 %. Anlegget har vært i drift i omtrent ett år, og kunden planlegger å ta løsningen i bruk i resten av konsernet.",
+    "poeng": "En truckprodusent leverer her både roboter og styringssystem, ikke bare trucker. Tallet på 65,2 % er leverandørens eget. Kunden er ikke navngitt, og det er ikke oppgitt hva besparelsen er målt mot.",
     "laer": "Be alltid om utgangspunktet når noen viser til en stor besparelse. Mål kostnad, antall flytt og feil hos kunden før oppstart, så har dere tall som tåler spørsmål når løsningen skal selges videre."
    },
    "en": {
@@ -31,8 +31,8 @@
    "url": "https://cnmra.com/chinas-mobile-robot-industry-enters-scale-deployment-as-agv-amr-market-nears-rmb-32-billion/",
    "sprak": "en",
    "no": {
-    "tittel": "Kina venter å levere 220 000 mobile roboter i 2026",
-    "tekst": "Den kinesiske bransjealliansen CMRA venter at salget av AGV-er og AMR-er når rundt 32 milliarder yuan i 2026, med omtrent 220 000 leverte enheter. Alliansen oppgir tallene i omtalen av bransjens årskonferanse i Hangzhou 9.–10. desember. Kinesiske produsenter solgte mobile roboter for rundt 8,5 milliarder yuan utenfor Kina i 2025, 25 % mer enn året før.",
+    "tittel": "Kina venter å levere 220 000 mobile roboter i 2026",
+    "tekst": "Den kinesiske bransjealliansen CMRA venter at salget av AGV-er og AMR-er når rundt 32 milliarder yuan i 2026, med omtrent 220 000 leverte enheter. Alliansen oppgir tallene i omtalen av bransjens årskonferanse i Hangzhou 9.–10. desember. Kinesiske produsenter solgte mobile roboter for rundt 8,5 milliarder yuan utenfor Kina i 2025, 25 % mer enn året før.",
     "poeng": "Salget utenfor Kina vokser raskt, så flere kinesiske robotmerker vil trolig dukke opp i europeiske anbud. Tallene kommer fra bransjens egen organisasjon, og 2026-tallet er et anslag.",
     "laer": "Lær dere de kinesiske robotmerkene før kunden spør. Sammenlign mer enn pris: hvem har deler på lager, hvem utfører service lokalt, og hvem oppdaterer programvaren om fem år?"
    },
@@ -1736,7 +1736,7 @@
   {
    "sak": "kina-mobile-roboter-2026",
    "no": [
-    "220 000",
+    "220 000",
     "mobile roboter venter Kinas bransjeallianse at kinesisk industri leverer i 2026."
    ],
    "en": [
