@@ -1,8 +1,160 @@
 {
  "navn": "Fleet & Forks",
- "oppdatert": "2026-12-26",
+ "oppdatert": "2026-12-27",
  "hovedsak": "logisnext-jungheinrich-slutt",
  "saker": [
+  {
+   "id": "ep-bildeler-amr",
+   "tema": "robot",
+   "dato": "2026-12-26",
+   "kilde": "China Forklift",
+   "url": "https://www.chinaforklift.com/news/detail/202612/95344.html",
+   "sprak": "zh",
+   "no": {
+    "tittel": "Nesten 100 roboter fra EP flytter deler i kinesisk bilfabrikk",
+    "tekst": "En stor kinesisk produsent av bildeler bruker nesten 100 mobile roboter fra truckprodusenten EP Equipment i et sveiseverksted. En modell tar inntil 1 tonn og flytter små deler, en annen tar 2 tonn og flytter ferdige enheter. Ifølge EP er kostnaden til intern transport beregnet å ha falt med 65,2 %. Anlegget har vært i drift i omtrent ett år, og kunden planlegger å ta løsningen i bruk i resten av konsernet.",
+    "poeng": "En truckprodusent leverer her både roboter og styringssystem, ikke bare trucker. Tallet på 65,2 % er leverandørens eget. Kunden er ikke navngitt, og det er ikke oppgitt hva besparelsen er målt mot.",
+    "laer": "Be alltid om utgangspunktet når noen viser til en stor besparelse. Mål kostnad, antall flytt og feil hos kunden før oppstart, så har dere tall som tåler spørsmål når løsningen skal selges videre."
+   },
+   "en": {
+    "tittel": "Nearly 100 EP robots move parts at Chinese car parts plant",
+    "tekst": "A major Chinese car parts maker is using nearly 100 mobile robots from forklift manufacturer EP Equipment in a welding workshop. One model carries up to 1 tonne and moves small parts, while another carries 2 tonnes and moves finished assemblies. According to EP, internal transport costs are estimated to have fallen by 65.2%. The system has been running for about a year, and the customer plans to extend it to the rest of the group.",
+    "poeng": "Here a forklift maker supplies both the robots and the control system, not just trucks. The 65.2% figure is the supplier's own. The customer is not named, and the baseline for the saving is not given.",
+    "laer": "Always ask for the baseline when someone quotes a large saving. Measure cost, number of moves and errors at the customer before start-up, and you will have figures that stand up to questions when you sell the solution again."
+   }
+  },
+  {
+   "id": "kina-mobile-roboter-2026",
+   "tema": "robot",
+   "dato": "2026-12-25",
+   "kilde": "CMRA",
+   "url": "https://cnmra.com/chinas-mobile-robot-industry-enters-scale-deployment-as-agv-amr-market-nears-rmb-32-billion/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Kina venter å levere 220 000 mobile roboter i 2026",
+    "tekst": "Den kinesiske bransjealliansen CMRA venter at salget av AGV-er og AMR-er når rundt 32 milliarder yuan i 2026, med omtrent 220 000 leverte enheter. Alliansen oppgir tallene i omtalen av bransjens årskonferanse i Hangzhou 9.–10. desember. Kinesiske produsenter solgte mobile roboter for rundt 8,5 milliarder yuan utenfor Kina i 2025, 25 % mer enn året før.",
+    "poeng": "Salget utenfor Kina vokser raskt, så flere kinesiske robotmerker vil trolig dukke opp i europeiske anbud. Tallene kommer fra bransjens egen organisasjon, og 2026-tallet er et anslag.",
+    "laer": "Lær dere de kinesiske robotmerkene før kunden spør. Sammenlign mer enn pris: hvem har deler på lager, hvem utfører service lokalt, og hvem oppdaterer programvaren om fem år?"
+   },
+   "en": {
+    "tittel": "China expects to ship 220,000 mobile robots in 2026",
+    "tekst": "The Chinese industry alliance CMRA expects AGV and AMR sales to reach about RMB 32 billion in 2026, with around 220,000 units shipped. The alliance gives the figures in its report from the industry's annual conference in Hangzhou on 9–10 December. Chinese manufacturers sold mobile robots worth about RMB 8.5 billion outside China in 2025, up 25% on the year before.",
+    "poeng": "Sales outside China are growing fast, so more Chinese robot brands will probably turn up in European tenders. The figures come from the industry's own organisation, and the 2026 number is an estimate.",
+    "laer": "Get to know the Chinese robot brands before the customer asks. Compare more than price: who stocks parts, who provides local service, and who will update the software in five years?"
+   }
+  },
+  {
+   "id": "ai-diagnose-forhandler",
+   "tema": "service",
+   "dato": "2026-12-25",
+   "kilde": "Farm Equipment",
+   "url": "https://www.farm-equipment.com/articles/25962-technology-corner-ai-does-the-digging-the-techs-make-the-call",
+   "sprak": "en",
+   "no": {
+    "tittel": "AI foreslo en motorfeil teknikeren ikke hadde tenkt på",
+    "tekst": "Den amerikanske landbruksforhandleren Ballweg Implement bruker AI jevnlig i driften. Eieren Tom Ballweg forteller om en selger som brukte AI-funksjonen i John Deeres system til å undersøke et motorproblem. Forslaget var et annet enn det teknikeren trodde, og teknikeren sa at han aldri hadde vurdert den årsaken. Ifølge Ballweg henter systemet kunnskap fra teknikere i hele forhandlernettet.",
+    "poeng": "Verdien ligger i at erfaring fra mange verksteder blir søkbar for alle. Dette er én forhandlers historie, ikke en måling, og saken sier ikke om forslaget viste seg å være riktig.",
+    "laer": "Skriv ned feil, årsak og løsning i et fast format på hver serviceordre. Da har dere et grunnlag AI kan søke i senere. La AI foreslå, men la teknikeren kontrollere og bestemme."
+   },
+   "en": {
+    "tittel": "AI suggested an engine fault the technician had not considered",
+    "tekst": "US farm equipment dealer Ballweg Implement uses AI regularly in its business. Owner Tom Ballweg describes a salesperson who used the AI mode in John Deere's system to look into an engine problem. The suggestion differed from what the technician believed, and the technician said he had never considered that cause. According to Ballweg, the system draws on knowledge from technicians across the dealer network.",
+    "poeng": "The value is that experience from many workshops becomes searchable for everyone. This is one dealer's story, not a measurement, and the article does not say whether the suggestion proved correct.",
+    "laer": "Record fault, cause and fix in a fixed format on every service order. That gives you a base AI can search later. Let AI suggest, but let the technician check and decide."
+   }
+  },
+  {
+   "id": "leasi-hive-hitachi",
+   "tema": "flate",
+   "dato": "2026-12-23",
+   "kilde": "International Rental News",
+   "url": "https://www.internationalrentalnews.com/news/ai-tech-winners-at-hitachi-landcros-awards/8140070.article",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "The Machine Maker",
+     "url": "https://themachinemaker.com/news/hitachi-construction-machinery-names-three-ai-challenge-winners/"
+    }
+   ],
+   "no": {
+    "tittel": "To norske oppstartsselskaper vant fram hos Hitachi",
+    "tekst": "Norske Leasi og Hive Autonomy er blant tre vinnere i en europeisk innovasjonskonkurranse fra Hitachi Construction Machinery. Leasi bruker AI på maskinregister, telematikk, utleie- og vedlikeholdsdata for å fordele maskiner bedre og øke utnyttelsen. Hive bygger om eksisterende hjullastere til førerløs drift med fjernovervåking. Ni finalister presenterte seg i Amsterdam 3. desember, blant annet for utleieren Loxam. Alle finalistene blir vurdert for betalte pilotprosjekter.",
+    "poeng": "Begge selskapene gjør mer ut av maskiner kunden allerede har. Det samme behovet finnes i truckflåter, der data om drift, leie og service ofte ligger i hvert sitt system. Ingen piloter er bekreftet ennå.",
+    "laer": "Koble sammen timer, leiekontrakter og servicehistorikk for én kunde og se hvilke trucker som står mest. Det gir en konkret samtale om riktig flåtestørrelse, også uten nytt system."
+   },
+   "en": {
+    "tittel": "Two Norwegian start-ups win at Hitachi",
+    "tekst": "Norway's Leasi and Hive Autonomy are among three winners of a European innovation challenge run by Hitachi Construction Machinery. Leasi applies AI to fleet records, telematics, rental and maintenance data to allocate machines better and raise utilisation. Hive retrofits existing wheel loaders for driverless operation under remote supervision. Nine finalists pitched in Amsterdam on 3 December to a panel that included rental company Loxam. All finalists will be considered for paid pilot projects.",
+    "poeng": "Both companies get more out of machines the customer already owns. Forklift fleets have the same need, as data on use, rental and service often sits in separate systems. No pilots have been confirmed yet.",
+    "laer": "Combine hours, rental contracts and service history for one customer and see which trucks stand idle most. It gives you a concrete conversation about the right fleet size, even without a new system."
+   }
+  },
+  {
+   "id": "tesco-renholdsroboter",
+   "tema": "service",
+   "dato": "2026-12-22",
+   "kilde": "Robotics & Automation News",
+   "url": "https://roboticsandautomationnews.com/2026/12/22/gausium-rolls-out-cleaning-robots-across-1300-more-tesco-express-stores/109260/",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "Retail Technology Innovation Hub",
+     "url": "https://retailtechinnovationhub.com/home/2026/11/24/tesco-continues-roll-out-of-autonomous-cleaning-robots-across-its-express-convenience-store-estate"
+    }
+   ],
+   "no": {
+    "tittel": "Tesco går fra 600 til 1 900 butikker med renholdsroboter",
+    "tekst": "Tesco setter inn selvkjørende renholdsroboter i 1 300 nye Express-butikker i Storbritannia. Fra før har 600 butikker fått dem, så totalen blir 1 900. Robotene kommer fra Gausium, mens den britiske distributøren ICE leverer utstyr, opplæring og service. Utrullingen startet i november. Pris og resultater fra de første butikkene er ikke oppgitt.",
+    "poeng": "Med så mange små steder blir opplæring og service en stor del av leveransen. Distributøren har en nøkkelrolle, selv om det er produsentens navn som står på roboten.",
+    "laer": "Selg opplæring og service som en del av robotleveransen fra første dag. Lag en fast oppstartspakke per sted: kort kurs, én ansvarlig hos kunden og ett nummer å ringe når maskinen stopper."
+   },
+   "en": {
+    "tittel": "Tesco goes from 600 to 1,900 stores with cleaning robots",
+    "tekst": "Tesco is putting autonomous cleaning robots into another 1,300 Express stores in the UK. 600 stores already have them, bringing the total to 1,900. The robots come from Gausium, while UK distributor ICE provides equipment, training and service. The rollout began in November. The price and results from the first stores have not been disclosed.",
+    "poeng": "With so many small sites, training and service become a large part of the delivery. The distributor has a key role, even though the manufacturer's name is on the robot.",
+    "laer": "Sell training and service as part of the robot delivery from day one. Create a standard start-up package per site: a short course, one responsible person at the customer and one number to call when the machine stops."
+   }
+  },
+  {
+   "id": "jll-lagerbehov-europa",
+   "tema": "lager",
+   "dato": "2026-12-22",
+   "kilde": "VerkehrsRundschau",
+   "url": "https://www.verkehrsrundschau.de/nachrichten/lager-umschlag/jll-logistikdienstleister-treiben-flaechennachfrage-3968095",
+   "sprak": "de",
+   "no": {
+    "tittel": "Logistikkselskaper står bak 59 % av jakten på nye storlagre",
+    "tekst": "Bedrifter i seks vesteuropeiske markeder leter etter til sammen rundt 22 millioner kvadratmeter storlager, viser en analyse fra JLL. Det er om lag 65 % mer enn det som faktisk ble leid eller kjøpt i de tolv månedene fram til og med andre kvartal 2026. Logistikkselskaper som driver lager for andre, står for 59 % av forespørslene, mot 40 % i snitt de siste ti årene. Fra søk til signert kontrakt går det vanligvis 12 til 18 måneder.",
+    "poeng": "Nye lagre trenger trucker, reoler og ofte automatisering. JLL regner med at utleien kan øke med rundt 10 % fram til andre kvartal 2027, men kaller det et teoretisk potensial og ikke en prognose. Mangel på moderne lokaler bremser.",
+    "laer": "Kom i kontakt mens kunden fortsatt leter etter lokale. Spør logistikkselskapene hvilke kontrakter de regner på, og tilby hjelp med gangbredde, lading og truckvalg før leiekontrakten er signert."
+   },
+   "en": {
+    "tittel": "Logistics providers behind 59% of the hunt for large warehouses",
+    "tekst": "Companies in six Western European markets are looking for a total of about 22 million square metres of large warehouse space, according to an analysis by JLL. That is around 65% more than was actually taken up in the twelve months to the second quarter of 2026. Third-party logistics providers account for 59% of the requests, against a ten-year average of 40%. It usually takes 12 to 18 months from search to signed contract.",
+    "poeng": "New warehouses need trucks, racking and often automation. JLL says leasing could rise by about 10% by the second quarter of 2027, but calls this a theoretical potential, not a forecast. A shortage of modern space is holding things back.",
+    "laer": "Make contact while the customer is still looking for premises. Ask logistics providers which contracts they are bidding for, and offer help with aisle width, charging and truck choice before the lease is signed."
+   }
+  },
+  {
+   "id": "depotlading-tyskland",
+   "tema": "flate",
+   "dato": "2026-12-22",
+   "kilde": "VerkehrsRundschau",
+   "url": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/e-lkw-warum-logistikdepots-mehr-strom-brauchen-3968492",
+   "sprak": "de",
+   "no": {
+    "tittel": "Tysk regnestykke: ti elektriske lastebiler sparer 4 millioner euro",
+    "tekst": "Rådgivningsselskapet Drees & Sommer har sammenlignet ti elektriske lastebiler med ti dieselbiler over åtte år. Den elektriske flåten kommer rundt 4 millioner euro bedre ut, også når 900 000 euro til lading er regnet med. Forutsetningen er 120 000 kilometer per bil i året, diesel til 1,81 euro literen og strøm til 28 cent per kilowattime. Fraunhofer ISI og ICCT anslår at minst 70–80 % av ladingen av tunge lastebiler vil skje på logistikkanlegg i de fleste europeiske land.",
+    "poeng": "Når lastebilene lader på lageret, må de dele strømtilkoblingen med truckene. Regnestykket kommer fra et selskap som selv arbeider med ladeanlegg, og det gjelder tyske priser og lang kjørelengde.",
+    "laer": "Spør kunden om lastebilene også skal bli elektriske før dere planlegger lading for truckene. Lag én samlet oversikt over effektbehovet gjennom døgnet, så slipper kunden å bygge ut to ganger."
+   },
+   "en": {
+    "tittel": "German calculation: ten electric lorries save EUR 4 million",
+    "tekst": "Consultancy Drees & Sommer has compared ten electric lorries with ten diesel ones over eight years. The electric fleet comes out about EUR 4 million ahead, even with EUR 900,000 for charging included. The assumptions are 120,000 kilometres per vehicle a year, diesel at EUR 1.81 a litre and electricity at 28 cents per kilowatt-hour. Fraunhofer ISI and ICCT estimate that at least 70–80% of heavy lorry charging will take place at logistics sites in most European countries.",
+    "poeng": "When lorries charge at the warehouse, they must share the grid connection with the forklifts. The calculation comes from a company that itself works on charging sites, and it is based on German prices and high mileage.",
+    "laer": "Ask the customer whether the lorries will also go electric before you plan forklift charging. Draw up one overview of power demand around the clock, so the customer does not have to upgrade twice."
+   }
+  },
   {
    "id": "japan-agv-2025",
    "tema": "robot",
@@ -1582,14 +1734,14 @@
  ],
  "tall": [
   {
-   "sak": "dhl-robotleie-julen",
+   "sak": "kina-mobile-roboter-2026",
    "no": [
-    "43 %",
-    "flere roboter hos DHL Supply Chain i Nord-Amerika i julerushet, noen av dem leid for sesongen."
+    "220 000",
+    "mobile roboter venter Kinas bransjeallianse at kinesisk industri leverer i 2026."
    ],
    "en": [
-    "43%",
-    "more robots at DHL Supply Chain in North America for peak season, some rented just for the period."
+    "220,000",
+    "mobile robots expected to be shipped by China's industry in 2026, says its trade alliance."
    ]
   },
   {
