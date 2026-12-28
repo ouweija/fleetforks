@@ -1,8 +1,140 @@
 {
  "navn": "Fleet & Forks",
- "oppdatert": "2026-12-27",
+ "oppdatert": "2026-12-28",
  "hovedsak": "logisnext-jungheinrich-slutt",
  "saker": [
+  {
+   "id": "gruett-agco-merkevalg",
+   "tema": "truck",
+   "dato": "2026-12-27",
+   "kilde": "Farm Equipment",
+   "url": "https://www.farm-equipment.com/articles/25964-shifts-in-wisconsin-agco-dealer-landscape-a-win-win",
+   "sprak": "en",
+   "no": {
+    "tittel": "Forhandler slutter med et merke fordi naboen selger det samme",
+    "tekst": "Landbruksforhandleren Gruett's i Wisconsin slutter å selge nye AGCO-maskiner i to butikker fra 31. desember. Butikkene ble kjøpt i januar 2022. AGCO vil nå at forhandlerne skal føre både Fendt og Massey Ferguson, og rundt 16 kilometer unna ligger Vanderloop, som lenge har solgt Fendt. Vanderloop og Lindstrom Equipment tar større plass i området, og Lindstrom bygger ny butikk.",
+    "poeng": "AGCO sier området har mange forhandlere, og at selskapet vil gjøre mer med de mest lojale. Gruett's satser samtidig på andre merker og la til Case IH i en annen butikk i oktober. Saken viser at produsentens merkestrategi kan endre hvem som er konkurrenter lokalt.",
+    "laer": "Gå gjennom hvilke merker du fører, og hvem som selger de samme i nærheten. Snakk med leverandøren om planene før avtalen skal fornyes. Når et merke skifter forhandler, trenger kundene raskt svar på hvem som tar service og deler."
+   },
+   "en": {
+    "tittel": "Dealer drops a brand because its neighbour sells the same one",
+    "tekst": "Wisconsin farm equipment dealer Gruett's will stop selling new AGCO machines at two stores, effective 31 December. It bought the stores in January 2022. AGCO now wants dealers to carry both Fendt and Massey Ferguson, and Vanderloop, a long-time Fendt dealer, is about 10 miles away. Vanderloop and Lindstrom Equipment are expanding in the area, and Lindstrom is building a new store.",
+    "poeng": "AGCO says the area has many dealers and that it wants to do more with the most loyal ones. Gruett's is also backing other brands and added Case IH at another store in October. The case shows how a manufacturer's brand strategy can change who competes locally.",
+    "laer": "Review which brands you carry and who sells the same ones nearby. Talk to your supplier about its plans before the contract is due for renewal. When a brand changes dealer, customers quickly need to know who handles service and parts."
+   }
+  },
+  {
+   "id": "brukt-margin-forst",
+   "tema": "truck",
+   "dato": "2026-12-26",
+   "kilde": "Farm Equipment",
+   "url": "https://www.farm-equipment.com/articles/25963-used-equipment-market-improves-but-dealers-remain-focused-on-margin",
+   "sprak": "en",
+   "no": {
+    "tittel": "Forhandlere selger færre brukte maskiner, men passer bedre på marginen",
+    "tekst": "De fleste lederne hos amerikanske landbruksforhandlere solgte mindre brukt de siste 90 dagene enn i samme periode i fjor. Likevel er marginene stabile eller økende hos de fleste, ifølge en ny rapport fra Iron Advisor Insights. Over 90 % melder om bedre etterspørsel, og rundt 80 % venter høyere bruktsalg i 2027. For et år siden ventet 40 % bedring.",
+    "poeng": "Kundene har brukt maskinene lenger enn vanlig, og nå må flere byttes. Samtidig øker ikke bruktprisene like raskt som prisene på nytt, så det blir dyrere å bytte inn. Eldre maskiner er fortsatt vanskelige å selge. Rapporten gjelder landbruk, ikke truck.",
+    "laer": "Finn kundene som har kjørt maskinen lenger enn planlagt, og ring dem først. Vis hva de betaler i mellomlegg, og hva det koster å vente ett år til. Sett en frist for hvor lenge en bruktmaskin kan stå før prisen vurderes på nytt."
+   },
+   "en": {
+    "tittel": "Dealers sell fewer used machines but protect their margins",
+    "tekst": "Most executives at US farm equipment dealers sold less used equipment over the past 90 days than in the same period last year. Even so, margins are stable or growing for most, according to a new report from Iron Advisor Insights. More than 90% report better demand, and about 80% expect stronger used sales in 2027. A year ago, 40% expected improvement.",
+    "poeng": "Customers have kept machines longer than usual, and more now need replacing. At the same time, used prices are not keeping pace with new ones, so trading in costs more. Older machines are still hard to sell. The report covers agriculture, not forklifts.",
+    "laer": "Find the customers who have run their machine longer than planned and call them first. Show them the price difference when they trade in, and what it costs to wait another year. Set a limit for how long a used machine can stand before its price is reviewed."
+   }
+  },
+  {
+   "id": "hai-transsystem-polen",
+   "tema": "robot",
+   "dato": "2026-12-23",
+   "kilde": "Hai Robotics",
+   "url": "https://www.hairobotics.com/news/transsystem-and-hai-robotics-announce-first-joint-warehouse-automation-project-poland",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "Przemysł Polska",
+     "url": "https://www.przemysl-polska.com/news/119122-zrobotyzowany-magazyn-double-deep-dla-cz%C4%99%C5%9Bci-samochodowych"
+    }
+   ],
+   "no": {
+    "tittel": "60 klatreroboter skal hente bildeler på polsk lager",
+    "tekst": "En stor polsk distributør av bildeler skal få et lager med 60 klatrende roboter fra kinesiske Hai Robotics. Den polske integratoren Transsystem leverer anlegget, som er selskapenes første felles prosjekt. Kassene lagres to i dybden. Kunden har nesten 370 000 varenumre fra over 350 leverandører, og navnet er ikke oppgitt. Levering er planlagt til andre halvår 2027.",
+    "poeng": "Hai Robotics går inn i Polen sammen med et lokalt selskap med over 30 års erfaring. Partene har ikke oppgitt pris eller forventet kapasitet. Det er derfor for tidlig å si hva kunden sparer.",
+    "laer": "Delelager med mange varenumre og små uttak er en kundegruppe å følge med på. Spør hvor mange varelinjer som plukkes per dag, og hvor mye plass som går til varer som sjelden selges. En produsent uten lokalt apparat trenger noen som kan ta prosjekt og service."
+   },
+   "en": {
+    "tittel": "60 climbing robots to pick car parts at Polish warehouse",
+    "tekst": "A large Polish car parts distributor is to get a warehouse with 60 climbing robots from China's Hai Robotics. Polish integrator Transsystem will deliver the system, the companies' first joint project. Totes are stored two deep. The customer, which is not named, has almost 370,000 item types from more than 350 suppliers. Delivery is planned for the second half of 2027.",
+    "poeng": "Hai Robotics is working in Poland with a local company that has more than 30 years of experience. The parties have not disclosed a price or expected capacity, so it is too early to say what the customer will save.",
+    "laer": "Parts warehouses with many items and small picks are a customer group to watch. Ask how many order lines are picked per day and how much space goes to items that rarely sell. A manufacturer without a local organisation needs someone to handle projects and service."
+   }
+  },
+  {
+   "id": "kundeopplevelse-snuoperasjon",
+   "tema": "kurs",
+   "dato": "2026-12-22",
+   "kilde": "CX Dive",
+   "url": "https://www.customerexperiencedive.com/news/5-companies-using-cx-fuel-their-turnarounds/886447/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Fem kjeder prøvde å snu med bedre kundeopplevelse, to lyktes godt",
+    "tekst": "CX Dive har sett på fem amerikanske kjeder som bruker kundeopplevelse for å snu svake resultater. Starbucks økte salget i sammenlignbare amerikanske kafeer med 7,7 % i siste kvartal, og Target økte med 5,6 %. Kohl's vokste bare 1,2 %, Macy's sto stille, og Wendy's falt 5,6 % i USA.",
+    "poeng": "Target la vekt på at varene er på plass, og at kunden får samme opplevelse hver gang. Starbucks gjorde det raskere å få bestillingen og beholdt baristaen i møtet med kunden. Tallene viser ikke alene hva som skyldes kundeopplevelsen.",
+    "laer": "Jevn kvalitet kan være viktigere enn enkelte store øyeblikk. Velg to eller tre løfter som skal holdes hver gang, for eksempel svartid, oppmøtetid og at riktig del er med. Mål dem hver uke, og vis tallene til dem som møter kunden."
+   },
+   "en": {
+    "tittel": "Five chains tried to recover through customer experience, two did well",
+    "tekst": "CX Dive looked at five US chains using customer experience to turn around weak results. Starbucks raised US comparable sales by 7.7% in its latest quarter, and Target rose 5.6%. Kohl's grew only 1.2%, Macy's was flat, and Wendy's fell 5.6% in the US.",
+    "poeng": "Target focused on having items in stock and giving customers the same experience every time. Starbucks sped up orders and kept the barista in contact with the customer. The figures alone do not show how much is due to customer experience.",
+    "laer": "Consistent quality can matter more than a few big moments. Choose two or three promises to keep every time, such as response time, arrival time and bringing the right part. Measure them weekly and show the figures to the people who meet customers."
+   }
+  },
+  {
+   "id": "samsonite-boa-sortering",
+   "tema": "lager",
+   "dato": "2026-12-21",
+   "kilde": "FAQ Logistique",
+   "url": "https://www.faq-logistique.com/CP20261221-Boa-Concept-Benelux-Samsonite-Centre-Distribution-Europeen.htm",
+   "sprak": "fr",
+   "ekstra": [
+    {
+     "kilde": "Webdisclosure",
+     "url": "https://www.webdisclosure.com/article/samsonite-chooses-boa-concept-benelux-to-modernize-its-distribution-center-6UKpFlXY5PM"
+    }
+   ],
+   "no": {
+    "tittel": "Samsonite bygget sorteringen slik at én feil ikke stopper lageret",
+    "tekst": "Koffertprodusenten Samsonite har tatt i bruk et nytt sorteringsanlegg på det europeiske lageret i Oudenaarde i Belgia. BOA Concept har levert rundt 700 meter transportbånd med 41 utganger. Det sentrale krysset tar inntil 1 200 kartonger i timen. Anlegget ble montert og satt i drift fra juni til tidlig i september 2026.",
+    "poeng": "Båndet er formet som et åttetall. Hvis en skriver eller flere bånd stopper, kan varene sendes gjennom den ene halvdelen. Samme anlegg håndterer både varer inn og pakker ut. Dette er første av tre faser, og opplysningene kommer fra leverandøren.",
+    "laer": "Spør kunden hva som skjer når ett ledd stopper, før dere snakker om toppfart. En reserveløsning kan være verdt mer enn noen flere kolli i timen. Ta med reservedeler, responstid og plan for manuell drift i tilbudet."
+   },
+   "en": {
+    "tittel": "Samsonite built its sorting so one fault does not stop the warehouse",
+    "tekst": "Luggage maker Samsonite has started using a new sorting system at its European distribution centre in Oudenaarde, Belgium. BOA Concept supplied about 700 metres of conveyors with 41 outlets. The central crossing handles up to 1,200 cartons an hour. The system was installed and commissioned between June and early September 2026.",
+    "poeng": "The conveyor is shaped like a figure of eight. If a printer or several conveyors stop, goods can be sent through one half. The same system handles both incoming goods and outgoing parcels. This is the first of three phases, and the information comes from the supplier.",
+    "laer": "Ask the customer what happens when one link stops before you discuss top speed. A fallback can be worth more than a few extra cartons an hour. Include spare parts, response time and a plan for manual operation in the quote."
+   }
+  },
+  {
+   "id": "aviloo-batteri-kulde",
+   "tema": "flate",
+   "dato": "2026-12-21",
+   "kilde": "LOGISTRA",
+   "url": "https://logistra.de/news/batterien-fuer-elektrofahrzeuge-kaelte-reduziert-reichweite-aber-beschleunigt-nicht-den-verschleiss-535501.html",
+   "sprak": "de",
+   "no": {
+    "tittel": "Kulde sliter ikke ut elbilbatterier raskere",
+    "tekst": "Elbilbatterier i Norden er i minst like god stand som batterier i Sør-Europa, viser tall fra det østerrikske testselskapet Aviloo. Selskapet har sammenlignet 20 bilmodeller fra en database med over én million batteritester. Ved samme kjørelengde hadde de nordiske batteriene i snitt 0,5 prosentpoeng mer kapasitet igjen. Like biler i samme region kan likevel skille 7 prosentpoeng.",
+    "poeng": "Bruken betyr mer enn klimaet, særlig lading og hvor lenge batteriet står nesten fullt eller tomt. Kulde gir kortere rekkevidde og tregere lading, men det går over når det blir varmere. Tallene gjelder personbiler og kan ikke overføres direkte til truck.",
+    "laer": "Kunder kan tro at batteriet er ødelagt når det egentlig bare er kaldt. Mål batteriets tilstand før det byttes eller prises i et bruktsalg. Se også etter fukt: Aviloo mener den er en større vinterrisiko enn kulde for eldre biler."
+   },
+   "en": {
+    "tittel": "Cold does not wear out electric car batteries faster",
+    "tekst": "Electric car batteries in the Nordics are in at least as good condition as those in Southern Europe, according to figures from Austrian testing company Aviloo. It compared 20 car models from a database of more than one million battery tests. At the same mileage, Nordic batteries had on average 0.5 percentage points more capacity left. Even so, identical models in the same region can differ by 7 percentage points.",
+    "poeng": "Use matters more than climate, especially charging and how long the battery sits almost full or empty. Cold cuts range and slows charging, but this passes when it gets warmer. The figures cover passenger cars and cannot be applied directly to forklifts.",
+    "laer": "Customers may think a battery is failing when it is only cold. Measure its condition before replacing it or pricing it in a used sale. Check for moisture too: Aviloo considers it a bigger winter risk than cold for older cars."
+   }
+  },
   {
    "id": "ep-bildeler-amr",
    "tema": "robot",
