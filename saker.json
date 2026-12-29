@@ -1,8 +1,166 @@
 {
  "navn": "Fleet & Forks",
- "oppdatert": "2026-12-28",
+ "oppdatert": "2026-12-29",
  "hovedsak": "logisnext-jungheinrich-slutt",
  "saker": [
+  {
+   "id": "crown-roding-tredje",
+   "tema": "truck",
+   "dato": "2026-12-22",
+   "kilde": "Technische Logistik",
+   "url": "https://www.technische-logistik.net/news/crown-schafft-zusaetzliche-flaechen-fuer-den-produktionsausbau-27448.html",
+   "sprak": "de",
+   "ekstra": [
+    {
+     "kilde": "MM Logistik",
+     "url": "https://www.mm-logistik.vogel.de/crown-erweitert-standort-roding-drittes-werksgelaende-a-08f174accb6a016f0f448a8b6dfb90fc/"
+    }
+   ],
+   "no": {
+    "tittel": "Crown kjøper et tredje område i Bayern for å bygge flere trucker",
+    "tekst": "Truckprodusenten Crown har kjøpt et tredje område i Roding i Bayern, med produksjonshaller og et kontorbygg på tre etasjer. Kjøpet skal gi plass til å utvide produksjonen. I dag bygges 19 truckserier i fabrikken fra 2014, for Europa, Midtøsten, Afrika og andre markeder. Pris, tidsplan og hvilke modeller det gjelder, er ikke oppgitt.",
+    "poeng": "Crown satser på å bygge trucker i Europa mens konkurransen fra kinesiske merker øker. Opplæringssenteret fra 2025, der også forhandlere får kurs, ligger allerede på området.",
+    "laer": "Hvor trucken bygges, kan bety noe for leveringstid og deler. Finn ut hvor modellene du selger, og de du møter i anbud, blir produsert. Bruk det bare når du kan vise hva det betyr for kunden."
+   },
+   "en": {
+    "tittel": "Crown buys a third site in Bavaria to build more trucks",
+    "tekst": "Truck maker Crown has bought a third site in Roding, Bavaria, with production halls and a three-storey office building. The purchase will give it room to expand production. The plant opened in 2014 builds 19 truck series today, for Europe, the Middle East, Africa and other markets. The price, the timeline and the models involved have not been disclosed.",
+    "poeng": "Crown is committing to building trucks in Europe while competition from Chinese brands grows. Its training centre from 2025, which also trains dealers, is already on the site.",
+    "laer": "Where a truck is built can matter for delivery time and parts. Find out where the models you sell, and those you meet in tenders, are made. Use it only when you can show what it means for the customer."
+   }
+  },
+  {
+   "id": "sumida-renholdsroboter",
+   "tema": "robot",
+   "dato": "2026-12-22",
+   "kilde": "Technische Logistik",
+   "url": "https://www.technische-logistik.net/news/reinigungsroboter-verkuerzen-reinigungsintervalle-bei-sumida-27440.html",
+   "sprak": "de",
+   "ekstra": [
+    {
+     "kilde": "PresseBox (S&K Solutions)",
+     "url": "https://www.pressebox.de/pressemitteilung/sk-solutions-gmbh/Sauber-im-Doppelpack-Zwei-autonome-PUDU-Roboter-reinigen-6-000-m-Lagerhalle-bei-SUMIDA/boxid/1325810"
+    }
+   ],
+   "no": {
+    "tittel": "To renholdsroboter skal være nedbetalt på under to år",
+    "tekst": "Elektronikkprodusenten Sumida har satt inn to renholdsroboter på et lager på rundt 6 000 m² ved Passau i Tyskland. Før vasket et eksternt firma hver 14. dag. Nå kjører robotene nesten daglig, mest utenom arbeidstid. Beregningen før kjøpet viste 22,6 måneder til investeringen er tjent inn. Listeprisen for de to robotene er til sammen 36 900 euro uten tilbehør.",
+    "poeng": "Regnestykket er laget på forhånd og er ikke et målt resultat. Fagbladet regner ut at det krever en besparelse på rundt 1 633 euro i måneden, etter driftskostnader. Den ene roboten feier grovt avfall, den andre støvsuger og vasker.",
+    "laer": "Vis kunden hele regnestykket: pris, drift, service og hva renholdet koster i dag. Test robotene på kundens eget gulv før kjøp, og avtal å måle resultatet etter noen måneder."
+   },
+   "en": {
+    "tittel": "Two cleaning robots expected to pay for themselves in under two years",
+    "tekst": "Electronics manufacturer Sumida has put two cleaning robots to work in a warehouse of about 6,000 m² near Passau, Germany. An outside company used to clean every 14 days. Now the robots run almost daily, mostly outside working hours. The calculation made before the purchase showed a payback of 22.6 months. The list price for the two robots is €36,900 in total, without accessories.",
+    "poeng": "The calculation was made in advance and is not a measured result. The trade magazine works out that it requires savings of about €1,633 a month after operating costs. One robot sweeps up coarse debris, the other vacuums and mops.",
+    "laer": "Show the customer the full calculation: price, operation, service and what cleaning costs today. Test the robots on the customer's own floor before purchase, and agree to measure the result after a few months."
+   }
+  },
+  {
+   "id": "arvato-roboter-2027",
+   "tema": "lager",
+   "dato": "2026-12-23",
+   "kilde": "Technische Logistik",
+   "url": "https://www.technische-logistik.net/news/ki-im-lager-diese-vier-entwicklungen-koennten-2027-die-intralogistik-veraendern-27444.html",
+   "sprak": "de",
+   "no": {
+    "tittel": "Arvatos plukkrobot slo prognosen med over 20 %",
+    "tekst": "Logistikkselskapet Arvato har testet en robot som plukker enkeltvarer på lageret i Gütersloh i Tyskland. De første ukene lå snittempoet mer enn 20 % over prognosen, ifølge selskapet. Arvato planlegger å ta løsningen i bruk i flere land i 2027. I Hams Hall i England økte selskapet i år fra 130 til 203 roboter.",
+    "poeng": "Arvato venter at AI på lageret i 2027 særlig skal brukes til å oppdage forstyrrelser tidlig, for eksempel forsinkede leveranser. Avgjørelser med større risiko skal fortsatt tas av mennesker. Hvor mange varer roboten plukker i timen, er ikke oppgitt.",
+    "laer": "Avtal en prognose før en pilot starter, og mål mot den. Da får kunden et klart svar på om løsningen bør utvides. Start med ett lager, og bestem på forhånd hva som skal til for å gå videre."
+   },
+   "en": {
+    "tittel": "Arvato's picking robot beat its forecast by more than 20%",
+    "tekst": "Logistics company Arvato has tested a robot that picks single items at its warehouse in Gütersloh, Germany. In the first weeks, average throughput was more than 20% above forecast, according to the company. Arvato plans an international rollout in 2027. At Hams Hall in England, it grew from 130 to 203 robots this year.",
+    "poeng": "Arvato expects warehouse AI in 2027 to be used mainly to spot disruptions early, such as late deliveries. Decisions with greater risk will still be made by people. How many items the robot picks per hour has not been disclosed.",
+    "laer": "Agree on a forecast before a pilot starts, and measure against it. That gives the customer a clear answer on whether to expand. Start with one warehouse, and decide in advance what it takes to move on."
+   }
+  },
+  {
+   "id": "utleie-lekkasjer",
+   "tema": "service",
+   "dato": "2026-12-23",
+   "kilde": "Farm Equipment",
+   "url": "https://www.farm-equipment.com/articles/25960-preventing-revenue-leaks-in-rental-fleet",
+   "sprak": "en",
+   "no": {
+    "tittel": "Seks små glipper kan koste utleiere 2 500 dollar per maskin",
+    "tekst": "En utleier med 50 maskiner kan tape rundt 126 000 dollar i året på kostnader som aldri blir fakturert. Det viser et regneeksempel fra Joey Carabetta i programvareselskapet Aptean. Glippene er drivstoff, AdBlue, dekk og skader, slitedeler, ekstra timer og vask. Med faste sjekklister ved utlevering og retur mener han at rundt 100 000 dollar kan hentes inn.",
+    "poeng": "Tallene er et regneeksempel for landbruksmaskiner i USA, ikke målte tap hos en forhandler. Men dekk, skader, ekstra timer og vask er like aktuelle ved utleie av truck.",
+    "laer": "Bruk samme sjekkliste når maskinen leveres ut og når den kommer tilbake. Ta bilder og noter timer og slitasje. Skriv i avtalen hva som faktureres, og la noen gå gjennom returen før fakturaen sendes."
+   },
+   "en": {
+    "tittel": "Six small oversights can cost rental firms $2,500 per machine",
+    "tekst": "A rental company with 50 machines can lose about $126,000 a year on costs that are never billed. That is the result of an example calculation by Joey Carabetta at software company Aptean. The leaks are fuel, diesel exhaust fluid, tyres and damage, wear parts, extra hours and cleaning. With fixed checklists at checkout and return, he believes about $100,000 can be recovered.",
+    "poeng": "The figures are an example for farm machinery in the US, not measured losses at a dealer. But tyres, damage, extra hours and cleaning are just as relevant in forklift rental.",
+    "laer": "Use the same checklist when the machine goes out and when it comes back. Take photos and record hours and wear. State in the contract what will be billed, and have someone review the return before the invoice is sent."
+   }
+  },
+  {
+   "id": "japan-10-millioner-roboter",
+   "tema": "robot",
+   "dato": "2026-12-25",
+   "kilde": "Logistics Today",
+   "url": "https://www.logi-today.com/1036576",
+   "sprak": "ja",
+   "no": {
+    "tittel": "Japan vil ha 10 millioner AI-roboter i arbeid innen 2040",
+    "tekst": "Japans regjering la 24. desember fram et utkast til plan for AI-roboter. Målet er rundt 350 000 roboter innen 2030 og 10 millioner innen 2040. Logistikk er blant bransjene som skal ta dem i bruk først, sammen med blant annet industri, bygg og varehandel. Bedrifter som kjøper roboter, skal kunne få tilskudd.",
+    "poeng": "Staten vil både skape etterspørsel og støtte produksjon av motorer, sensorer og andre deler. Målet er 30 % av verdensmarkedet for slike roboter i 2040. Det er et politisk mål, og størrelsen på tilskuddene står ikke i saken.",
+    "laer": "Offentlig støtte kan avgjøre når en kunde investerer. Hold oversikt over ordninger for automatisering og energisparing i ditt marked, og ta dem med når du regner på lønnsomheten."
+   },
+   "en": {
+    "tittel": "Japan wants 10 million AI robots at work by 2040",
+    "tekst": "Japan's government presented a draft plan for AI robots on 24 December. The goal is about 350,000 robots by 2030 and 10 million by 2040. Logistics is among the sectors meant to adopt them first, along with manufacturing, construction and retail. Companies that buy robots are to be offered subsidies.",
+    "poeng": "The state wants both to create demand and to support production of motors, sensors and other parts. The goal is 30% of the world market for such robots in 2040. It is a political target, and the article does not state the size of the subsidies.",
+    "laer": "Public support can decide when a customer invests. Keep track of schemes for automation and energy saving in your market, and include them when you work out the return."
+   }
+  },
+  {
+   "id": "elvarebil-2027",
+   "tema": "flate",
+   "dato": "2026-12-28",
+   "kilde": "MT Logistikk",
+   "url": "https://www.mtlogistikk.no/elektrifisering-elektriske-varebiler-engangsavgift/tror-atte-av-ti-nye-varebiler-blir-elektriske-i-2027/1386769",
+   "sprak": "no",
+   "ekstra": [
+    {
+     "kilde": "Norsk elbilforening (NTB)",
+     "url": "https://kommunikasjon.ntb.no/pressemelding/19185714/2027-kan-bli-elvarebilens-ar?lang=no"
+    }
+   ],
+   "no": {
+    "tittel": "Ny diesel- eller bensinvarebil blir rundt 30 000 kroner dyrere",
+    "tekst": "Fra nyttår øker engangsavgiften på nye fossile varebiler med rundt 30 000 kroner. Det er tredje økning på ett år, og til sammen er avgiften opp rundt 60 000 kroner. Elektriske varebiler slipper samtidig trafikkforsikringsavgiften. Norsk elbilforening tror over 80 % av nye varebiler i Norge blir elektriske i 2027, mot 65 % i november.",
+    "poeng": "Endringen treffer alle som har servicebiler på veien. Anslaget på 80 % kommer fra en forening som arbeider for elbiler. Norges mål er at alle nye varebiler skal være utslippsfrie innen 2029.",
+    "laer": "Regn på nytt på servicebilene før neste bestilling. Se på kjørelengde per dag, vekt på verktøy og deler, og om teknikeren kan lade hjemme. Begynn med rutene der elbil passer best."
+   },
+   "en": {
+    "tittel": "New diesel or petrol vans in Norway to cost about NOK 30,000 more",
+    "tekst": "From the new year, Norway's registration tax on new fossil-fuel vans rises by about NOK 30,000. It is the third increase in a year, and together they add about NOK 60,000. Electric vans will at the same time be exempt from the traffic insurance tax. The Norwegian EV Association expects over 80% of new vans in Norway to be electric in 2027, against 65% in November.",
+    "poeng": "The change affects everyone with service vans on the road. The 80% estimate comes from an association that promotes electric vehicles. Norway's target is for all new vans to be zero-emission by 2029.",
+    "laer": "Redo the calculation for your service vans before the next order. Look at daily mileage, the weight of tools and parts, and whether the technician can charge at home. Start with the routes where electric fits best."
+   }
+  },
+  {
+   "id": "rema-asko-fossilfri",
+   "tema": "flate",
+   "dato": "2026-12-28",
+   "kilde": "Logistikk Inside",
+   "url": "https://www.logistikkinside.no/asko-elektriske-lastebiler-fossilfri-transport/tre-biler-og-tre-uker-unna-malet/1385357",
+   "sprak": "no",
+   "no": {
+    "tittel": "Rema mangler tre lastebiler på å bli fossilfri",
+    "tekst": "Rema Distribusjon når ikke helt målet om en fossilfri egen bilpark innen utgangen av 2026. Tre nye lastebiler til Trondheim ble forsinket og rakk ikke å bli registrert. Asko ligger også litt bak sitt mål, som gjelder innleid transport i tillegg, blant annet fordi produsentene leverer sent. Rema sier at biogass nå er det dyreste alternativet, og venter at mer av investeringene går til elektrisk.",
+    "poeng": "Begge er tett på målet og har ikke senket ambisjonene. Neste steg er vanskeligere: Rema vil ha fossilfri innleid transport innen 2030, men tviler på at det går overalt, særlig i Nord-Norge der det mangler ladere.",
+    "laer": "Store kunder stiller de samme miljøkravene til leverandørene som til seg selv. Spør hvilke mål kunden har, og når de skal nås. Legg inn god tid til levering, registrering og lading når du lover en dato."
+   },
+   "en": {
+    "tittel": "Norwegian grocer Rema is three trucks short of going fossil-free",
+    "tekst": "Rema Distribusjon, the distribution arm of a Norwegian grocery chain, will narrowly miss its goal of a fossil-free fleet of its own by the end of 2026. Three new trucks for Trondheim were delayed and could not be registered in time. Rival Asko is also slightly behind its target, which includes hired transport, partly because manufacturers are delivering late. Rema says biogas is now its most expensive option and expects more investment to go to electric.",
+    "poeng": "Both are close to the goal and have not lowered their ambitions. The next step is harder: Rema wants fossil-free hired transport by 2030 but doubts it is possible everywhere, especially in Northern Norway, where chargers are lacking.",
+    "laer": "Large customers set the same environmental requirements for suppliers as for themselves. Ask what targets the customer has and when they are due. Allow plenty of time for delivery, registration and charging when you promise a date."
+   }
+  },
   {
    "id": "gruett-agco-merkevalg",
    "tema": "truck",
