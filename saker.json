@@ -1,8 +1,180 @@
 {
  "navn": "Fleet & Forks",
- "oppdatert": "2026-12-29",
- "hovedsak": "logisnext-jungheinrich-slutt",
+ "oppdatert": "2026-12-30",
+ "hovedsak": "zf-gliwice-34",
  "saker": [
+  {
+   "id": "zf-gliwice-34",
+   "tema": "robot",
+   "dato": "2026-12-26",
+   "kilde": "Workfox",
+   "url": "https://workfox.pl/artykuly/zf-w-gliwicach-stawia-34-autonomiczne-wozki-i-nie-zapowiada-zwolnien-447",
+   "sprak": "pl",
+   "ekstra": [
+    {
+     "kilde": "Intralogistics & Automation News",
+     "url": "https://intralognews.com/en/news/news-fa010ce3f1e5625b2e87/"
+    }
+   ],
+   "no": {
+    "tittel": "Polsk bilfabrikk går fra 21 til 34 førerløse kjøretøy",
+    "tekst": "ZF lager bremsesystemer i Gliwice i Polen og hadde fire førerløse kjøretøy i 2023. Nå er det 21, og 13 til er planlagt i 2027. Flåten blander seks–sju typer fra tre leverandører og styres av ett felles system fra Synaos, koblet til SAP. Fabrikken melder om 20 % mindre varer på gulvet ved linjene og 20,6 % høyere produktivitet på linjene.",
+    "poeng": "Bare fem trucker og logistikktog er borte så langt, så robotene kommer i tillegg til mye av den gamle flåten. Ifølge fabrikken var ikke sparing hovedgrunnen, men høyere lønnskostnader, vansker med å rekruttere og fare for kollisjoner. Risikoen for ulykker skal være nesten halvert. Hvordan tallene er målt, er ikke oppgitt.",
+    "laer": "Kunder kan starte med noen få kjøretøy og bygge ut over flere år. Spør tidlig om flåten skal kunne ta inn flere merker, og hvem som har ansvaret for det felles styringssystemet. Husk trafikkreglene: her har gående vikeplikt, og hodetelefoner er forbudt."
+   },
+   "en": {
+    "tittel": "Polish car parts plant to go from 21 to 34 driverless vehicles",
+    "tekst": "ZF makes braking systems in Gliwice, Poland, and had four driverless vehicles in 2023. It now has 21, with 13 more planned for 2027. The fleet mixes six or seven types from three suppliers and is run by one shared system from Synaos, linked to SAP. The plant reports 20% less stock beside the lines and 20.6% higher line productivity.",
+    "poeng": "Only five forklifts and tow trains have gone so far, so the robots work alongside much of the old fleet. The plant says savings were not the main reason. It points to rising labour costs, difficulty recruiting and collision risk. Accident risk is said to be almost halved. How the figures were measured is not stated.",
+    "laer": "Customers can start with a few vehicles and expand over several years. Ask early whether the fleet must accept more brands, and who is responsible for the shared control system. Remember the traffic rules: here pedestrians must give way, and headphones are banned."
+   }
+  },
+  {
+   "id": "rental-one-volvo-200",
+   "tema": "truck",
+   "dato": "2026-12-28",
+   "kilde": "Anlegg&Transport",
+   "url": "https://www.at.no/anlegg/apnet-kontorbygg-og-bestilte-200-volvo-maskiner/1386272",
+   "sprak": "no",
+   "ekstra": [
+    {
+     "kilde": "Radio Haugaland",
+     "url": "https://radioh.no/kjoper-anleggsmaskiner-for-en-halv-milliard/"
+    },
+    {
+     "kilde": "International Rental News",
+     "url": "https://www.internationalrentalnews.com/news/construction-equipment-sales-to-rental-companies-set-to-rise-29-in-major-markets/8139963.article"
+    }
+   ],
+   "no": {
+    "tittel": "Norsk utleier kjøper 200 maskiner for 500 millioner kroner",
+    "tekst": "Rental.one i Rogaland har inngått en treårig avtale med Volvo Maskin om 200 anleggsmaskiner. Avtalen er verdt rundt 500 millioner kroner og er den største maskinavtalen selskapet har gjort. Noen av maskinene erstatter gamle, resten gir større utleieflåte. Selskapet planlegger også nye lokaler i Bergen.",
+    "poeng": "Daglig leder Kjetil Friestad tror flere entreprenører vil leie i stedet for å eie, blant annet fordi kravene til utstyr endrer seg raskt. Også ute ventes vekst: Off-Highway Research anslår at salget av anleggsmaskiner til utleiere øker med 2,9 % i de største markedene i 2027.",
+    "laer": "Argumentene for å leie anleggsmaskiner passer også for truck: kundene slipper å binde penger og kan bytte når behovet endrer seg. Spør kunder med eldre flåte hva de må ha hele året, og hva de bare trenger i perioder. Tilby eie og leie i samme forslag."
+   },
+   "en": {
+    "tittel": "Norwegian rental firm buys 200 machines for NOK 500 million",
+    "tekst": "Rental.one in Rogaland, Norway, has signed a three-year deal with Volvo Maskin for 200 construction machines. It is worth about NOK 500 million and is the company's largest machine deal ever. Some machines replace old ones, while the rest expand the rental fleet. The company also plans new premises in Bergen.",
+    "poeng": "Managing director Kjetil Friestad expects more contractors to rent rather than own, partly because equipment requirements change quickly. Growth is expected abroad too: Off-Highway Research forecasts that construction equipment sales to rental companies will rise 2.9% in the major markets in 2027.",
+    "laer": "The arguments for renting construction machines also apply to forklifts: customers avoid tying up money and can switch when needs change. Ask customers with older fleets what they need all year and what they only need at times. Offer owning and renting in the same proposal."
+   }
+  },
+  {
+   "id": "hangcha-madrid",
+   "tema": "truck",
+   "dato": "2026-12-29",
+   "kilde": "Noticias Maquinaria",
+   "url": "https://www.noticiasmaquinaria.com/hangcha-abre-nuevo-centro-alcobendas-espana-portugal/",
+   "sprak": "es",
+   "no": {
+    "tittel": "Hangcha åpner eget senter i Madrid for Spania og Portugal",
+    "tekst": "Den kinesiske truckprodusenten Hangcha har åpnet et regionalt senter i Alcobendas, nord for Madrid. Hangcha España skal gi salgsstøtte, teknisk hjelp og ettermarkedsservice til kunder i Spania og Portugal. Selskapet vil også samarbeide tettere med forhandlerne sine der. Antall ansatte og investering er ikke oppgitt.",
+    "poeng": "Hangcha sier målet er å forstå lagerkundene bedre og svare raskere når de trenger hjelp. Dermed konkurrerer produsenten ikke bare på pris, men også på nærhet og service.",
+    "laer": "Når nye merker bygger opp lokal støtte, holder det ikke å si at de mangler service. Vis heller egne tall: responstid, hvor ofte feilen rettes på første besøk, og hvor raskt deler kommer fram."
+   },
+   "en": {
+    "tittel": "Hangcha opens its own Madrid centre for Spain and Portugal",
+    "tekst": "Chinese forklift maker Hangcha has opened a regional centre in Alcobendas, north of Madrid. Hangcha España will provide sales support, technical help and after-sales service to customers in Spain and Portugal. The company also plans to work more closely with its dealers there. Staff numbers and investment are not disclosed.",
+    "poeng": "Hangcha says the aim is to understand warehouse customers better and respond faster when they need help. That means the manufacturer is competing not only on price but also on proximity and service.",
+    "laer": "When new brands build local support, it is no longer enough to say they lack service. Show your own figures instead: response time, how often faults are fixed on the first visit, and how quickly parts arrive."
+   }
+  },
+  {
+   "id": "answear-lan-autostore",
+   "tema": "service",
+   "dato": "2026-12-29",
+   "kilde": "Portal TSL",
+   "url": "https://portaltsl.pl/technika/answear-com-pozyczyl-20-mln-euro-na-wdrozenie-autostore/",
+   "sprak": "pl",
+   "ekstra": [
+    {
+     "kilde": "Intralogistics & Automation News",
+     "url": "https://intralognews.com/en/news/news-7541318c184e1f890914/"
+    }
+   ],
+   "no": {
+    "tittel": "Nettbutikk låner 20 millioner euro til lagerrobotene",
+    "tekst": "Den polske motebutikken Answear.com har fått et lån på 20,1 millioner euro fra PKO Leasing. Det dekker over 95 % av prisen på et AutoStore-anlegg fra Element Logic nær Kraków. Lånet betales ned over sju år, regnet fra anlegget er ferdig bygget. Hele systemet skal være i drift innen 28. juli 2028.",
+    "poeng": "Kunden trenger nesten ikke bruke egne penger på utstyret, og anlegget er selv en del av sikkerheten for lånet. Vedlikeholdet er skilt ut i en egen serviceavtale. Der garanterer Element Logic også at reservedeler er tilgjengelige.",
+    "laer": "Finansiering kan avgjøre om et stort prosjekt blir noe av. Ta med en finansieringspartner tidlig, og legg fram pris, nedbetaling og serviceavtale samlet. Tilgang på deler bør stå som et konkret løfte i avtalen."
+   },
+   "en": {
+    "tittel": "Online retailer borrows EUR 20 million for warehouse robots",
+    "tekst": "Polish fashion retailer Answear.com has secured a EUR 20.1 million loan from PKO Leasing. It covers more than 95% of the price of an AutoStore system from Element Logic near Kraków. The loan is repaid over seven years, counted from when construction is complete. The full system is due to be running by 28 July 2028.",
+    "poeng": "The customer needs to put in almost none of its own money for the equipment, and the system itself is part of the security for the loan. Maintenance is covered by a separate service agreement, in which Element Logic also guarantees that spare parts are available.",
+    "laer": "Financing can decide whether a large project goes ahead. Bring in a finance partner early, and present price, repayment and service agreement together. Access to parts should be a concrete promise in the contract."
+   }
+  },
+  {
+   "id": "foton-nepal-opplaering",
+   "tema": "kurs",
+   "dato": "2026-12-24",
+   "kilde": "Meroauto",
+   "url": "https://www.en.meroauto.com/nepals-largest-commercial-ev-service-hub-and-training-academy-opened-by-maw-vriddhi/",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "Logistics Today",
+     "url": "https://www.logi-today.com/1037036"
+    },
+    {
+     "kilde": "Foton",
+     "url": "https://www.fotonmotor.com/news/baic-foton-deepens-localized-service-layout-in-nepal.html"
+    }
+   ],
+   "no": {
+    "tittel": "Forhandler bygger verksted og teknikerskole for elbiler samtidig",
+    "tekst": "Den nepalske forhandleren MAW Vriddhi åpnet 22. desember et servicesenter for elektriske nyttekjøretøy i Katmandu. Samtidig åpnet en teknikerskole sammen med kinesiske Foton. Skolen skal lære opp, teste og sertifisere lokale teknikere. Foton sier at over 3 000 av selskapets elektriske og andre nyenergikjøretøy er i bruk i landet.",
+    "poeng": "Nepal har få teknikere som kan finne feil på batterier, motorer og styringselektronikk. Når reparasjoner tar tid, rammer det leveransene til kundene. Foton og forhandleren bygger derfor kompetansen selv.",
+    "laer": "Den samme mangelen kan ramme elektriske trucker. Lag en oversikt over hvem som kan feilsøke høyspenning, batteri og styring, og test ferdighetene i praksis. Et eget opplæringstilbud kan også hjelpe med å rekruttere unge."
+   },
+   "en": {
+    "tittel": "Dealer builds EV workshop and technician school side by side",
+    "tekst": "Nepalese dealer MAW Vriddhi opened a service centre for electric commercial vehicles in Kathmandu on 22 December. A technician school run with China's Foton opened at the same time. It will train, test and certify local technicians. Foton says more than 3,000 of its electric and other new energy vehicles are in use in the country.",
+    "poeng": "Nepal has few technicians who can find faults in batteries, motors and control electronics. When repairs take time, customers' deliveries suffer. Foton and the dealer are therefore building the skills themselves.",
+    "laer": "The same shortage can affect electric forklifts. Map who can troubleshoot high voltage, batteries and controls, and test the skills in practice. An in-house training programme can also help recruit young people."
+   }
+  },
+  {
+   "id": "gxo-liege-ep",
+   "tema": "robot",
+   "dato": "2026-12-23",
+   "kilde": "Transportmedia",
+   "url": "https://transportmedia.be/2026/12/video-spraakmakend-project-hoe-gxo-logistics-in-luik-de-eindejaarspiek-opvangt/",
+   "sprak": "nl",
+   "no": {
+    "tittel": "Belgisk lager møter julerushet med førerløse palletrucker fra EP",
+    "tekst": "GXO i Liège håndterer opptil 20 ganger så mye varer som normalt i rushet før nyttår. Bemanningen går fra rundt 100 til 500 personer. Automatiske palletrucker fra EP Equipment tar gjentatte transportoppgaver, mens Adecco og Manpower skaffer sesongarbeidere. Hvor mye truckene flytter eller sparer, er ikke oppgitt.",
+    "poeng": "Lageret bruker roboter og innleide folk sammen, ikke det ene i stedet for det andre. For EP er en av verdens største lageroperatører en viktig referanse i Europa.",
+    "laer": "Spør kundene nå hva som sviktet i julerushet, mens de husker det godt. Finn de enkle, faste kjørerutene som binder opp folk. Foreslå en prøve i en rolig periode, så løsningen er innkjørt før neste topp."
+   },
+   "en": {
+    "tittel": "Belgian warehouse meets peak season with EP automated pallet trucks",
+    "tekst": "GXO in Liège handles up to 20 times its normal volume during the year-end peak. Staffing goes from about 100 to 500 people. Automated pallet trucks from EP Equipment take over repetitive transport tasks, while Adecco and Manpower supply seasonal workers. How much the trucks move or save is not stated.",
+    "poeng": "The warehouse uses robots and temporary staff together, not one instead of the other. For EP, one of the world's largest warehouse operators is an important reference in Europe.",
+    "laer": "Ask customers now what failed during the Christmas peak, while it is fresh in their minds. Find the simple, fixed routes that tie up people. Suggest a trial in a quiet period so the solution is run in before the next peak."
+   }
+  },
+  {
+   "id": "id-logistics-swartr",
+   "tema": "lager",
+   "dato": "2026-12-29",
+   "kilde": "Intralogistics & Automation News",
+   "url": "https://intralognews.com/en/news/news-f75315f4c39197a297ba/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Testet nye vareplasser digitalt og plukket 5–8 % raskere",
+    "tekst": "ID Logistics har brukt en digital modell av lageret til å teste nye vareplasseringer hos en byggevarekunde i Belgia. Lageret er på 35 000 m² og har rundt 50 plukkere. Produktiviteten i plukkingen økte med 5–8 %, og verktøyet skal være nedbetalt på under seks måneder. Tallene kommer fra leverandøren sWartr, et fransk selskap med tre ansatte.",
+    "poeng": "Plukkere bruker ofte mer enn halve tiden på å gå eller kjøre. Bedre plassering av varene kan derfor gi gevinst uten nye maskiner. Målemetoden er ikke oppgitt, så gevinsten bør prøves på egne data.",
+    "laer": "Hjelp kunden å se på vareplassering og kjørelengde før dere snakker om flere trucker eller roboter. Da blir behovet riktig regnet ut, og rådet mer troverdig. Kjøredata fra flåtestyringen kan være et godt sted å starte."
+   },
+   "en": {
+    "tittel": "Tested new product locations digitally and picked 5–8% faster",
+    "tekst": "ID Logistics has used a digital model of a warehouse to test new product locations for a DIY retailer in Belgium. The site covers 35,000 m² and has about 50 pickers. Picking productivity rose 5–8%, and the tool is said to pay for itself in under six months. The figures come from the supplier sWartr, a French company with three staff.",
+    "poeng": "Pickers often spend more than half their time travelling. Better product placement can therefore bring gains without new machines. The measurement method is not stated, so the gain should be tested on your own data.",
+    "laer": "Help the customer look at product placement and travel distance before discussing more trucks or robots. The need is then calculated correctly and the advice is more credible. Driving data from fleet management can be a good place to start."
+   }
+  },
   {
    "id": "crown-roding-tredje",
    "tema": "truck",
@@ -2024,14 +2196,14 @@
  ],
  "tall": [
   {
-   "sak": "kina-mobile-roboter-2026",
+   "sak": "zf-gliwice-34",
    "no": [
-    "220 000",
-    "mobile roboter venter Kinas bransjeallianse at kinesisk industri leverer i 2026."
+    "34",
+    "førerløse kjøretøy planlegger ZF i Polen å ha i 2027, mot fire i 2023."
    ],
    "en": [
-    "220,000",
-    "mobile robots expected to be shipped by China's industry in 2026, says its trade alliance."
+    "34",
+    "driverless vehicles planned at ZF in Poland in 2027, up from four in 2023."
    ]
   },
   {
