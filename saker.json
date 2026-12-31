@@ -1,8 +1,208 @@
 {
  "navn": "Fleet & Forks",
- "oppdatert": "2026-12-30",
- "hovedsak": "zf-gliwice-34",
+ "oppdatert": "2026-12-31",
+ "hovedsak": "relais-sandnes-verksted",
  "saker": [
+  {
+   "id": "relais-sandnes-verksted",
+   "tema": "service",
+   "dato": "2026-12-30",
+   "kilde": "Anlegg&Transport",
+   "url": "https://www.at.no/transport/kjoper-sitt-andre-tungbilverksted-pa-en-maned/1387449",
+   "sprak": "no",
+   "ekstra": [
+    {
+     "kilde": "Relais Group / Inderes",
+     "url": "https://www.inderes.fi/en/releases/relais-group-oyj-relais-group-acquires-maskin-and-auto-service-in-norway"
+    }
+   ],
+   "no": {
+    "tittel": "Verkstedkjede kjøper sitt andre norske verksted på en måned",
+    "tekst": "Team Verksted har avtalt å kjøpe alle aksjene i Maskin & Auto Service i Sandnes. Verkstedet har rundt 15 ansatte, reparerer tunge kjøretøy av flere merker og er spesialist på Iveco. I 2025 omsatte det for 42,8 millioner kroner, med en driftsmargin (EBITA) på 10,7 %. Overtakelsen er planlagt til 1. januar 2027, og prisen er ikke oppgitt.",
+    "poeng": "Team Verksted eies av finske Relais Group og får 25 verksteder i Norge, fra Kristiansand til Alta. 1. desember overtok kjeden også et verksted i Kragerø med elbusser som spesialfelt. Relais-sjefen sier at det norske markedet har stort potensial for flere oppkjøp. Regnskapstallene er ikke reviderte.",
+    "laer": "Verkstedet i Sandnes var allerede kontraktsverksted for kjeden før salget. Et samarbeid lar begge parter bli kjent før et oppkjøp. Lag en liste over små serviceverksteder i ditt område der eierne nærmer seg pensjon, og ta kontakt tidlig."
+   },
+   "en": {
+    "tittel": "Workshop chain buys its second Norwegian workshop in a month",
+    "tekst": "Team Verksted has agreed to buy all shares in Maskin & Auto Service in Sandnes, Norway. The workshop has about 15 employees, repairs heavy vehicles of several brands and specialises in Iveco. In 2025 it had revenue of NOK 42.8 million and an operating margin (EBITA) of 10.7%. The takeover is planned for 1 January 2027, and the price is not disclosed.",
+    "poeng": "Team Verksted is owned by Finland's Relais Group and will have 25 workshops in Norway, from Kristiansand to Alta. On 1 December the chain also took over a workshop in Kragerø that specialises in electric buses. The Relais CEO says the Norwegian market has considerable potential for further acquisitions. The financial figures are unaudited.",
+    "laer": "The Sandnes workshop was already a contract workshop for the chain before the sale. Working together lets both sides get to know each other before an acquisition. List the small service workshops in your area whose owners are nearing retirement, and get in touch early."
+   }
+  },
+  {
+   "id": "storent-texas",
+   "tema": "ma",
+   "dato": "2026-12-30",
+   "kilde": "Storent / Nasdaq",
+   "url": "https://view.news.eu.nasdaq.com/view?id=ba4bcb9d3c380f7870264dceb57ec51d3&lang=en",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "LSM",
+     "url": "https://eng.lsm.lv/article/economy/business/30.12.2026-latvian-company-expands-deep-in-the-heart-of-texas.a678057/"
+    }
+   ],
+   "no": {
+    "tittel": "Latvisk utleier får over halvparten av omsetningen fra USA",
+    "tekst": "Storent fra Latvia har kjøpt 70 % av utstyrsutleieren Texas State Rentals. Selskapet har rundt 80 ansatte, over 1 600 maskiner og omsatte for 51,2 millioner dollar i 2025. Handelen ble fullført 23. desember, og prisen er ikke oppgitt. Storent går fra to til sju utleiesteder i USA.",
+    "poeng": "Storent kom inn i USA så sent som i september 2025. Ifølge selskapet vil USA nå stå for mer enn halvparten av omsetningen i konsernet. Texas State Rentals henter rundt 60 % av inntektene fra salg av utstyr og 40 % fra utleie, og er forhandler for SANY, LGMG og Genie.",
+    "laer": "Grunnleggeren beholder 30 % og fortsetter som sjef, og navnet består. Slik beholder kjøperen kunnskapen og kundene. Vurder samme løsning når verdien av en bedrift ligger i eierens egne kunderelasjoner."
+   },
+   "en": {
+    "tittel": "Latvian rental company to earn over half its revenue in the US",
+    "tekst": "Storent of Latvia has bought 70% of equipment rental company Texas State Rentals. The business has about 80 employees, more than 1,600 machines and had revenue of USD 51.2 million in 2025. The deal was completed on 23 December, and the price is not disclosed. Storent goes from two to seven rental locations in the US.",
+    "poeng": "Storent only entered the US in September 2025. The company says the US will now bring in more than half of group revenue. Texas State Rentals earns about 60% of its revenue from equipment sales and 40% from rental, and is a dealer for SANY, LGMG and Genie.",
+    "laer": "The founder keeps 30% and stays on as CEO, and the brand remains. That helps the buyer keep the knowledge and the customers. Consider the same structure when the value of a business lies in the owner's own customer relationships."
+   }
+  },
+  {
+   "id": "anderson-eldre-utstyr",
+   "tema": "truck",
+   "dato": "2026-12-29",
+   "kilde": "Equipment Finance News",
+   "url": "https://equipmentfinancenews.com/news/dealer-operations/5-questions-with-anderson-equipments-john-boy/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Noen långivere blir strengere når maskinen er gammel",
+    "tekst": "Anderson Equipment selger og leier ut maskiner fra 19 steder i seks amerikanske delstater. Finanssjef John Boy sier at maskinens alder pluss lånetiden vanligvis har kunnet være rundt 15 år til sammen. Nå vil noen långivere ned til 10 år. Renten ligger på 6–7 %.",
+    "poeng": "Etterspørselen er fortsatt høy, men kundene regner grundigere på nytt mot brukt før de kjøper. Utleien økte i 2026, særlig korte månedsleier til enkeltjobber, mens leasing ikke økte. Dette er én forhandlers erfaring, ikke en undersøkelse.",
+    "laer": "Med en grense på 10 år kan en sju år gammel maskin bare finansieres i tre år. Sjekk hvilke aldersgrenser finanspartnerne dine bruker før du priser brukte trucker. Ha korttidsleie klar som alternativ når kunden ikke får lån eller bare har ett oppdrag."
+   },
+   "en": {
+    "tittel": "Some lenders are getting stricter on older machines",
+    "tekst": "Anderson Equipment sells and rents out machines from 19 locations in six US states. Finance manager John Boy says a machine's age plus the loan term has traditionally been allowed to total about 15 years. Some lenders now want 10. Interest rates are at 6–7%.",
+    "poeng": "Demand is still high, but customers compare new and used more carefully before buying. Rentals rose in 2026, especially short monthly rentals for single jobs, while leasing did not. This is one dealer's experience, not a survey.",
+    "laer": "With a 10-year limit, a seven-year-old machine can only be financed for three years. Check which age limits your finance partners use before you price used trucks. Have short-term rental ready as an alternative when a customer cannot get a loan or only has one job."
+   }
+  },
+  {
+   "id": "maskinhandel-uten-kontrakt",
+   "tema": "truck",
+   "dato": "2026-12-29",
+   "kilde": "Anlegg&Transport",
+   "url": "https://www.at.no/transport/overtok-maskiner-og-lastebiler-endte-i-milliontvist/1385398",
+   "sprak": "no",
+   "no": {
+    "tittel": "Overtok maskiner uten skriftlig kjøpekontrakt, må betale 3,5 millioner",
+    "tekst": "En norsk entreprenør overtok lastebiler, anleggsmaskiner og leasingavtaler fra et mindre firma i juni 2024, uten skriftlig kjøpekontrakt. Kjøperen mente at prisene aldri var godtatt. Eidsivating lagmannsrett ga selgeren rett 1. desember. Med leie for bruk før overtakelsen og sakskostnader blir regningen rundt 3,54 millioner kroner, før renter.",
+    "poeng": "Selgeren hadde sendt en detaljert liste med priser før overtakelsen. Kjøperen overtok avtalene uten å ta et klart forbehold, og ble derfor bundet av prisene. Retten la stor vekt på meldingene mellom de to daglige lederne. Det er uklart om dommen er endelig.",
+    "laer": "En tekstmelding kan veie tungt når det ikke finnes en kontrakt. Bruk en kort, skriftlig avtale også ved innbytte og kjøp av brukte trucker: hva som er med, pris per maskin, hvem som tar restleasingen og når ansvaret går over. Er du uenig i en pris, si det skriftlig før du tar maskinen i bruk."
+   },
+   "en": {
+    "tittel": "Took over machines without a written purchase contract, must pay NOK 3.5 million",
+    "tekst": "A Norwegian contractor took over trucks, construction machines and leasing agreements from a smaller firm in June 2024 without a written purchase contract. The buyer argued that the prices were never accepted. The Eidsivating Court of Appeal sided with the seller on 1 December. With payment for use before the takeover and legal costs, the bill comes to about NOK 3.54 million before interest.",
+    "poeng": "The seller had sent a detailed price list before the takeover. The buyer took over the agreements without a clear reservation, and was therefore bound by the prices. The court gave great weight to messages between the two managing directors. It is unclear whether the ruling is final.",
+    "laer": "A text message can carry a lot of weight when there is no contract. Use a short written agreement for trade-ins and used truck purchases too: what is included, the price per machine, who takes on the remaining lease and when responsibility passes. If you disagree with a price, say so in writing before you start using the machine."
+   }
+  },
+  {
+   "id": "sem-parar-ai-kundeservice",
+   "tema": "kurs",
+   "dato": "2026-12-29",
+   "kilde": "arXiv",
+   "url": "https://arxiv.org/abs/2612.45694",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "Hypepaper",
+     "url": "https://hypepaper.app/papers/9229364d-e39e-4384-86a5-14bcf86e31a9"
+    }
+   ],
+   "no": {
+    "tittel": "AI-hjelp til kundebehandlere ga færre gjentatte anrop, men ikke kortere samtaler",
+    "tekst": "Forskere har undersøkt AI i kundeservice hos Sem Parar, en brasiliansk plattform for mobilitet og betaling. De fulgte 1 219 kundebehandlere med til sammen 5 611 månedlige målinger. Bruk av AI-assistent hang sammen med færre nye anrop om samme sak. Samtaletid og kundetilfredshet endret seg ikke målbart.",
+    "poeng": "En egen del av studien så på chatboten. Med generativ AI løste den flere saker uten et menneske, med 2,5–5,4 prosentpoeng mer enn før. Studien viser sammenhenger, ikke sikre årsaker. At kunden ikke ringer tilbake, beviser heller ikke at problemet er løst.",
+    "laer": "Mål mer enn samtaletid når dere tester AI på servicetelefonen. Tell hvor mange kunder som ringer igjen om samme truck og samme feil innen for eksempel 30 dager. Noter tallet før testen starter, ellers har dere ingenting å sammenligne med."
+   },
+   "en": {
+    "tittel": "AI help for service agents meant fewer repeat calls, but not shorter ones",
+    "tekst": "Researchers have studied AI in customer service at Sem Parar, a Brazilian mobility and payments platform. They followed 1,219 agents, with 5,611 monthly observations in total. Use of an AI assistant was linked to fewer repeat calls about the same issue. Call time and customer satisfaction showed no measurable change.",
+    "poeng": "A separate part of the study looked at the chatbot. With generative AI it handled more cases without a human, 2.5–5.4 percentage points more than before. The study shows links, not proven causes. A customer not calling back does not prove that the problem was solved either.",
+    "laer": "Measure more than call time when you test AI on the service line. Count how many customers call again about the same truck and the same fault within, say, 30 days. Record the figure before the test starts, or you will have nothing to compare with."
+   }
+  },
+  {
+   "id": "henderson-copilot-fordeling",
+   "tema": "kurs",
+   "dato": "2026-12-25",
+   "kilde": "Microsoft",
+   "url": "https://www.microsoft.com/en/customers/story/27918-henderson-brothers-microsoft-fabric",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "Windows Forum",
+     "url": "https://windowsforum.com/news/henderson-brothers-uses-copilot-studio-and-bigquery-to-cut-account-assignment-from-hours-to-minutes.458538/"
+    }
+   ],
+   "no": {
+    "tittel": "Copilot-agent foreslår hvem som bør få den nye kunden",
+    "tekst": "Henderson Brothers, en amerikansk forsikringsmegler med rundt 200 ansatte, har laget en agent i Copilot Studio. Den går gjennom kundeporteføljen og rangerer hvilke rådgivere som passer best til en ny bedriftskunde, med begrunnelse. Lederen tar den endelige avgjørelsen i Teams. Ifølge Microsoft falt tiden per kunde fra 3–4 timer til noen minutter.",
+    "poeng": "Agenten ble laget på omtrent en halv dag, men først etter at den fikk kontrollert tilgang til dataene. Et tidligere forsøk på å bygge noe eget tok rundt seks måneder. Dette er en kundehistorie fra leverandøren, og den sier ikke hvor ofte forslagene er gode.",
+    "laer": "Samme idé kan brukes når en ny servicekunde skal få fast tekniker eller selger. La agenten vurdere arbeidsmengde, fagkunnskap og tidligere kontakt, og la lederen bestemme. Start med å sjekke om disse opplysningene finnes samlet på ett sted."
+   },
+   "en": {
+    "tittel": "Copilot agent suggests who should get the new customer",
+    "tekst": "Henderson Brothers, a US insurance broker with about 200 employees, has built an agent in Copilot Studio. It goes through the customer portfolio and ranks which service representatives best suit a new business customer, with reasons. The manager makes the final decision in Teams. According to Microsoft, time per customer fell from 3–4 hours to a few minutes.",
+    "poeng": "The agent took about half a day to build, but only once it had controlled access to the data. An earlier attempt to build a custom tool took about six months. This is a customer story from the supplier, and it does not say how often the suggestions are good.",
+    "laer": "The same idea can be used when a new service customer needs a regular technician or salesperson. Let the agent weigh workload, expertise and earlier contact, and let the manager decide. Start by checking whether that information is available in one place."
+   }
+  },
+  {
+   "id": "japan-diesel-truck-avgift",
+   "tema": "truck",
+   "dato": "2026-12-25",
+   "kilde": "LNEWS",
+   "url": "https://www.lnews.jp/2026/12/s1225109.html",
+   "sprak": "ja",
+   "ekstra": [
+    {
+     "kilde": "Logistics Today",
+     "url": "https://www.logi-today.com/1036771"
+    },
+    {
+     "kilde": "LNEWS",
+     "url": "https://www.lnews.jp/2026/12/s1228101.html"
+    }
+   ],
+   "no": {
+    "tittel": "Japan vil la lagrene kjøre dieseltruck uten avgift i tre år til",
+    "tekst": "Japans regjering vedtok 25. desember en plan for skatteendringer i 2027. Fritaket for dieselavgift på gaffeltrucker hos lagerselskaper skal forlenges med tre år, til 31. mars 2030. Små og mellomstore bedrifter skal også kunne trekke fra ekstra når de kjøper maskiner, fram til 31. mars 2029.",
+    "poeng": "Fritaket gjør det billigere å beholde dieseltrucken, og kan dermed bremse overgangen til elektrisk. Samtidig foreslår regjeringen 11,3 milliarder yen til logistikk i neste budsjett, over fire ganger så mye som året før. Noe av pengene skal støtte automatisering på lagre. Forslagene er ikke omtalt som endelig vedtatt.",
+    "laer": "Avgifter og støtteordninger kan avgjøre om elektrisk lønner seg. Ta dem med som egne linjer når du regner på diesel mot elektrisk for kunden, og skriv når ordningen går ut. Da er det lett å regne på nytt når reglene endres."
+   },
+   "en": {
+    "tittel": "Japan plans to let warehouses run diesel forklifts tax-free for three more years",
+    "tekst": "Japan's government approved a plan for its 2027 tax changes on 25 December. The diesel tax exemption for forklifts used by warehouse companies is to be extended by three years, to 31 March 2030. Small and medium-sized firms will also be able to claim extra tax relief when they buy machinery, until 31 March 2029.",
+    "poeng": "The exemption makes it cheaper to keep a diesel truck, which could slow the switch to electric. At the same time, the government proposes JPY 11.3 billion for logistics in the next budget, more than four times the previous year. Some of the money will support warehouse automation. The proposals are not described as finally adopted.",
+    "laer": "Taxes and support schemes can decide whether electric pays off. Show them as separate lines when you compare diesel and electric for a customer, and note when each scheme ends. That makes it easy to recalculate when the rules change."
+   }
+  },
+  {
+   "id": "unilever-min-buri",
+   "tema": "lager",
+   "dato": "2026-12-24",
+   "kilde": "Intralogistics & Automation News",
+   "url": "https://intralognews.com/en/news/news-24366de0bc86d79867dd/",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "ThaiPR.net / RYT9",
+     "url": "https://www.ryt9.com/s/prg/12864808"
+    }
+   ],
+   "no": {
+    "tittel": "Unilever bygde 40 meter høyt lager ved fabrikken og sender rett til kunden",
+    "tekst": "Unilever har åpnet et automatisk høylager ved fabrikken i Min Buri i Bangkok. Lageret er 40 meter høyt, dekker 9 700 kvadratmeter og har plass til opptil 42 000 paller. Ifølge selskapet går halvparten av varene nå direkte fra fabrikken til kundene.",
+    "poeng": "Unilever sier at lageret bruker en tredel av plassen til et vanlig lager, og at utslippene fra den første transportetappen er halvert. Selskapet forklarer ikke hva tallene er sammenlignet med. Gevinsten kommer ikke bare fra automatiseringen, men også fra at et transportledd forsvinner.",
+    "laer": "Spør kunden hvor pallene kjører før og etter lageret, ikke bare hva som skjer inne i det. Et lager ved produksjonen kan fjerne både transport og ekstra håndtering. Regn dette med når du sammenligner automatisering med flere trucker."
+   },
+   "en": {
+    "tittel": "Unilever built a 40-metre-high warehouse by its factory and ships straight to customers",
+    "tekst": "Unilever has opened an automated high-bay warehouse next to its factory in Min Buri, Bangkok. It is 40 metres high, covers 9,700 square metres and holds up to 42,000 pallets. The company says half of its products now go directly from the factory to customers.",
+    "poeng": "Unilever says the warehouse uses a third of the space of a conventional one, and that emissions from the first transport leg have been halved. It does not explain what the figures are compared with. The gain comes not only from automation, but also from removing a transport leg.",
+    "laer": "Ask customers where the pallets travel before and after the warehouse, not just what happens inside it. A warehouse next to production can remove both transport and extra handling. Include this when you compare automation with adding more trucks."
+   }
+  },
   {
    "id": "zf-gliwice-34",
    "tema": "robot",
@@ -2207,14 +2407,14 @@
    ]
   },
   {
-   "sak": "forhandler-marginer",
+   "sak": "relais-sandnes-verksted",
    "no": [
-    "6,5 %",
-    "margin før skatt hos de største amerikanske forhandlerne, mot 2,3 % hos de minste."
+    "10,7 %",
+    "driftsmargin i 2025 hos tungbilverkstedet i Sandnes som nå blir solgt."
    ],
    "en": [
-    "6.5%",
-    "pre-tax margin at the largest US dealers, against 2.3% at the smallest."
+    "10.7%",
+    "operating margin in 2025 at the heavy vehicle workshop in Sandnes now being sold."
    ]
   },
   {
