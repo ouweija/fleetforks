@@ -1,7 +1,7 @@
 {
  "navn": "Fleet & Forks",
- "oppdatert": "2026-12-31",
- "hovedsak": "relais-sandnes-verksted",
+ "oppdatert": "2027-01-01",
+ "hovedsak": "truckaret-2026",
  "saker": [
   {
    "id": "relais-sandnes-verksted",
@@ -2392,18 +2392,227 @@
     "poeng": "Europe can shred the batteries but has too little capacity to refine the metals. One expert warns that the ban could raise costs for industry. What it means for the price of returning forklift batteries is not known.",
     "laer": "More customers are getting lithium batteries that will one day need replacing. Clarify with your supplier who collects them, who pays and what paperwork the customer gets. Include it in the quote."
    }
+  },
+  {
+   "id": "truckaret-2026",
+   "tema": "truck",
+   "dato": "2026-12-31",
+   "kilde": "Forkliftaction",
+   "url": "https://www.forkliftaction.com/news/automation-uncertainty-and-innovation-2026-has-been-a-big-year.aspx?n=35040",
+   "sprak": "en",
+   "no": {
+    "tittel": "Truckåret 2026: Hyster-Yale falt 15 % ett kvartal og vokste 15 % det neste",
+    "tekst": "Forkliftaction oppsummerer et urolig truckår. Hyster-Yales omsetning falt 15 % i andre kvartal, til 812,9 millioner dollar, og steg 15 % i tredje, til 827,4 millioner, begge målt mot året før. KION senket prognosen for året til 11,45–11,75 milliarder euro, mens Manitou hevet sin til 6,5–8 % vekst. I juni ble den amerikanske tollen på mobilt industriutstyr fra enkelte land kuttet fra 25 til 15 %.",
+    "poeng": "Produsentene gikk i hver sin retning i samme marked. Jon Nederveld i Clark sier at bransjen har gått fra å planlegge måneder og år fram til ikke å vite hva som skjer neste uke. Forkliftaction venter at tolluroen varer langt inn i 2027, og at flere vil tilby utstyr på abonnement.",
+    "laer": "Når priser og leveringstider kan endre seg raskt, bør tilbudet tåle det. Skriv tydelig hvor lenge prisen gjelder, og ha et alternativ klart, for eksempel leie eller forlenget serviceavtale på trucken kunden har."
+   },
+   "en": {
+    "tittel": "Forklifts in 2026: Hyster-Yale fell 15% one quarter and grew 15% the next",
+    "tekst": "Forkliftaction sums up a turbulent year. Hyster-Yale's revenue fell 15% in the second quarter to USD 812.9 million and rose 15% in the third to USD 827.4 million, both year on year. KION cut its full-year outlook to EUR 11.45–11.75 billion, while Manitou raised its guidance to 6.5–8% growth. In June, US tariffs on mobile industrial equipment from certain countries were cut from 25% to 15%.",
+    "poeng": "Manufacturers moved in different directions in the same market. Clark's Jon Nederveld says the industry has gone from planning months and years ahead to not knowing what could happen next week. Forkliftaction expects tariff confusion to last well into 2027 and more equipment to be offered on subscription.",
+    "laer": "When prices and lead times can change quickly, quotes must cope. State clearly how long the price is valid, and have an alternative ready, such as rental or an extended service agreement on the truck the customer already has."
+   }
+  },
+  {
+   "id": "mycsa-85-millioner",
+   "tema": "truck",
+   "dato": "2026-12-30",
+   "kilde": "Noticias Maquinaria",
+   "url": "https://www.noticiasmaquinaria.com/mycsa-gruas-cierra-2026-85-millones-facturacion/",
+   "sprak": "es",
+   "no": {
+    "tittel": "Spansk forhandler økte omsetningen med nesten 60 %",
+    "tekst": "MYCSA Grúas omsatte for 85 millioner euro i 2026, opp 59,8 % fra året før, ifølge selskapet. For første gang passerte det 1 000 ordrer på ett år. MYCSA selger blant annet HIAB-kraner, ZEPRO-bakløftere og MOFFETT-trucker, som henges bak på lastebilen. Selskapet gjør både salg, montering og ettermarked selv.",
+    "poeng": "Veksten kommer hos en forhandler som leverer ferdig påbygg, ikke bare maskinen. Saken forklarer ikke hva som drev økningen, og tallene er ikke bekreftet av andre.",
+    "laer": "Kunder som kjøper utstyr til lastebilen, trenger ofte også montering og service. Se om dere kan tilby alt i én pris med én kontaktperson, også der en partner gjør deler av jobben."
+   },
+   "en": {
+    "tittel": "Spanish dealer grew revenue by almost 60%",
+    "tekst": "MYCSA Grúas had revenue of EUR 85 million in 2026, up 59.8% on the year before, according to the company. It passed 1,000 orders in a year for the first time. MYCSA sells HIAB cranes, ZEPRO tail lifts and MOFFETT truck-mounted forklifts, among other products. It handles sales, assembly and after-sales service itself.",
+    "poeng": "The growth comes at a dealer that delivers the finished installation, not just the machine. The article does not explain what drove the increase, and the figures have not been independently confirmed.",
+    "laer": "Customers buying equipment for their lorries often need installation and service too. See whether you can offer everything at one price with one contact person, even where a partner does part of the work."
+   }
+  },
+  {
+   "id": "galadari-maximal",
+   "tema": "truck",
+   "dato": "2026-12-31",
+   "kilde": "ForkliftIQ",
+   "url": "https://forkliftiq.com/news/galadari-maximal-forklift-range-uae/",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "Galadari",
+     "url": "https://www.galadarigthe.com/news/galadari-launches-maximal-forklifts-uae/"
+    }
+   ],
+   "no": {
+    "tittel": "Komatsu-forhandler i Dubai tar inn kinesiskprodusert merke fra Hyster-Yale",
+    "tekst": "Galadari Trucks & Heavy Equipment i Dubai la 25. desember ut trucker fra Maximal på nettsidene sine. Utvalget går opp til 32 tonn og omfatter litiumtrucker fra 1,5 til 10 tonn, terrengtrucker og lagerutstyr. Maximal produseres i Kina og er et merke under Hyster-Yale. Galadari har også Komatsu-trucker.",
+    "poeng": "Forhandleren får to truckmerker side om side, og Hyster-Yale får en ny vei til kundene. Priser, garanti og leveringstid er ikke oppgitt, og heller ikke hvordan de to merkene skal skilles.",
+    "laer": "Med to merker i samme butikk må selgeren kunne forklare forskjellen på ett minutt. Lag en enkel oversikt: hvilken truck passer for få timer i uka, og hvilken passer for flere skift?"
+   },
+   "en": {
+    "tittel": "Komatsu dealer in Dubai adds a Chinese-made brand from Hyster-Yale",
+    "tekst": "On 25 December, Galadari Trucks & Heavy Equipment in Dubai put Maximal forklifts on its website. The range goes up to 32 tonnes and includes lithium trucks from 1.5 to 10 tonnes, rough terrain trucks and warehouse equipment. Maximal is made in China and is a brand under Hyster-Yale. Galadari also carries Komatsu forklifts.",
+    "poeng": "The dealer gets two forklift brands side by side, and Hyster-Yale gains a new route to customers. Prices, warranty and delivery times are not stated, nor how the two brands will be kept apart.",
+    "laer": "With two brands under one roof, the salesperson must be able to explain the difference in a minute. Make a simple overview: which truck suits a few hours a week, and which suits several shifts?"
+   }
+  },
+  {
+   "id": "vedlikeholdsplan-jevn",
+   "tema": "service",
+   "dato": "2026-12-28",
+   "kilde": "arXiv",
+   "url": "https://arxiv.org/abs/2612.45553",
+   "sprak": "en",
+   "no": {
+    "tittel": "Ny plan ga jevnere serviceuker uten flere timer",
+    "tekst": "En ny forskningsartikkel viser hvordan planer for forebyggende vedlikehold i næringsbygg kan legges om. I en simulering med en anonymisert plan på 53 uker lå 24 uker utenfor målet på 25–45 timer. Etter omleggingen gjaldt det bare én uke, mens årets arbeid fortsatt var rundt 1 800 timer. En språkmodell hjalp til underveis, mens selve utregningene ble gjort med faste regler.",
+    "poeng": "Toppene i serviceplanen kan altså jevnes ut ved å flytte startdatoer, uten flere folk. Dette er én simulert plan fra én forfatter, og studien måler ikke hvor mye språkmodellen bidro.",
+    "laer": "Ta ut planlagte servicetimer per uke for det neste året. Finn de tyngste ukene, og flytt jobber som tåler det, før kundene får dato. La gjerne AI rydde i listene, men la et regneark eller planverktøyet regne timene."
+   },
+   "en": {
+    "tittel": "New plan evened out service weeks without adding hours",
+    "tekst": "A new research paper shows how preventive maintenance plans for commercial buildings can be rearranged. In a simulation using an anonymised 53-week plan, 24 weeks fell outside the target of 25–45 hours. After rebalancing, only one did, while the annual workload stayed at about 1,800 hours. A language model assisted along the way, while the calculations themselves followed fixed rules.",
+    "poeng": "Peaks in a service plan can thus be evened out by moving start dates, without more people. This is one simulated plan from one author, and the study does not measure how much the language model contributed.",
+    "laer": "Pull planned service hours per week for the coming year. Find the heaviest weeks and move the jobs that can be moved before customers are given a date. Let AI tidy the lists if you like, but let a spreadsheet or planning tool calculate the hours."
+   }
+  },
+  {
+   "id": "epa-adblue-stans",
+   "tema": "service",
+   "dato": "2026-12-30",
+   "kilde": "Farm Equipment",
+   "url": "https://www.farm-equipment.com/blogs/6-opinions-columns/post/25975-epa-ends-mandatory-def-engine-deratements-whats-it-mean-for-your-dealership",
+   "sprak": "en",
+   "no": {
+    "tittel": "USA dropper kravet om at dieselmaskiner mister kraft ved AdBlue-feil",
+    "tekst": "Amerikanske miljømyndigheter vedtok 18. desember å fjerne kravet om at dieselmotorer skal miste kraft eller stoppe når AdBlue-systemet svikter. Regelen gjelder nye kjøretøy og maskiner fra modellår 2029, men produsentene kan starte før. I stedet skal føreren varsles med lyd eller lys. Maskiner som allerede er i bruk, får ikke endringen automatisk.",
+    "poeng": "Farm Equipment påpeker at kunder kan kjøre videre etter en feil i stedet for å stoppe med en gang. Det kan endre når maskinen kommer inn til verkstedet. Utslippskravene og behovet for AdBlue består. Regelen gjelder bare i USA.",
+    "laer": "En maskin som fortsatt går, blir lett stående med feilen. Avtal med kunden hvilke varsler som skal meldes samme dag, og bruk data fra maskinen til å ringe før feilen blir dyr."
+   },
+   "en": {
+    "tittel": "US drops requirement for diesel machines to lose power after DEF faults",
+    "tekst": "On 18 December, the US Environmental Protection Agency finalised rules removing the requirement for diesel engines to lose power or shut down when the DEF (AdBlue) system fails. The rule covers new vehicles and machines from model year 2029, but manufacturers may start earlier. Operators will instead get an audible or visible warning. Machines already in use do not get the change automatically.",
+    "poeng": "Farm Equipment points out that customers may keep running after a fault instead of stopping at once. That could change when machines come into the workshop. Emissions requirements and the need for DEF remain. The rule applies only in the US.",
+    "laer": "When a machine still runs, the fault is easily left unfixed. Agree with the customer which warnings must be reported the same day, and use machine data to call before the fault gets expensive."
+   }
+  },
+  {
+   "id": "fjernstyrt-truck-taiwan",
+   "tema": "robot",
+   "dato": "2026-12-25",
+   "kilde": "Logistics Today",
+   "url": "https://www.logi-today.com/1036621",
+   "sprak": "ja",
+   "ekstra": [
+    {
+     "kilde": "Shiroishi Soko",
+     "url": "https://www.shiroishi.co.jp/logistics-nippon-2026-12-remote-forklift/"
+    }
+   ],
+   "no": {
+    "tittel": "Føreren satt i Taiwan og kjørte truck i Japan",
+    "tekst": "Det japanske lagerselskapet Mitsubishi Logistics skal vise en fjernstyrt truck på en messe i Fukuoka 3.–4. februar. Den testes sammen med Shiroishi Soko og Adawarp Japan. I november satt en fører i Kaohsiung i Taiwan og flyttet en pall på et japansk lager rundt 2 300 km unna, ved hjelp av kamerabilder. Shiroishi Soko venter at tempoet kan bli rundt 70 % av vanlig kjøring.",
+    "poeng": "Målet er å la folk laste innendørs fra en kontrollplass i stedet for ute i kulde og varme, og å avhjelpe mangel på arbeidskraft. Etter planen skal løsningen brukes til å laste og losse lastebiler på et rislager i regnskapsåret 2027. Tempoet er en forventning, ikke et målt resultat.",
+    "laer": "Fjernstyring kan passe der full automatisering er for vanskelig, for eksempel ved lasting av ulike biler. Spør kunden hvor føreren venter mest. Der kan én fører på sikt betjene flere steder."
+   },
+   "en": {
+    "tittel": "The operator sat in Taiwan and drove a forklift in Japan",
+    "tekst": "Japanese warehouse company Mitsubishi Logistics will show a remote-controlled forklift at a trade fair in Fukuoka on 3–4 February. It is being tested with Shiroishi Soko and Adawarp Japan. In November, an operator in Kaohsiung, Taiwan, used camera images to move a pallet in a Japanese warehouse about 2,300 km away. Shiroishi Soko expects to reach about 70% of the speed of normal driving.",
+    "poeng": "The aim is to let people load from an indoor control station instead of out in the cold and heat, and to ease labour shortages. The plan is to use it for loading and unloading lorries at a rice warehouse in fiscal 2027. The speed is an expectation, not a measured result.",
+    "laer": "Remote control may suit places where full automation is too difficult, such as loading different kinds of vehicles. Ask the customer where the operator waits the most. In time, one operator could cover several sites there."
+   }
+  },
+  {
+   "id": "anyware-utrulling",
+   "tema": "robot",
+   "dato": "2026-12-30",
+   "kilde": "The Robot Report",
+   "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Losserobot som virker ni av ti ganger, er ikke god nok",
+    "tekst": "Anyware Robotics lager roboter som losser tilhengere og bygger paller. Selskapet regner ut at 90 % treff fortsatt gir rundt 500 stopp per skift ved 5 000 løft. Ifølge selskapet trengte robotene ti ganger sjeldnere hjelp av mennesker i løpet av 2026, og hvert nye sted kom i gang rundt 25 % raskere enn det forrige. Kunden Saddle Creek har gått fra ett til flere steder.",
+    "poeng": "Regnestykket viser hvorfor en god demo ikke er nok for en lagersjef. Selskapet mener kunder trenger minst 99,9 %, men oppgir ikke at det har nådd dette. Tallene er selskapets egne.",
+    "laer": "Spør robotleverandøren hvor mange ganger per skift et menneske må hjelpe til, ikke bare om treffprosenten. Avtal hvem som rykker ut, hvor raskt, og hva som regnes som godkjent drift før kunden utvider."
+   },
+   "en": {
+    "tittel": "An unloading robot that works nine times out of ten is not good enough",
+    "tekst": "Anyware Robotics makes robots that unload trailers and build pallets. The company calculates that a 90% success rate still means about 500 stops per shift at 5,000 picks. It says its robots needed human help ten times less often over the course of 2026, and that each new site went live about 25% faster than the one before. Customer Saddle Creek has gone from one site to several.",
+    "poeng": "The arithmetic shows why a good demo is not enough for a warehouse manager. The company says customers need at least 99.9%, but does not claim to have reached that. The figures are its own.",
+    "laer": "Ask the robot supplier how many times per shift a person has to step in, not just for the success rate. Agree who responds, how fast, and what counts as approved operation before the customer expands."
+   }
+  },
+  {
+   "id": "polen-lager-varme",
+   "tema": "lager",
+   "dato": "2026-12-29",
+   "kilde": "Portal TSL",
+   "url": "https://portaltsl.pl/logistyka/rynek-magazynow-w-2027-r-koniec-tanich-i-duzych-hal/",
+   "sprak": "pl",
+   "ekstra": [
+    {
+     "kilde": "SEKA",
+     "url": "https://www.seka.pl/magazyn/nowe-limity-temperatur-w-pracy-jak-sie-przygotowac-do-wymogow-obowiazujacych-od-11-stycznia-2027/"
+    }
+   ],
+   "no": {
+    "tittel": "Gamle lagre i Polen kan mangle strøm til robotene",
+    "tekst": "Ledigheten på polske lagre falt til 5,3 % etter tredje kvartal, det laveste siden slutten av 2022, ifølge JLL. Ledig areal krympet 28 % på ett år, til rundt 2,1 millioner kvadratmeter. Eldre bygg er laget for langt lavere strømforbruk, og noen ganger er det teknisk umulig å øke effekten nok til roboter og sorteringsanlegg. Fra 11. januar får Polen også strengere regler for arbeid i varme, med en grense på 35 grader innendørs.",
+    "poeng": "Mangel på arbeidskraft og høyere lønn presser fram automatisering, men bygget kan stoppe den. JLL venter et marked i bedre balanse tidligst i andre halvår 2027.",
+    "laer": "Sjekk strømmen før dere tegner løsningen. Spør hvor stor effekt bygget har, hva som er ledig, og når leieavtalen går ut. Da unngår kunden å kjøpe ladere eller roboter bygget ikke kan drive."
+   },
+   "en": {
+    "tittel": "Old warehouses in Poland may lack power for robots",
+    "tekst": "Vacancy in Polish warehouses fell to 5.3% at the end of the third quarter, the lowest since late 2022, according to JLL. Available space shrank 28% in a year to about 2.1 million square metres. Older buildings were designed for much lower power use, and it is sometimes technically impossible to raise capacity enough for robots and sorters. From 11 January, Poland also gets stricter rules for work in heat, with an indoor limit of 35°C.",
+    "poeng": "Labour shortages and higher wages are driving automation, but the building can stop it. JLL expects a better balanced market in the second half of 2027 at the earliest.",
+    "laer": "Check the power supply before you design the solution. Ask how much capacity the building has, how much is free and when the lease expires. That keeps the customer from buying chargers or robots the building cannot run."
+   }
+  },
+  {
+   "id": "nowaste-ask-wms",
+   "tema": "lager",
+   "dato": "2026-12-28",
+   "kilde": "Dagens Logistik",
+   "url": "https://dagenslogistik.se/nowaste-gor-wms-till-nytt-affarsomrade/",
+   "sprak": "sv",
+   "no": {
+    "tittel": "Lagerselskap selger sitt eget lagersystem til andre",
+    "tekst": "Svenske Nowaste Logistics har for første gang solgt lagersystemet sitt, ASK WMS, til en ekstern kunde. Systemet er utviklet på selskapets egne lagre, først for frukt og grønt. Kunden er Odlarlaget, som eies av svenske veksthusdyrkere og har vokst 70 % på tre år. Systemet skal være i drift før sesongen 2027.",
+    "poeng": "Nowaste gjør dette til et eget forretningsområde og konkurrerer dermed med vanlige programvareleverandører. Odlarlaget valgte et system laget for frukt og grønt, og pekte også på kompetansen i Helsingborg som en styrke.",
+    "laer": "Det dere har laget for å løse egne problemer, kan være verdt noe for kundene. Tenk gjennom sjekklister, kurs og planverktøy dere bruker selv, og prøv å selge ett av dem til en kunde dere kjenner godt."
+   },
+   "en": {
+    "tittel": "Warehouse company sells its own warehouse system to others",
+    "tekst": "Sweden's Nowaste Logistics has sold its warehouse management system, ASK WMS, to an external customer for the first time. The system was developed in the company's own warehouses, initially for fruit and vegetables. The customer is Odlarlaget, a cooperative of Swedish greenhouse growers that has grown 70% in three years. The system is due to be running before the 2027 season.",
+    "poeng": "Nowaste is making this a business area of its own, competing with ordinary software suppliers. Odlarlaget chose a system built for fruit and vegetables and also cited the expertise in Helsingborg as a strength.",
+    "laer": "What you built to solve your own problems may be worth something to customers. Think through the checklists, courses and planning tools you use yourselves, and try selling one of them to a customer you know well."
+   }
   }
  ],
  "tall": [
   {
-   "sak": "zf-gliwice-34",
+   "sak": "mycsa-85-millioner",
    "no": [
-    "34",
-    "førerløse kjøretøy planlegger ZF i Polen å ha i 2027, mot fire i 2023."
+    "59,8 %",
+    "vekst i 2026 hos en spansk forhandler av kraner og MOFFETT-trucker."
    ],
    "en": [
-    "34",
-    "driverless vehicles planned at ZF in Poland in 2027, up from four in 2023."
+    "59.8%",
+    "growth in 2026 at a Spanish dealer of cranes and MOFFETT truck-mounted forklifts."
+   ]
+  },
+  {
+   "sak": "fjernstyrt-truck-taiwan",
+   "no": [
+    "2 300 km",
+    "skilte føreren i Taiwan fra trucken i Japan."
+   ],
+   "en": [
+    "2,300 km",
+    "separated the operator in Taiwan from the forklift in Japan."
    ]
   },
   {
@@ -2415,17 +2624,6 @@
    "en": [
     "10.7%",
     "operating margin in 2025 at the heavy vehicle workshop in Sandnes now being sold."
-   ]
-  },
-  {
-   "sak": "tekniker-trivsel",
-   "no": [
-    "50 %",
-    "av teknikerne hos utstyrsforhandlere har opplevd at dårlig utstyr ga fare."
-   ],
-   "en": [
-    "50%",
-    "of technicians at equipment dealers say poor equipment has created a safety risk."
    ]
   }
  ]
