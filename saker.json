@@ -1,8 +1,180 @@
 {
  "navn": "Fleet & Forks",
- "oppdatert": "2027-01-01",
- "hovedsak": "truckaret-2026",
+ "oppdatert": "2027-01-02",
+ "hovedsak": "sigma-belgia-2026",
  "saker": [
+  {
+   "id": "sigma-belgia-2026",
+   "tema": "truck",
+   "dato": "2026-12-28",
+   "kilde": "Transportmedia",
+   "url": "https://transportmedia.be/2026/12/hugues-van-espen-sigma-verkoop-hef-en-reachtrucks-stijgt-maar-onzekerheid-blijft",
+   "sprak": "nl",
+   "no": {
+    "tittel": "Belgiske kunder beholder gaffeltrucken lenger",
+    "tekst": "Salget av gaffeltrucker og lagertrucker i Belgia økte med 2,8 % fra januar til september 2026, ifølge bransjeforeningen SIGMA. Gaffeltrucker falt med over 6 %, mens lagertrucker økte med rundt 6,5 %. Veksten kom mest fra palletrucker. Hugues Van Espen, nestleder for truckdelen av SIGMA og leder for Toyota Material Handling Belgium, sier at kunder ber om å bruke samme truck ett til tre år til, eller spør etter en brukt.",
+    "poeng": "Totaltallet skjuler to ulike markeder: flere små lagertrucker, færre gaffeltrucker. Van Espen sier også at det blir stadig vanskeligere å finne teknikere. Kinesiske merker er ikke med i SIGMA, så tallene viser ikke hele markedet.",
+    "laer": "Lag et ferdig tilbud for kunder som vil forlenge leieavtalen. Ta med tilstandskontroll, ny servicepris og en dato for når trucken bør byttes. Ring kundene før avtalen går ut, ikke etterpå."
+   },
+   "en": {
+    "tittel": "Belgian customers are keeping their forklifts longer",
+    "tekst": "Sales of forklifts and warehouse trucks in Belgium rose 2.8% from January to September 2026, according to trade association SIGMA. Forklifts fell by more than 6%, while warehouse trucks rose by about 6.5%. Most of the growth came from pallet trucks. Hugues Van Espen, vice-chair of SIGMA's lift truck section and head of Toyota Material Handling Belgium, says customers ask to use the same truck for one to three more years, or ask for a used one.",
+    "poeng": "The total hides two different markets: more small warehouse trucks, fewer forklifts. Van Espen also says technicians are getting harder to find. Chinese brands are not SIGMA members, so the figures do not show the whole market.",
+    "laer": "Prepare a standard offer for customers who want to extend their rental contract. Include a condition check, a new service price and a date when the truck should be replaced. Call customers before the contract expires, not after."
+   }
+  },
+  {
+   "id": "retina-truckkamera",
+   "tema": "flate",
+   "dato": "2026-12-28",
+   "kilde": "Material Handling Wholesaler",
+   "url": "https://www.mhwmag.com/podcasts/warehouse-computer-vision-checks-inventory-as-it-moves/",
+   "sprak": "en",
+   "no": {
+    "tittel": "Kamera på trucken kan spare 90 sekunder per palle",
+    "tekst": "Amerikanske Retina Robotics monterer kameraer på gaffeltrucker. De følger pallen og kontrollerer at den havner på riktig plass, slik at føreren slipper å skanne. I en pilot på et travelt lager kunne det spare rundt 90 sekunder per innlagring, ifølge selskapet. Kunden gikk fra en nesten ett år lang pilot til flere titalls trucker på ett lager. Prisen er 100 dollar per truck i måneden.",
+    "poeng": "Løsningen gir mer automatisk lagerstyring uten å bytte ut truckene. Tallet på 90 sekunder kommer fra én pilot og er selskapets eget. På palletrucker og plukkvogner var kameraet noen ganger blokkert.",
+    "laer": "Mål hvor lang tid føreren bruker på å skanne før dere foreslår utstyr. Gang tiden med antall paller per dag. Da får kunden et regnestykke fra sitt eget lager, og dere ser raskt om ettermontering lønner seg."
+   },
+   "en": {
+    "tittel": "Camera on the forklift could save 90 seconds per pallet",
+    "tekst": "US company Retina Robotics mounts cameras on forklifts. They follow the pallet and check that it ends up in the right location, so the driver does not have to scan. In a pilot at a busy warehouse, this could save about 90 seconds per put-away, according to the company. The customer went from a pilot of nearly a year to dozens of forklifts at one warehouse. The price is $100 per truck per month.",
+    "poeng": "The solution automates more of the inventory work without replacing the trucks. The 90-second figure comes from one pilot and is the company's own. On pallet jacks and pick carts, the camera's view was sometimes blocked.",
+    "laer": "Measure how long drivers spend scanning before you suggest equipment. Multiply that by the number of pallets per day. The customer then gets a calculation from their own warehouse, and you quickly see whether retrofitting pays off."
+   }
+  },
+  {
+   "id": "cj-gunsan-sortering",
+   "tema": "lager",
+   "dato": "2026-12-28",
+   "kilde": "Intralogistics & Automation News",
+   "url": "https://www.intralognews.com/en/news/news-4ad8e1c895661d82374c/",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "Pinpoint News",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518411"
+    }
+   ],
+   "no": {
+    "tittel": "Koreansk pakketerminal klarer sorteringen med 40 % færre folk",
+    "tekst": "CJ Logistics bruker rundt 40 % færre folk til å sortere pakker på terminalen i Gunsan etter at en ny sorteringsmaskin ble tatt i bruk. Det skriver analytiker Choi Min-gi i Shinhan i en rapport fra 28. desember. Han anslår at samme løsning i hele landet kan spare 40–50 milliarder won i året. Selskapet planlegger også minst 70 menneskelignende roboter innen 2029.",
+    "poeng": "Resultatet gjelder bare én terminal, og rapporten oppgir ikke hvor mange som jobbet der før. Den landsdekkende besparelsen er et anslag, ikke et resultat.",
+    "laer": "Spør alltid hva prosenten er regnet av. Be om antall ansatte, volum og tidsrom før dere bruker et referansetall overfor en kunde. Et lite tall med tydelig grunnlag er mer troverdig enn et stort uten."
+   },
+   "en": {
+    "tittel": "Korean parcel terminal sorts with 40% fewer people",
+    "tekst": "CJ Logistics uses about 40% fewer people to sort parcels at its Gunsan terminal after introducing a new sorting machine, Shinhan analyst Choi Min-gi writes in a report dated 28 December. He estimates that the same solution nationwide could save 40–50 billion won a year. The company also plans at least 70 humanoid robots by 2029.",
+    "poeng": "The result covers only one terminal, and the report does not say how many people worked there before. The nationwide saving is an estimate, not a result.",
+    "laer": "Always ask what a percentage is based on. Get the headcount, volume and time period before you quote a reference figure to a customer. A small number with a clear basis is more credible than a big one without."
+   }
+  },
+  {
+   "id": "hexspoor-fleksibilitet",
+   "tema": "lager",
+   "dato": "2026-12-30",
+   "kilde": "Warehouse Totaal",
+   "url": "https://www.warehousetotaal.nl/e-commerce/hexspoor-zet-slimme-groei-boven-snelle-automatisering/147011/",
+   "sprak": "nl",
+   "no": {
+    "tittel": "Nederlandsk lagerbedrift rydder i data før den vurderer roboter",
+    "tekst": "Familiebedriften Hexspoor i Boxtel plukker for både bedrifter og nettbutikker på 13 000 kvadratmeter. Medeier Sjors Hexspoor sier at ordrene varierer så mye at et høyautomatisert anlegg ville gjort det vanskeligere å tilby fleksible priser. Bedriften har først ryddet i mål og vekt på varene og innfører nå et nytt lagersystem. Det har tatt lengre tid enn planlagt. Kortere gangavstander er den største muligheten, kanskje med AGV eller AMR.",
+    "poeng": "Her er automatisering ikke avvist, men satt i rekkefølge: først data, så system, så eventuelt roboter. Et nytt bygg på 3 000 kvadratmeter er planlagt i første kvartal 2027.",
+    "laer": "Spør om varedata før dere snakker om roboter. Har kunden riktige mål og vekt på alle varer? Hvis ikke, start der, og legg inn ekstra tid i planen. Da blir neste steg lettere å selge og tryggere å levere."
+   },
+   "en": {
+    "tittel": "Dutch warehouse company cleans up its data before considering robots",
+    "tekst": "Family business Hexspoor in Boxtel picks for both businesses and online shops across 13,000 square metres. Co-owner Sjors Hexspoor says orders vary so much that a highly automated system would make it harder to offer flexible pricing. The company first cleaned up product dimensions and weights and is now introducing a new warehouse management system. That has taken longer than planned. Shorter walking distances are the biggest opportunity, possibly using AGVs or AMRs.",
+    "poeng": "Automation is not rejected here but put in order: data first, then the system, then possibly robots. A new 3,000-square-metre site is planned for the first quarter of 2027.",
+    "laer": "Ask about product data before you talk about robots. Does the customer have correct dimensions and weights for every item? If not, start there and add extra time to the plan. That makes the next step easier to sell and safer to deliver."
+   }
+  },
+  {
+   "id": "ziegler-carlson",
+   "tema": "ma",
+   "dato": "2026-12-28",
+   "kilde": "Rental Equipment Register",
+   "url": "https://www.rermag.com/mergers-acquisitions/news/55427225/ziegler-cat-acquires-gary-carlson-equipment-co",
+   "sprak": "en",
+   "ekstra": [
+    {
+     "kilde": "Material Handling Wholesaler",
+     "url": "https://www.mhwmag.com/shifting-gears/ziegler-cat-acquires-gary-carlson-equipment-company/"
+    }
+   ],
+   "no": {
+    "tittel": "Cat-forhandler kjøper spesialutleier og beholder gründeren",
+    "tekst": "Den amerikanske Caterpillar-forhandleren Ziegler Cat har kjøpt Gary Carlson Equipment i Minnesota. Selskapet leverer grøftesikring, spesialpumper og verktøy fra to steder. Det blir en egen avdeling i Ziegler Rental Services, og gründer Gary Carlson fortsetter som daglig leder. Prisen er ikke oppgitt.",
+    "poeng": "Forhandleren utvider med et fagområde, ikke bare flere maskiner. Kundene til Gary Carlson får samtidig tilgang til Zieglers større utleieflåte og produktstøtte.",
+    "laer": "Se etter små spesialister som kundene deres allerede bruker. Et samarbeid kan være et godt første steg før et kjøp. Avtal tidlig hvem som skal lede og ta vare på kundene, for kunnskapen sitter ofte hos noen få personer."
+   },
+   "en": {
+    "tittel": "Cat dealer buys specialty rental firm and keeps the founder",
+    "tekst": "US Caterpillar dealer Ziegler Cat has acquired Gary Carlson Equipment in Minnesota. The company supplies trench safety equipment, specialty pumps and tools from two locations. It becomes a separate division of Ziegler Rental Services, and founder Gary Carlson stays on as general manager. The price was not disclosed.",
+    "poeng": "The dealer is adding a field of expertise, not just more machines. Gary Carlson's customers also gain access to Ziegler's larger rental fleet and product support.",
+    "laer": "Look for small specialists your customers already use. A partnership can be a good first step before an acquisition. Agree early on who will lead and look after the customers, because the knowledge often sits with a few people."
+   }
+  },
+  {
+   "id": "vandalia-spesialsalg",
+   "tema": "kurs",
+   "dato": "2026-12-28",
+   "kilde": "Rental Equipment Register",
+   "url": "https://www.rermag.com/news-analysis/article/55427237/interview-with-vandalia-rentals-kurt-barney-specialized-knowledge",
+   "sprak": "en",
+   "no": {
+    "tittel": "Utleier bygget laget i over ett år før første ordre",
+    "tekst": "Amerikanske Vandalia Rental har skilt ut grøftesikring og midlertidig adkomst i et eget merke med egne selgere, teknikere og sjåfører. Kurt Barney forteller at selskapet brukte over ett år på å bygge laget og investerte et sjusifret dollarbeløp før den første ordren. Ansatte får opplæring i alle ledd. Kundene beskriver ofte et problem eller en frist, ikke en bestemt maskin.",
+    "poeng": "Barney mener at slike kunder ser mer på verdi enn på pris, og at de betaler ekstra for fagkunnskap. Vanlig utleie og spesialutleie sender kunder til hverandre, men tar ikke imot hverandres ordrer.",
+    "laer": "Lær opp selgere og kundeservice i å spørre om jobben før de foreslår en maskin. Lag fem faste spørsmål om last, sted, frist, risiko og hvem som skal bruke utstyret. Øv på dem med ekte kundesaker."
+   },
+   "en": {
+    "tittel": "Rental firm spent over a year building the team before its first order",
+    "tekst": "US company Vandalia Rental has placed trench safety and temporary access in a separate brand with its own sales staff, technicians and drivers. Kurt Barney says the company spent more than a year building the team and made a seven-figure dollar investment before the first order. Staff are trained at every level of the process. Customers often describe a problem or a deadline, not a specific machine.",
+    "poeng": "Barney says such customers look more at value than price and pay a premium for expertise. General rental and specialty rental refer customers to each other but do not take each other's orders.",
+    "laer": "Train sales and customer service staff to ask about the job before suggesting a machine. Write five standard questions about load, location, deadline, risk and who will use the equipment. Practise them on real customer cases."
+   }
+  },
+  {
+   "id": "libir-sluttoppgjor",
+   "tema": "service",
+   "dato": "2026-12-30",
+   "kilde": "Anlegg&Transport",
+   "url": "https://www.at.no/anlegg/excel-oversikt-ble-endelig-sluttoppgjor/1387031",
+   "sprak": "no",
+   "no": {
+    "tittel": "Regnefeil i Excel: fikk ikke 736 000 kroner ekstra",
+    "tekst": "Entreprenøren TT Anlegg krevde nesten 736 000 kroner ekstra for stein levert til en miljøstasjon i Lillesand. Selskapet hadde sendt en oversikt over oppgjøret i november 2024 og oppdaget senere en regnefeil. Agder tingrett mener at avfallsselskapet LiBiR kunne se på oversikten som det endelige sluttoppgjøret, selv uten sluttfaktura. Kravet kom derfor for sent, og TT Anlegg må også betale 138 628 kroner i sakskostnader.",
+    "poeng": "Dommen gjelder en byggekontrakt på nesten 23 millioner kroner og avgjør ikke hva som gjelder i andre avtaler. Det var ikke avklart om TT Anlegg ville anke.",
+    "laer": "Skriv tydelig «foreløpig» på oversikter som ikke er endelige. La en kollega kontrollere timer, deler og mengder før et sluttoppgjør sendes. Sjekk også fristen for nye krav i hver kontrakt."
+   },
+   "en": {
+    "tittel": "Excel error: contractor denied an extra NOK 736,000",
+    "tekst": "Norwegian contractor TT Anlegg claimed almost NOK 736,000 extra for stone delivered to an environmental station in Lillesand. It had sent a settlement overview in November 2024 and later found a calculation error. Agder District Court held that waste company LiBiR could treat the overview as the final settlement, even without a final invoice. The claim therefore came too late, and TT Anlegg must also pay NOK 138,628 in legal costs.",
+    "poeng": "The ruling concerns a construction contract worth almost NOK 23 million and does not decide what applies under other agreements. It was not clear whether TT Anlegg would appeal.",
+    "laer": "Clearly mark overviews as \"provisional\" if they are not final. Have a colleague check hours, parts and quantities before a final settlement is sent. Also check the deadline for new claims in each contract."
+   }
+  },
+  {
+   "id": "sbs-zentsu-ruter",
+   "tema": "service",
+   "dato": "2026-12-28",
+   "kilde": "Logistics Today",
+   "url": "https://www.logi-today.com/1036977",
+   "sprak": "ja",
+   "no": {
+    "tittel": "Avdeling kuttet ruter og manglet færre biler",
+    "tekst": "Det japanske matvaretransportselskapet SBS Zentsu lar avdelingene vise fram sine beste forbedringer hvert år. Åtte av 79 avdelinger ble valgt ut, og Fuji vant. Avdelingen la om leveringene fra 210 til 202 ruter i uka. Antallet manglende biler falt fra elleve til fire, og alle fem nyansatte lærte å kjøre selvstendig. Innleid hjelp fra andre avdelinger ble 941 000 yen billigere i måneden.",
+    "poeng": "Fuji reduserte mangelen med både bedre ruter og opplæring, ikke bare flere folk. Tallene kommer fra selskapet selv.",
+    "laer": "Prøv en intern konkurranse mellom serviceavdelingene. Velg ett mål, for eksempel færre utsatte oppdrag eller kortere kjøretid. La vinneren vise hvordan de gjorde det, slik at de andre kan kopiere løsningen."
+   },
+   "en": {
+    "tittel": "Branch cut routes and ran short of fewer vehicles",
+    "tekst": "Japanese food logistics company SBS Zentsu has its branches present their best improvements every year. Eight of 79 branches were selected, and Fuji won. The branch reorganised its deliveries from 210 to 202 routes a week. Vehicle shortages fell from eleven to four, and all five new hires learned to work independently. Help brought in from other branches became 941,000 yen cheaper per month.",
+    "poeng": "Fuji reduced the shortage with both better routes and training, not just more people. The figures come from the company itself.",
+    "laer": "Try an internal competition between service branches. Choose one goal, such as fewer postponed jobs or less driving time. Let the winner show how they did it so the others can copy the solution."
+   }
+  },
   {
    "id": "relais-sandnes-verksted",
    "tema": "service",
@@ -2594,14 +2766,25 @@
  ],
  "tall": [
   {
-   "sak": "mycsa-85-millioner",
+   "sak": "retina-truckkamera",
    "no": [
-    "59,8 %",
-    "vekst i 2026 hos en spansk forhandler av kraner og MOFFETT-trucker."
+    "90 sek",
+    "kan spares per palle med kamera på trucken, ifølge leverandøren."
    ],
    "en": [
-    "59.8%",
-    "growth in 2026 at a Spanish dealer of cranes and MOFFETT truck-mounted forklifts."
+    "90 sec",
+    "could be saved per pallet with a camera on the forklift, says the supplier."
+   ]
+  },
+  {
+   "sak": "sigma-belgia-2026",
+   "no": [
+    "2,8 %",
+    "vekst i Belgias trucksalg fra januar til september 2026."
+   ],
+   "en": [
+    "2.8%",
+    "growth in Belgian truck sales from January to September 2026."
    ]
   },
   {
@@ -2613,17 +2796,6 @@
    "en": [
     "2,300 km",
     "separated the operator in Taiwan from the forklift in Japan."
-   ]
-  },
-  {
-   "sak": "relais-sandnes-verksted",
-   "no": [
-    "10,7 %",
-    "driftsmargin i 2025 hos tungbilverkstedet i Sandnes som nå blir solgt."
-   ],
-   "en": [
-    "10.7%",
-    "operating margin in 2025 at the heavy vehicle workshop in Sandnes now being sold."
    ]
   }
  ]
